@@ -1,0 +1,110 @@
+================ experiment config ================
+URL=http://127.0.0.1:8080
+SN_BASE_URL=http://127.0.0.1:8080
+SCRIPT=./wrk2/scripts/social-network/mixed.lua
+THREADS=2
+CONNS=4
+RATE=10
+
+WARMUP_S=5
+RUN_S=15
+COOLDOWN_S=3
+WARMUP_SEED=1
+RUN_SEED=1
+
+PERF_STAT_ENABLE=0
+PERF_INTERVAL_MS=0
+PERF_CPUS=0-63
+PERF_STAT_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/UNKNOWN_6.13.8-noretp-noretp_20260416_121606/social/general_med/perf.csv
+
+PERF_OFFCPU_ENABLE=0
+PERF_OFFCPU_DATA=perf_offcpu_sn.data
+PERF_OFFCPU_REPORT=perf_offcpu_sn.txt
+PERF_OFFCPU_SCOPE=compose
+TARGET_PID=
+PERF_REPORT_ERR=perf_sn_report.err
+REPORT_HEADER_OUT=perf_offcpu_sn_header.txt
+
+PID_COLLECT_SCRIPT=./collect_sn_pids.sh
+PID_SNAPSHOT_CSV=sn_pids.csv
+PID_SNAPSHOT_TXT=sn_pids.txt
+PID_SNAPSHOT_PERF=sn_pids.perf.txt
+PID_VERIFY=1
+
+PROCSTAT_ENABLE=0
+PROCSTAT_CPU=2
+PROCSTAT_INTERVAL_MS=100
+PROCSTAT_OUT=procstat_sn.csv
+
+WRK_CPUS=2
+PIN_DOCKER_CPUSET=
+COMPOSE_PROJECT=socialnetwork
+===================================================
+[2026-04-16 12:21:52] PIN_DOCKER_CPUSET not set; leaving Docker container cpusets unchanged.
+[2026-04-16 12:21:52] == WARMUP: duration=5s seed=1 warmup=1 threads=2 conns=4 rate=10 wrk_cpus='2' -> wrk_WARMUP.txt ==
+[2026-04-16 12:21:57] == cooldown: 3s ==
+[2026-04-16 12:22:00] == RUN: duration=15s seed=1 warmup=0 threads=2 conns=4 rate=10 wrk_cpus='2' -> wrk_RUN.txt ==
+Running 15s test @ http://127.0.0.1:8080
+  2 threads and 4 connections
+
+  Thread calibration: mean lat.: 3.317ms, rate sampling interval: 14ms
+  Thread calibration: mean lat.: 2.740ms, rate sampling interval: 16ms
+
+-----------------------------------------------------------------------
+Test Results @ http://127.0.0.1:8080 
+  Thread Stats   Avg      Stdev     99%   +/- Stdev
+    Latency     1.86ms    1.34ms   6.70ms   91.49%
+    Req/Sec     4.56     19.17    76.00     94.08%
+  Latency Distribution (HdrHistogram - Recorded Latency)
+ 50.000%    1.30ms
+ 75.000%    1.89ms
+ 90.000%    2.78ms
+ 99.000%    6.70ms
+ 99.900%    6.70ms
+ 99.990%    6.70ms
+ 99.999%    6.70ms
+100.000%    6.70ms
+
+  Detailed Percentile spectrum:
+       Value   Percentile   TotalCount 1/(1-Percentile)
+
+       0.972     0.000000            1         1.00
+       1.074     0.100000            5         1.11
+       1.135     0.200000           10         1.25
+       1.179     0.300000           15         1.43
+       1.232     0.400000           19         1.67
+       1.301     0.500000           24         2.00
+       1.379     0.550000           26         2.22
+       1.587     0.600000           29         2.50
+       1.628     0.650000           31         2.86
+       1.730     0.700000           33         3.33
+       1.910     0.750000           36         4.00
+       1.925     0.775000           37         4.44
+       2.143     0.800000           38         5.00
+       2.239     0.825000           39         5.71
+       2.321     0.850000           40         6.67
+       2.783     0.875000           42         8.00
+       2.783     0.887500           42         8.89
+       2.923     0.900000           43        10.00
+       2.923     0.912500           43        11.43
+       3.331     0.925000           44        13.33
+       6.251     0.937500           45        16.00
+       6.251     0.943750           45        17.78
+       6.251     0.950000           45        20.00
+       6.251     0.956250           45        22.86
+       6.647     0.962500           46        26.67
+       6.647     0.968750           46        32.00
+       6.647     0.971875           46        35.56
+       6.647     0.975000           46        40.00
+       6.647     0.978125           46        45.71
+       6.699     0.981250           47        53.33
+       6.699     1.000000           47          inf
+#[Mean    =        1.857, StdDeviation   =        1.337]
+#[Max     =        6.696, Total count    =           47]
+#[Buckets =           27, SubBuckets     =         2048]
+-----------------------------------------------------------------------
+  166 requests in 15.47s, 32.57KB read
+Requests/sec:     10.73  
+Transfer/sec:      2.11KB
+[2026-04-16 12:22:16] Done.
+[2026-04-16 12:22:16] wrk measured output: wrk_RUN.txt

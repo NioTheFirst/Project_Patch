@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -m json.tool)",
+      "Bash(env B={\"x\":35} *)",
+      "Bash(bash --version)",
+      "Bash(bash -c 'unset B; B=\"${B:-{\\\\\"y\\\\\":1}}\"; echo \"B=[$B]\"')",
+      "Bash(env B=hello bash -c 'B=\"${B:-{\\\\\"y\\\\\":1}}\"; echo \"B=[$B]\"')",
+      "Bash(env 'B={\"x\":35' bash -c 'B=\"${B:-{\\\\\"y\\\\\":1}}\"; echo \"B=[$B]\"')",
+      "Bash(env 'BENCH_INPUT_JSON={\"clients_per_thread\":200,\"warmup_time\":1200,\"memsize\":64,\"test_time\":600,\"stats-interval\":10,\"timout_buffer\":35}' bash -c 'B=\"${BENCH_INPUT_JSON:-{\\\\\"x\\\\\":1}}\"; echo \"$B\"')",
+      "Bash(env 'BENCH_INPUT_JSON={\"clients_per_thread\":200,\"warmup_time\":1200,\"memsize\":64,\"test_time\":600,\"stats-interval\":10,\"timout_buffer\":35}' '_tao_default={\"clients_per_thread\": 100, \"warmup_time\": 1200, \"memsize\": 64, \"test_time\": 600, \"stats-interval\": 10, \"timout_buffer\": 35}' bash -c '_tao_default=\"${_tao_default:-}\"; BENCH_INPUT_JSON=\"${BENCH_INPUT_JSON:-$_tao_default}\"; echo \"$BENCH_INPUT_JSON\"')",
+      "Bash(env 'BENCH_INPUT_JSON={\"clients_per_thread\":200,\"warmup_time\":1200,\"memsize\":64,\"test_time\":600,\"stats-interval\":10,\"timout_buffer\":35}' bash -c ' *)",
+      "Bash(env bash *)",
+      "Bash(./benchpress_cli.py system_check)",
+      "Bash(./benchpress_cli.py list *)",
+      "Bash(./benchpress_cli.py info *)",
+      "Bash(./benchpress_cli.py run *)",
+      "Bash(echo \"EXIT_CODE: $?\")",
+      "Read(//proj/**)",
+      "Read(//proj/microbench25-PG0/**)",
+      "Read(//proj/microbench25-PG0/ApplePie/**)",
+      "Bash(/bin/echo alive *)",
+      "Bash(PERF_STAT_ENABLE=0 PERF_OFFCPU_ENABLE=0 BENCH_INPUT_JSON='{\"clients_per_thread\":10,\"warmup_time\":30,\"test_time\":30,\"memsize\":4,\"stats-interval\":5,\"timout_buffer\":5}' TOTAL_S=80 BENCH_OUT=/tmp/tao_perf_test.txt bash run_tao_with_perf_offcpu.sh)",
+      "Bash(awk '{print $1, $2, $11, $12, $13}')",
+      "Bash(BENCH_INPUT_JSON='{\"clients_per_thread\":10,\"warmup_time\":30,\"test_time\":30,\"memsize\":4,\"stats-interval\":5,\"timout_buffer\":5}' TOTAL_S=80 PERF_OUT=/tmp/tao_uksplit_test.csv BENCH_OUT=/tmp/tao_uksplit_bench.txt bash run_tao_with_uksplit.sh)"
+    ]
+  }
+}

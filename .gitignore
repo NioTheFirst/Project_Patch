@@ -1,0 +1,5 @@
+
+# Large perf/offcpu outputs
+results/**/offcpu/perf_offcpu.txt
+results/**/perf_offcpu.txt
+*.pack

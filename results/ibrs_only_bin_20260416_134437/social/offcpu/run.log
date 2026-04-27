@@ -1,0 +1,168 @@
+================ experiment config ================
+URL=http://127.0.0.1:8080
+SN_BASE_URL=http://127.0.0.1:8080
+SCRIPT=./wrk2/scripts/social-network/mixed.lua
+THREADS=2
+CONNS=32
+RATE=200
+
+WARMUP_S=120
+RUN_S=300
+COOLDOWN_S=10
+WARMUP_SEED=1
+RUN_SEED=1
+
+PERF_STAT_ENABLE=0
+PERF_INTERVAL_MS=0
+PERF_CPUS=0-63
+PERF_STAT_OUT=perf_sn.csv
+
+PERF_OFFCPU_ENABLE=1
+PERF_OFFCPU_DATA=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260416_134437/social/offcpu/perf_offcpu.data
+PERF_OFFCPU_REPORT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260416_134437/social/offcpu/perf_offcpu.txt
+PERF_OFFCPU_SCOPE=system
+TARGET_PID=
+PERF_REPORT_ERR=perf_sn_report.err
+REPORT_HEADER_OUT=perf_offcpu_sn_header.txt
+
+PID_COLLECT_SCRIPT=./collect_sn_pids.sh
+PID_SNAPSHOT_CSV=sn_pids.csv
+PID_SNAPSHOT_TXT=sn_pids.txt
+PID_SNAPSHOT_PERF=sn_pids.perf.txt
+PID_VERIFY=1
+
+PROCSTAT_ENABLE=0
+PROCSTAT_CPU=2
+PROCSTAT_INTERVAL_MS=100
+PROCSTAT_OUT=procstat_sn.csv
+
+WRK_CPUS=2
+PIN_DOCKER_CPUSET=
+COMPOSE_PROJECT=socialnetwork
+===================================================
+[2026-04-16 15:37:26] PIN_DOCKER_CPUSET not set; leaving Docker container cpusets unchanged.
+[2026-04-16 15:37:26] == WARMUP: duration=120s seed=1 warmup=1 threads=2 conns=32 rate=200 wrk_cpus='2' -> wrk_WARMUP.txt ==
+[2026-04-16 15:39:26] == cooldown: 10s ==
+[2026-04-16 15:39:36] Starting system-wide perf off-CPU profiling
+[2026-04-16 15:39:36] perf offcpu PID=498708
+[2026-04-16 15:39:36] == RUN: duration=300s seed=1 warmup=0 threads=2 conns=32 rate=200 wrk_cpus='2' -> wrk_RUN.txt ==
+Running 5m test @ http://127.0.0.1:8080
+  2 threads and 32 connections
+
+  Thread calibration: mean lat.: 3.008ms, rate sampling interval: 14ms
+  Thread calibration: mean lat.: 3.266ms, rate sampling interval: 15ms
+
+-----------------------------------------------------------------------
+Test Results @ http://127.0.0.1:8080 
+  Thread Stats   Avg      Stdev     99%   +/- Stdev
+    Latency     3.31ms    4.42ms  31.15ms   88.66%
+    Req/Sec   102.89     86.34   357.00     58.35%
+  Latency Distribution (HdrHistogram - Recorded Latency)
+ 50.000%    1.22ms
+ 75.000%    3.57ms
+ 90.000%    8.23ms
+ 99.000%   31.15ms
+ 99.900%   31.58ms
+ 99.990%   37.69ms
+ 99.999%   45.89ms
+100.000%   48.86ms
+
+  Detailed Percentile spectrum:
+       Value   Percentile   TotalCount 1/(1-Percentile)
+
+       0.309     0.000000            1         1.00
+       0.844     0.100000         5807         1.11
+       0.959     0.200000        11572         1.25
+       1.048     0.300000        17384         1.43
+       1.125     0.400000        23125         1.67
+       1.216     0.500000        28949         2.00
+       1.292     0.550000        31808         2.22
+       1.778     0.600000        34686         2.50
+       2.299     0.650000        37579         2.86
+       2.761     0.700000        40471         3.33
+       3.573     0.750000        43360         4.00
+       4.983     0.775000        44802         4.44
+       5.951     0.800000        46252         5.00
+       6.559     0.825000        47692         5.71
+       7.031     0.850000        49139         6.67
+       7.463     0.875000        50588         8.00
+       7.767     0.887500        51317         8.89
+       8.231     0.900000        52033        10.00
+       9.103     0.912500        52750        11.43
+      10.119     0.925000        53474        13.33
+      10.927     0.937500        54199        16.00
+      11.263     0.943750        54561        17.78
+      11.583     0.950000        54920        20.00
+      11.903     0.956250        55282        22.86
+      12.327     0.962500        55641        26.67
+      12.871     0.968750        56002        32.00
+      13.183     0.971875        56183        35.56
+      13.575     0.975000        56364        40.00
+      14.015     0.978125        56544        45.71
+      14.519     0.981250        56730        53.33
+      15.039     0.984375        56906        64.00
+      15.631     0.985938        56996        71.11
+      16.639     0.987500        57087        80.00
+      18.591     0.989062        57177        91.43
+      31.167     0.990625        57293       106.67
+      31.215     0.992188        57378       128.00
+      31.247     0.992969        57430       142.22
+      31.263     0.993750        57462       160.00
+      31.279     0.994531        57495       182.86
+      31.311     0.995313        57545       213.33
+      31.359     0.996094        57594       256.00
+      31.391     0.996484        57618       284.44
+      31.407     0.996875        57628       320.00
+      31.439     0.997266        57654       365.71
+      31.471     0.997656        57678       426.67
+      31.503     0.998047        57712       512.00
+      31.503     0.998242        57712       568.89
+      31.519     0.998437        57720       640.00
+      31.551     0.998633        57734       731.43
+      31.567     0.998828        57744       853.33
+      31.583     0.999023        57752      1024.00
+      31.599     0.999121        57758      1137.78
+      31.631     0.999219        57764      1280.00
+      31.663     0.999316        57772      1462.86
+      31.695     0.999414        57777      1706.67
+      31.711     0.999512        57780      2048.00
+      31.759     0.999561        57784      2275.56
+      31.807     0.999609        57786      2560.00
+      32.207     0.999658        57789      2925.71
+      32.415     0.999707        57792      3413.33
+      33.343     0.999756        57794      4096.00
+      34.719     0.999780        57796      4551.11
+      35.167     0.999805        57797      5120.00
+      36.191     0.999829        57799      5851.43
+      36.607     0.999854        57800      6826.67
+      37.375     0.999878        57801      8192.00
+      37.695     0.999890        57802      9102.22
+      38.591     0.999902        57803     10240.00
+      39.199     0.999915        57804     11702.86
+      39.199     0.999927        57804     13653.33
+      39.295     0.999939        57805     16384.00
+      39.295     0.999945        57805     18204.44
+      45.535     0.999951        57806     20480.00
+      45.535     0.999957        57806     23405.71
+      45.535     0.999963        57806     27306.67
+      45.887     0.999969        57807     32768.00
+      45.887     0.999973        57807     36408.89
+      45.887     0.999976        57807     40960.00
+      45.887     0.999979        57807     46811.43
+      45.887     0.999982        57807     54613.33
+      48.863     0.999985        57808     65536.00
+      48.863     1.000000        57808          inf
+#[Mean    =        3.314, StdDeviation   =        4.418]
+#[Max     =       48.832, Total count    =        57808]
+#[Buckets =           27, SubBuckets     =         2048]
+-----------------------------------------------------------------------
+  59809 requests in 5.00m, 76.24MB read
+Requests/sec:    199.36  
+Transfer/sec:    260.21KB
+[2026-04-16 15:44:36] Waiting for perf offcpu PID=498708
+[2026-04-16 15:44:42] Rendering off-CPU report to /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260416_134437/social/offcpu/perf_offcpu.txt
+[2026-04-16 15:54:38] perf offcpu txt size: 120589374 bytes
+[2026-04-16 15:54:38] Done.
+[2026-04-16 15:54:38] perf offcpu data: /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260416_134437/social/offcpu/perf_offcpu.data
+[2026-04-16 15:54:38] perf offcpu text: /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260416_134437/social/offcpu/perf_offcpu.txt
+[2026-04-16 15:54:38] wrk measured output: wrk_RUN.txt

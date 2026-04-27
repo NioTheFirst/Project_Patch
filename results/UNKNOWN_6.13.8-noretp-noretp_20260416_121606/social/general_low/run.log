@@ -1,0 +1,152 @@
+================ experiment config ================
+URL=http://127.0.0.1:8080
+SN_BASE_URL=http://127.0.0.1:8080
+SCRIPT=./wrk2/scripts/social-network/mixed.lua
+THREADS=2
+CONNS=4
+RATE=10
+
+WARMUP_S=5
+RUN_S=15
+COOLDOWN_S=3
+WARMUP_SEED=1
+RUN_SEED=1
+
+PERF_STAT_ENABLE=0
+PERF_INTERVAL_MS=0
+PERF_CPUS=0-63
+PERF_STAT_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/UNKNOWN_6.13.8-noretp-noretp_20260416_121606/social/general_low/perf.csv
+
+PERF_OFFCPU_ENABLE=0
+PERF_OFFCPU_DATA=perf_offcpu_sn.data
+PERF_OFFCPU_REPORT=perf_offcpu_sn.txt
+PERF_OFFCPU_SCOPE=compose
+TARGET_PID=
+PERF_REPORT_ERR=perf_sn_report.err
+REPORT_HEADER_OUT=perf_offcpu_sn_header.txt
+
+PID_COLLECT_SCRIPT=./collect_sn_pids.sh
+PID_SNAPSHOT_CSV=sn_pids.csv
+PID_SNAPSHOT_TXT=sn_pids.txt
+PID_SNAPSHOT_PERF=sn_pids.perf.txt
+PID_VERIFY=1
+
+PROCSTAT_ENABLE=0
+PROCSTAT_CPU=2
+PROCSTAT_INTERVAL_MS=100
+PROCSTAT_OUT=procstat_sn.csv
+
+WRK_CPUS=2
+PIN_DOCKER_CPUSET=
+COMPOSE_PROJECT=socialnetwork
+===================================================
+[2026-04-16 12:21:28] PIN_DOCKER_CPUSET not set; leaving Docker container cpusets unchanged.
+[2026-04-16 12:21:28] == WARMUP: duration=5s seed=1 warmup=1 threads=2 conns=4 rate=10 wrk_cpus='2' -> wrk_WARMUP.txt ==
+[2026-04-16 12:21:33] == cooldown: 3s ==
+[2026-04-16 12:21:36] == RUN: duration=15s seed=1 warmup=0 threads=2 conns=4 rate=10 wrk_cpus='2' -> wrk_RUN.txt ==
+Running 15s test @ http://127.0.0.1:8080
+  2 threads and 4 connections
+
+reconnect_socket
+reconnect_socket
+reconnect_socket
+reconnect_socket
+reconnect_socket
+reconnect_socket
+reconnect_socket
+reconnect_socket
+reconnect_socket
+reconnect_socket
+reconnect_socket
+reconnect_socket
+reconnect_socket
+reconnect_socket
+reconnect_socket
+reconnect_socket
+reconnect_socket
+reconnect_socket
+reconnect_socket
+reconnect_socket
+reconnect_socket
+reconnect_socket
+reconnect_socket
+reconnect_socket
+reconnect_socket
+reconnect_socket
+reconnect_socket
+reconnect_socket
+reconnect_socket
+reconnect_socket
+reconnect_socket
+  Thread calibration: mean lat.: 33.151ms, rate sampling interval: 142ms
+  Thread calibration: mean lat.: 48.545ms, rate sampling interval: 605ms
+reconnect_socket
+reconnect_socket
+reconnect_socket
+reconnect_socket
+reconnect_socket
+reconnect_socket
+reconnect_socket
+reconnect_socket
+reconnect_socket
+reconnect_socket
+
+-----------------------------------------------------------------------
+Test Results @ http://127.0.0.1:8080 
+  Thread Stats   Avg      Stdev     99%   +/- Stdev
+    Latency    24.68ms   75.10ms 304.89ms   93.48%
+    Req/Sec     4.82      6.77    28.00     82.22%
+  Latency Distribution (HdrHistogram - Recorded Latency)
+ 50.000%    2.52ms
+ 75.000%    3.61ms
+ 90.000%    7.86ms
+ 99.000%  304.89ms
+ 99.900%  304.89ms
+ 99.990%  304.89ms
+ 99.999%  304.89ms
+100.000%  304.89ms
+
+  Detailed Percentile spectrum:
+       Value   Percentile   TotalCount 1/(1-Percentile)
+
+       0.603     0.000000            1         1.00
+       0.834     0.100000            5         1.11
+       1.956     0.200000           10         1.25
+       2.081     0.300000           14         1.43
+       2.329     0.400000           19         1.67
+       2.515     0.500000           23         2.00
+       2.659     0.550000           26         2.22
+       2.733     0.600000           28         2.50
+       2.797     0.650000           30         2.86
+       3.197     0.700000           33         3.33
+       3.609     0.750000           35         4.00
+       3.709     0.775000           36         4.44
+       3.719     0.800000           37         5.00
+       3.767     0.825000           38         5.71
+       5.547     0.850000           40         6.67
+       7.855     0.875000           41         8.00
+       7.855     0.887500           41         8.89
+      25.103     0.900000           42        10.00
+      25.103     0.912500           42        11.43
+      91.903     0.925000           43        13.33
+     304.127     0.937500           44        16.00
+     304.127     0.943750           44        17.78
+     304.127     0.950000           44        20.00
+     304.127     0.956250           44        22.86
+     304.639     0.962500           45        26.67
+     304.639     0.968750           45        32.00
+     304.639     0.971875           45        35.56
+     304.639     0.975000           45        40.00
+     304.639     0.978125           45        45.71
+     304.895     0.981250           46        53.33
+     304.895     1.000000           46          inf
+#[Mean    =       24.678, StdDeviation   =       75.098]
+#[Max     =      304.640, Total count    =           46]
+#[Buckets =           27, SubBuckets     =         2048]
+-----------------------------------------------------------------------
+  165 requests in 15.47s, 47.25KB read
+  Non-2xx or 3xx responses: 165
+Requests/sec:     10.67  
+Transfer/sec:      3.06KB
+[2026-04-16 12:21:52] Done.
+[2026-04-16 12:21:52] wrk measured output: wrk_RUN.txt

@@ -1,0 +1,82 @@
+Will run 1 job(s)
+Running "oss_performance_mediawiki_mlp": Tuned +MLP run for oss_performance_mediawiki
+Job execution command: ['./packages/mediawiki/run.sh', '-r/usr/local/hphpi/legacy/bin/hhvm', '-nnginx', '-L', 'wrk', '-s', 'benchmarks/oss_performance_mediawiki/wrk/wrk', '-R0', '-c7', '--', '--mediawiki-mlp', '--client-duration=10m', '--client-timeout=11m', '--run-as-root', '--i-am-not-benchmarking']
+stdout:
+	1
+	{
+	    "Combined": {
+	        "Wrk requests": 41919,
+	        "Wrk wall sec": 600.05,
+	        "Wrk RPS": 69.86,
+	        "Wrk successful requests": 40168,
+	        "Wrk failed requests": 1751,
+	        "Nginx hits": 41927,
+	        "Nginx avg bytes": 158915.53564529,
+	        "Nginx avg time": 0.099602666539462,
+	        "Nginx P50 time": 0.085,
+	        "Nginx P90 time": 0.178,
+	        "Nginx P95 time": 0.227,
+	        "Nginx P99 time": 0.269,
+	        "Nginx 404": 1751,
+	        "Nginx 200": 40168,
+	        "Nginx 499": 7,
+	        "Nginx 400": 1,
+	        "canonical": 0
+	    }
+	}
+stderr:
+
+[...trimmed to last 50 lines...]
+	
+	*****************************************************
+	** 2026-04-21 01:54:41 EDT
+	** Wrk output: /tmp/hhvm-nginxkcPXmH/wrk_warmupCMrYnQ
+	
+	***************************************************
+	** 2026-04-21 01:54:41 EDT
+	** Extending warmup, server is not done warming up.
+	
+	****************************************
+	** 2026-04-21 01:54:44 EDT
+	** Starting wrk for multi request warmup
+	command to run: timeout '--signal=9' '11m' '/proj/microbench25-PG0/ApplePie/homecopy/DCPerf/benchmarks/oss_performance_mediawiki/wrk/wrk' '-c' '7' '-d' '10' '-s' 'scripts/multi-request-txt.lua' 'http://localhost:8090' '--' '/tmp/hhvm-nginxkcPXmH/urlsilA3MY'
+	
+	*****************************************************
+	** 2026-04-21 01:54:54 EDT
+	** Wrk output: /tmp/hhvm-nginxkcPXmH/wrk_warmupfj6EOV
+	
+	****************************************
+	** 2026-04-21 01:54:54 EDT
+	** Server warmed, checking queue status.
+	
+	****************************
+	** 2026-04-21 01:54:54 EDT
+	** Clearing nginx access.log
+	
+	*******************************************************************************************************************
+	** 2026-04-21 01:54:54 EDT
+	** Starting execution of command: /proj/microbench25-PG0/ApplePie/homecopy/DCPerf/packages/mediawiki/perf-record.sh
+	
+	*****************************
+	** 2026-04-21 01:55:25 EDT
+	** Starting wrk for benchmark
+	command to run: timeout '--signal=9' '11m' '/proj/microbench25-PG0/ApplePie/homecopy/DCPerf/benchmarks/oss_performance_mediawiki/wrk/wrk' '-c' '7' '-t' '7' '-s' 'scripts/multi-request-txt.lua' '-d' '10m' 'http://localhost:8090' '--' '/tmp/hhvm-nginxkcPXmH/urlspmSC6h'
+	
+	**********************************************
+	** 2026-04-21 02:05:25 EDT
+	** Wrk output: /tmp/hhvm-nginxkcPXmH/wrkwLJTHV
+	
+	**************************
+	** 2026-04-21 02:05:25 EDT
+	** Collecting results
+	
+	**************************
+	** 2026-04-21 02:05:25 EDT
+	** Collecting TC/PCRE data
+	
+	***************************
+	** 2026-04-21 02:05:26 EDT
+	** There is no tearDownTest
+Results Report:
+{"machines": [{"hostname": "node0.applepie-301007.microbench25-pg0.clemson.cloudlab.us", "os_release_name": "Ubuntu 22.04.2 LTS", "os_distro": "ubuntu", "kernel_version": "6.13.8-retpoline_only_bin", "cpu_architecture": "x86_64", "cpu_model": "Intel(R) Xeon(R) Gold 6142 CPU @ 2.60GHz", "num_logical_cpus": "64", "mem_total_kib": "394822148 KiB"}], "metadata": {"L1d cache": "1 MiB (32 instances)", "L1i cache": "1 MiB (32 instances)", "L2 cache": "32 MiB (32 instances)", "L3 cache": "44 MiB (2 instances)"}, "run_id": "9f43ebb0", "timestamp": 1776750489, "benchmark_name": "oss_performance_mediawiki_mlp", "benchmark_desc": "Tuned +MLP run for oss_performance_mediawiki", "benchmark_hooks": ["copymove: {'is_move': True, 'after': ['oss-performance/perf.data']}"], "benchmark_args": ["-r/usr/local/hphpi/legacy/bin/hhvm", "-nnginx", "-L wrk", "-s benchmarks/oss_performance_mediawiki/wrk/wrk", "-R0", "-c7", "--", "--mediawiki-mlp", "--client-duration=10m", "--client-timeout=11m", "--run-as-root", "--i-am-not-benchmarking", ""], "metrics": {"Combined": {"Wrk requests": 41919, "Wrk wall sec": 600.05, "Wrk RPS": 69.86, "Wrk successful requests": 40168, "Wrk failed requests": 1751, "Nginx hits": 41927, "Nginx avg bytes": 158915.53564529, "Nginx avg time": 0.099602666539462, "Nginx P50 time": 0.085, "Nginx P90 time": 0.178, "Nginx P95 time": 0.227, "Nginx P99 time": 0.269, "Nginx 404": 1751, "Nginx 200": 40168, "Nginx 499": 7, "Nginx 400": 1, "canonical": 0}, "score": 0.054578125}}
+Finished running "oss_performance_mediawiki_mlp": Tuned +MLP run for oss_performance_mediawiki with uuid: 9f43ebb0

@@ -1,0 +1,206 @@
+[2026-04-16 11:56:33] ======================================================
+[2026-04-16 11:56:33] Kernel: 6.13.8-ibrs_only_bin  tag: ibrs_only_bin
+[2026-04-16 11:56:33] Results: /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260416_115633
+[2026-04-16 11:56:33] TEST_MODE: 1
+[2026-04-16 11:56:33] ======================================================
+Linux node0.applepie-298064.microbench25-pg0.clemson.cloudlab.us 6.13.8-ibrs_only_bin #1 SMP PREEMPT_DYNAMIC Mon Apr  6 15:42:17 EDT 2026 x86_64 x86_64 x86_64 GNU/Linux
+pti=off mds=off tsx_async_abort=off mmio_stale_data=off gather_data_sampling=off spec_store_bypass_disable=off l1tf=off itlb_multihit=off retbleed=off spectre_bhi=off spec_rstack_overflow=off spectre_v2=ibrs spectre_v2_user=off console=ttyS0,115200 BOOT_IMAGE=/boot/vmlinuz-6.13.8-ibrs_only_bin root=UUID=571337a8-0ea6-44bd-9cfc-6cb9719427c1 ro console=ttyS0,115200 emulabcnet=3c:fd:fe:55:e9:e0
+[2026-04-16 11:56:33] Sourcing DCPerf setup.sh
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Hit:1 http://repos.emulab.net/emulab/ubuntu jammy InRelease
+Hit:2 http://repos.emulab.net/grub-backports/ubuntu jammy InRelease
+Hit:3 https://download.docker.com/linux/ubuntu jammy InRelease
+Hit:4 http://us.archive.ubuntu.com/ubuntu jammy InRelease
+Get:5 http://us.archive.ubuntu.com/ubuntu jammy-updates InRelease [128 kB]
+Get:6 http://us.archive.ubuntu.com/ubuntu jammy-backports InRelease [127 kB]
+Get:7 http://us.archive.ubuntu.com/ubuntu jammy-security InRelease [129 kB]
+Get:8 http://us.archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages [3,402 kB]
+Ign:9 http://us.archive.ubuntu.com/ubuntu jammy-updates/main Translation-en
+Ign:10 http://us.archive.ubuntu.com/ubuntu jammy-updates/main amd64 c-n-f Metadata
+Ign:11 http://us.archive.ubuntu.com/ubuntu jammy-updates/restricted amd64 Packages
+Ign:12 http://us.archive.ubuntu.com/ubuntu jammy-updates/restricted Translation-en
+Ign:13 http://us.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 Packages
+Ign:14 http://us.archive.ubuntu.com/ubuntu jammy-updates/universe Translation-en
+Ign:15 http://us.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 c-n-f Metadata
+Ign:16 http://us.archive.ubuntu.com/ubuntu jammy-backports/universe amd64 Packages
+Ign:17 http://us.archive.ubuntu.com/ubuntu jammy-backports/universe Translation-en
+Ign:18 http://us.archive.ubuntu.com/ubuntu jammy-backports/universe amd64 c-n-f Metadata
+Ign:19 http://us.archive.ubuntu.com/ubuntu jammy-security/main amd64 Packages
+Ign:20 http://us.archive.ubuntu.com/ubuntu jammy-security/main Translation-en
+Ign:21 http://us.archive.ubuntu.com/ubuntu jammy-security/main amd64 c-n-f Metadata
+Ign:22 http://us.archive.ubuntu.com/ubuntu jammy-security/restricted amd64 Packages
+Ign:23 http://us.archive.ubuntu.com/ubuntu jammy-security/restricted Translation-en
+Ign:24 http://us.archive.ubuntu.com/ubuntu jammy-security/universe amd64 Packages
+Ign:25 http://us.archive.ubuntu.com/ubuntu jammy-security/universe Translation-en
+Ign:26 http://us.archive.ubuntu.com/ubuntu jammy-security/universe amd64 c-n-f Metadata
+Ign:9 http://us.archive.ubuntu.com/ubuntu jammy-updates/main Translation-en
+Ign:10 http://us.archive.ubuntu.com/ubuntu jammy-updates/main amd64 c-n-f Metadata
+Ign:11 http://us.archive.ubuntu.com/ubuntu jammy-updates/restricted amd64 Packages
+Ign:12 http://us.archive.ubuntu.com/ubuntu jammy-updates/restricted Translation-en
+Ign:13 http://us.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 Packages
+Ign:14 http://us.archive.ubuntu.com/ubuntu jammy-updates/universe Translation-en
+Ign:15 http://us.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 c-n-f Metadata
+Ign:16 http://us.archive.ubuntu.com/ubuntu jammy-backports/universe amd64 Packages
+Ign:17 http://us.archive.ubuntu.com/ubuntu jammy-backports/universe Translation-en
+Ign:18 http://us.archive.ubuntu.com/ubuntu jammy-backports/universe amd64 c-n-f Metadata
+Ign:19 http://us.archive.ubuntu.com/ubuntu jammy-security/main amd64 Packages
+Ign:20 http://us.archive.ubuntu.com/ubuntu jammy-security/main Translation-en
+Ign:21 http://us.archive.ubuntu.com/ubuntu jammy-security/main amd64 c-n-f Metadata
+Ign:22 http://us.archive.ubuntu.com/ubuntu jammy-security/restricted amd64 Packages
+Ign:23 http://us.archive.ubuntu.com/ubuntu jammy-security/restricted Translation-en
+Ign:24 http://us.archive.ubuntu.com/ubuntu jammy-security/universe amd64 Packages
+Ign:25 http://us.archive.ubuntu.com/ubuntu jammy-security/universe Translation-en
+Ign:26 http://us.archive.ubuntu.com/ubuntu jammy-security/universe amd64 c-n-f Metadata
+Ign:9 http://us.archive.ubuntu.com/ubuntu jammy-updates/main Translation-en
+Ign:10 http://us.archive.ubuntu.com/ubuntu jammy-updates/main amd64 c-n-f Metadata
+Ign:11 http://us.archive.ubuntu.com/ubuntu jammy-updates/restricted amd64 Packages
+Ign:12 http://us.archive.ubuntu.com/ubuntu jammy-updates/restricted Translation-en
+Ign:13 http://us.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 Packages
+Ign:14 http://us.archive.ubuntu.com/ubuntu jammy-updates/universe Translation-en
+Ign:15 http://us.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 c-n-f Metadata
+Ign:16 http://us.archive.ubuntu.com/ubuntu jammy-backports/universe amd64 Packages
+Ign:17 http://us.archive.ubuntu.com/ubuntu jammy-backports/universe Translation-en
+Ign:18 http://us.archive.ubuntu.com/ubuntu jammy-backports/universe amd64 c-n-f Metadata
+Ign:19 http://us.archive.ubuntu.com/ubuntu jammy-security/main amd64 Packages
+Ign:20 http://us.archive.ubuntu.com/ubuntu jammy-security/main Translation-en
+Ign:21 http://us.archive.ubuntu.com/ubuntu jammy-security/main amd64 c-n-f Metadata
+Ign:22 http://us.archive.ubuntu.com/ubuntu jammy-security/restricted amd64 Packages
+Ign:23 http://us.archive.ubuntu.com/ubuntu jammy-security/restricted Translation-en
+Ign:24 http://us.archive.ubuntu.com/ubuntu jammy-security/universe amd64 Packages
+Ign:25 http://us.archive.ubuntu.com/ubuntu jammy-security/universe Translation-en
+Ign:26 http://us.archive.ubuntu.com/ubuntu jammy-security/universe amd64 c-n-f Metadata
+Ign:9 http://us.archive.ubuntu.com/ubuntu jammy-updates/main Translation-en
+Ign:9 http://us.archive.ubuntu.com/ubuntu jammy-updates/main Translation-en
+Ign:9 http://us.archive.ubuntu.com/ubuntu jammy-updates/main Translation-en
+Ign:9 http://us.archive.ubuntu.com/ubuntu jammy-updates/main Translation-en
+Ign:9 http://us.archive.ubuntu.com/ubuntu jammy-updates/main Translation-en
+Err:9 http://us.archive.ubuntu.com/ubuntu jammy-updates/main Translation-en
+  Connection failed [IP: 185.125.190.83 80]
+Ign:16 http://us.archive.ubuntu.com/ubuntu jammy-backports/universe amd64 Packages
+Ign:17 http://us.archive.ubuntu.com/ubuntu jammy-backports/universe Translation-en
+Ign:16 http://us.archive.ubuntu.com/ubuntu jammy-backports/universe amd64 Packages
+Ign:18 http://us.archive.ubuntu.com/ubuntu jammy-backports/universe amd64 c-n-f Metadata
+Ign:17 http://us.archive.ubuntu.com/ubuntu jammy-backports/universe Translation-en
+Ign:19 http://us.archive.ubuntu.com/ubuntu jammy-security/main amd64 Packages
+Ign:16 http://us.archive.ubuntu.com/ubuntu jammy-backports/universe amd64 Packages
+Ign:18 http://us.archive.ubuntu.com/ubuntu jammy-backports/universe amd64 c-n-f Metadata
+Ign:20 http://us.archive.ubuntu.com/ubuntu jammy-security/main Translation-en
+Ign:17 http://us.archive.ubuntu.com/ubuntu jammy-backports/universe Translation-en
+Ign:21 http://us.archive.ubuntu.com/ubuntu jammy-security/main amd64 c-n-f Metadata
+Ign:19 http://us.archive.ubuntu.com/ubuntu jammy-security/main amd64 Packages
+Ign:22 http://us.archive.ubuntu.com/ubuntu jammy-security/restricted amd64 Packages
+Ign:16 http://us.archive.ubuntu.com/ubuntu jammy-backports/universe amd64 Packages
+Ign:23 http://us.archive.ubuntu.com/ubuntu jammy-security/restricted Translation-en
+Ign:24 http://us.archive.ubuntu.com/ubuntu jammy-security/universe amd64 Packages
+Ign:18 http://us.archive.ubuntu.com/ubuntu jammy-backports/universe amd64 c-n-f Metadata
+Ign:20 http://us.archive.ubuntu.com/ubuntu jammy-security/main Translation-en
+Ign:25 http://us.archive.ubuntu.com/ubuntu jammy-security/universe Translation-en
+Ign:26 http://us.archive.ubuntu.com/ubuntu jammy-security/universe amd64 c-n-f Metadata
+Ign:17 http://us.archive.ubuntu.com/ubuntu jammy-backports/universe Translation-en
+Ign:21 http://us.archive.ubuntu.com/ubuntu jammy-security/main amd64 c-n-f Metadata
+Ign:19 http://us.archive.ubuntu.com/ubuntu jammy-security/main amd64 Packages
+Ign:22 http://us.archive.ubuntu.com/ubuntu jammy-security/restricted amd64 Packages
+Ign:16 http://us.archive.ubuntu.com/ubuntu jammy-backports/universe amd64 Packages
+Ign:23 http://us.archive.ubuntu.com/ubuntu jammy-security/restricted Translation-en
+Ign:24 http://us.archive.ubuntu.com/ubuntu jammy-security/universe amd64 Packages
+Err:18 http://us.archive.ubuntu.com/ubuntu jammy-backports/universe amd64 c-n-f Metadata
+  Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::101). - connect (101: Network is unreachable) Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::102). - connect (101: Network is unreachable) Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::103). - connect (101: Network is unreachable) [IP: 185.125.190.83 80]
+Ign:20 http://us.archive.ubuntu.com/ubuntu jammy-security/main Translation-en
+Ign:25 http://us.archive.ubuntu.com/ubuntu jammy-security/universe Translation-en
+Ign:26 http://us.archive.ubuntu.com/ubuntu jammy-security/universe amd64 c-n-f Metadata
+Ign:17 http://us.archive.ubuntu.com/ubuntu jammy-backports/universe Translation-en
+Ign:21 http://us.archive.ubuntu.com/ubuntu jammy-security/main amd64 c-n-f Metadata
+Ign:19 http://us.archive.ubuntu.com/ubuntu jammy-security/main amd64 Packages
+Ign:22 http://us.archive.ubuntu.com/ubuntu jammy-security/restricted amd64 Packages
+Err:16 http://us.archive.ubuntu.com/ubuntu jammy-backports/universe amd64 Packages
+  Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::101). - connect (101: Network is unreachable) Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::102). - connect (101: Network is unreachable) Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::103). - connect (101: Network is unreachable) [IP: 185.125.190.83 80]
+Ign:23 http://us.archive.ubuntu.com/ubuntu jammy-security/restricted Translation-en
+Ign:24 http://us.archive.ubuntu.com/ubuntu jammy-security/universe amd64 Packages
+Ign:20 http://us.archive.ubuntu.com/ubuntu jammy-security/main Translation-en
+Ign:25 http://us.archive.ubuntu.com/ubuntu jammy-security/universe Translation-en
+Ign:26 http://us.archive.ubuntu.com/ubuntu jammy-security/universe amd64 c-n-f Metadata
+Err:21 http://us.archive.ubuntu.com/ubuntu jammy-security/main amd64 c-n-f Metadata
+  Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::101). - connect (101: Network is unreachable) Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::102). - connect (101: Network is unreachable) Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::103). - connect (101: Network is unreachable) [IP: 185.125.190.83 80]
+Ign:19 http://us.archive.ubuntu.com/ubuntu jammy-security/main amd64 Packages
+Err:22 http://us.archive.ubuntu.com/ubuntu jammy-security/restricted amd64 Packages
+  Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::101). - connect (101: Network is unreachable) Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::102). - connect (101: Network is unreachable) Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::103). - connect (101: Network is unreachable) [IP: 185.125.190.83 80]
+Err:23 http://us.archive.ubuntu.com/ubuntu jammy-security/restricted Translation-en
+  Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::101). - connect (101: Network is unreachable) Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::102). - connect (101: Network is unreachable) Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::103). - connect (101: Network is unreachable) [IP: 185.125.190.83 80]
+Err:24 http://us.archive.ubuntu.com/ubuntu jammy-security/universe amd64 Packages
+  Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::101). - connect (101: Network is unreachable) Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::102). - connect (101: Network is unreachable) Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::103). - connect (101: Network is unreachable) [IP: 185.125.190.83 80]
+Ign:20 http://us.archive.ubuntu.com/ubuntu jammy-security/main Translation-en
+Err:25 http://us.archive.ubuntu.com/ubuntu jammy-security/universe Translation-en
+  Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::101). - connect (101: Network is unreachable) Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::102). - connect (101: Network is unreachable) Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::103). - connect (101: Network is unreachable) [IP: 185.125.190.83 80]
+Err:26 http://us.archive.ubuntu.com/ubuntu jammy-security/universe amd64 c-n-f Metadata
+  Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::101). - connect (101: Network is unreachable) Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::102). - connect (101: Network is unreachable) Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::103). - connect (101: Network is unreachable) [IP: 185.125.190.83 80]
+Fetched 3,786 kB in 5min 47s (10.9 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+230 packages can be upgraded. Run 'apt list --upgradable' to see them.
+W: Tried to start delayed item http://us.archive.ubuntu.com/ubuntu jammy-backports/universe amd64 Packages, but failed
+W: Tried to start delayed item http://us.archive.ubuntu.com/ubuntu jammy-backports/universe amd64 Packages, but failed
+W: Tried to start delayed item http://us.archive.ubuntu.com/ubuntu jammy-backports/universe amd64 Packages, but failed
+W: Failed to fetch http://us.archive.ubuntu.com/ubuntu/dists/jammy-updates/main/i18n/Translation-en  Connection failed [IP: 185.125.190.83 80]
+W: Failed to fetch http://us.archive.ubuntu.com/ubuntu/dists/jammy-backports/universe/binary-amd64/Packages  Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::101). - connect (101: Network is unreachable) Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::102). - connect (101: Network is unreachable) Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::103). - connect (101: Network is unreachable) [IP: 185.125.190.83 80]
+W: Failed to fetch http://us.archive.ubuntu.com/ubuntu/dists/jammy-backports/universe/cnf/Commands-amd64  Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::101). - connect (101: Network is unreachable) Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::102). - connect (101: Network is unreachable) Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::103). - connect (101: Network is unreachable) [IP: 185.125.190.83 80]
+W: Failed to fetch http://us.archive.ubuntu.com/ubuntu/dists/jammy-security/main/cnf/Commands-amd64  Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::101). - connect (101: Network is unreachable) Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::102). - connect (101: Network is unreachable) Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::103). - connect (101: Network is unreachable) [IP: 185.125.190.83 80]
+W: Failed to fetch http://us.archive.ubuntu.com/ubuntu/dists/jammy-security/restricted/binary-amd64/Packages.gz  Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::101). - connect (101: Network is unreachable) Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::102). - connect (101: Network is unreachable) Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::103). - connect (101: Network is unreachable) [IP: 185.125.190.83 80]
+W: Failed to fetch http://us.archive.ubuntu.com/ubuntu/dists/jammy-security/restricted/i18n/Translation-en.gz  Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::101). - connect (101: Network is unreachable) Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::102). - connect (101: Network is unreachable) Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::103). - connect (101: Network is unreachable) [IP: 185.125.190.83 80]
+W: Failed to fetch http://us.archive.ubuntu.com/ubuntu/dists/jammy-security/universe/binary-amd64/Packages.gz  Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::101). - connect (101: Network is unreachable) Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::102). - connect (101: Network is unreachable) Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::103). - connect (101: Network is unreachable) [IP: 185.125.190.83 80]
+W: Failed to fetch http://us.archive.ubuntu.com/ubuntu/dists/jammy-security/universe/i18n/Translation-en.gz  Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::101). - connect (101: Network is unreachable) Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::102). - connect (101: Network is unreachable) Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::103). - connect (101: Network is unreachable) [IP: 185.125.190.83 80]
+W: Failed to fetch http://us.archive.ubuntu.com/ubuntu/dists/jammy-security/universe/cnf/Commands-amd64  Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::101). - connect (101: Network is unreachable) Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::102). - connect (101: Network is unreachable) Cannot initiate the connection to us.archive.ubuntu.com:80 (2620:2d:4002:1::103). - connect (101: Network is unreachable) [IP: 185.125.190.83 80]
+W: Some index files failed to download. They have been ignored, or old ones used instead.
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Reading package lists...
+Building dependency tree...
+Reading state information...
+numactl is already the newest version (2.0.14-3ubuntu2).
+0 upgraded, 0 newly installed, 0 to remove and 230 not upgraded.
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Reading package lists...
+Building dependency tree...
+Reading state information...
+libgoogle-glog-dev is already the newest version (0.5.0+really0.4.0-2).
+0 upgraded, 0 newly installed, 0 to remove and 230 not upgraded.
+Requirement already satisfied: aiohttp in /usr/local/lib/python3.10/dist-packages (3.13.5)
+Requirement already satisfied: aiosignal>=1.4.0 in /usr/local/lib/python3.10/dist-packages (from aiohttp) (1.4.0)
+Requirement already satisfied: multidict<7.0,>=4.5 in /usr/local/lib/python3.10/dist-packages (from aiohttp) (6.7.1)
+Requirement already satisfied: attrs>=17.3.0 in /usr/local/lib/python3.10/dist-packages (from aiohttp) (26.1.0)
+Requirement already satisfied: frozenlist>=1.1.1 in /usr/local/lib/python3.10/dist-packages (from aiohttp) (1.8.0)
+Requirement already satisfied: async-timeout<6.0,>=4.0 in /usr/local/lib/python3.10/dist-packages (from aiohttp) (5.0.1)
+Requirement already satisfied: aiohappyeyeballs>=2.5.0 in /usr/local/lib/python3.10/dist-packages (from aiohttp) (2.6.1)
+Requirement already satisfied: propcache>=0.2.0 in /usr/local/lib/python3.10/dist-packages (from aiohttp) (0.4.1)
+Requirement already satisfied: yarl<2.0,>=1.17.0 in /usr/local/lib/python3.10/dist-packages (from aiohttp) (1.23.0)
+Requirement already satisfied: typing-extensions>=4.2 in /usr/local/lib/python3.10/dist-packages (from aiosignal>=1.4.0->aiohttp) (4.15.0)
+Requirement already satisfied: idna>=2.0 in /usr/local/lib/python3.10/dist-packages (from yarl<2.0,>=1.17.0->aiohttp) (3.11)
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+[2026-04-16 12:02:26] SKIP hotel
+[2026-04-16 12:02:26] SKIP social
+[2026-04-16 12:02:26] SKIP tao
+[2026-04-16 12:02:26] SKIP wiki
+[2026-04-16 12:02:26] SKIP webserving
+[2026-04-16 12:02:26] SKIP datacaching
+[2026-04-16 12:02:26] === CloudSuite Data Serving (Cassandra + YCSB) ===
+[2026-04-16 12:02:26] dataserving general_low (TARGET_RPS=100)
+[2026-04-16 12:02:26]   → run_dataserving_w_perf.sh TARGET_RPS=100 RUN_SECS=15 RECORD_COUNT=10000 PERF_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260416_115633/dataserving/general_low/perf_mpki.csv PERF_TS_FILE=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260416_115633/dataserving/general_low/ts.txt 
+[2026-04-16 12:03:48] dataserving general_med (TARGET_RPS=100)
+[2026-04-16 12:03:48]   → run_dataserving_w_perf.sh TARGET_RPS=100 RUN_SECS=15 RECORD_COUNT=10000 PERF_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260416_115633/dataserving/general_med/perf_mpki.csv PERF_TS_FILE=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260416_115633/dataserving/general_med/ts.txt 
+[2026-04-16 12:03:52] dataserving general_high (TARGET_RPS=100)
+[2026-04-16 12:03:52]   → run_dataserving_w_perf.sh TARGET_RPS=100 RUN_SECS=15 RECORD_COUNT=10000 PERF_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260416_115633/dataserving/general_high/perf_mpki.csv PERF_TS_FILE=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260416_115633/dataserving/general_high/ts.txt 
+[2026-04-16 12:03:56] dataserving uksplit
+[2026-04-16 12:03:56]   → run_dataserving_uksplit.sh TARGET_RPS=100 RUN_SECS=15 RECORD_COUNT=10000 PERF_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260416_115633/dataserving/uksplit/perf_uksplit.csv PERF_TS_FILE=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260416_115633/dataserving/uksplit/ts.txt 
+[2026-04-16 12:04:00] dataserving offcpu
+[2026-04-16 12:04:00]   → run_dataserving_offcpu.sh TARGET_RPS=100 RUN_SECS=15 RECORD_COUNT=10000 OFFCPU_DATA=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260416_115633/dataserving/offcpu/perf_offcpu.data OFFCPU_TXT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260416_115633/dataserving/offcpu/perf_offcpu.txt 
+[2026-04-16 12:04:04] SKIP dataserving
+[2026-04-16 12:04:04] ======================================================
+[2026-04-16 12:04:04] All benchmarks for ibrs_only_bin complete.
+[2026-04-16 12:04:04] ======================================================
+[2026-04-16 12:04:04] Rebooting to next kernel: retibrs_bin
+[2026-04-16 12:04:04]   grub-reboot: Advanced options for Ubuntu>Ubuntu, with Linux 6.13.8-retibrs_bin

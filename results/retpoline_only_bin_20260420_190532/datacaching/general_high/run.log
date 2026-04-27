@@ -1,0 +1,37 @@
+[2026-04-21 12:42:46] Run directory: /proj/microbench25-PG0/ApplePie/homecopy/results/retpoline_only_bin_20260420_190532/datacaching/general_high/datacaching_1776789766_c9e05ec7
+[2026-04-21 12:42:46] Cleaning up any existing data-caching containers...
+[2026-04-21 12:42:48] Ensuring server config directory at /users/ApplePie/dc_servers...
+[2026-04-21 12:42:48] docker_servers.txt already exists at /users/ApplePie/dc_servers/docker_servers.txt
+[2026-04-21 12:42:48] Starting data-caching server container dc-server on CPUs 0...
+dea3034ac981412ef18fbc0157855536d230a87f393874c3d1ff80c76a19aeb6
+[2026-04-21 12:42:49] Server started:
+dc-server         Up Less than a second   
+[2026-04-21 12:42:49] Starting client container dc-client1 on CPUs 1...
+72e766b6921980d9f49e51c324880a5a370d3171503c0b0cbccc3756310496e2
+[2026-04-21 12:42:50] Starting client container dc-client2 on CPUs 2...
+2d204bb82ee08d570198b898db9dcd01e26cbfd679f9128befc29d452723602f
+[2026-04-21 12:42:52] Clients started:
+dc-client2        Up Less than a second
+dc-client1        Up 1 second
+[2026-04-21 12:42:52] Warming server via client1 (S&W mode)...
+[2026-04-21 12:42:52] Params: S=28, D=10240, w=8
+[2026-04-21 12:52:37] Warmup completed. Warmup log: /proj/microbench25-PG0/ApplePie/homecopy/results/retpoline_only_bin_20260420_190532/datacaching/general_high/datacaching_1776789766_c9e05ec7/warmup_client1.log
+[2026-04-21 12:52:37] Ensuring dataset + warmup in client2 (S&W mode)...
+[2026-04-21 12:59:18] Client2 warmup completed. Warmup log: /proj/microbench25-PG0/ApplePie/homecopy/results/retpoline_only_bin_20260420_190532/datacaching/general_high/datacaching_1776789766_c9e05ec7/warmup_client2.log
+[2026-04-21 12:59:18] CloudSuite Data Caching: PERF_START_TS 1776790758.071624763
+[2026-04-21 12:59:18] Starting perf for server on CPUs 0 → /proj/microbench25-PG0/ApplePie/homecopy/results/retpoline_only_bin_20260420_190532/datacaching/general_high/datacaching_1776789766_c9e05ec7/perf_cloudsuite_datacaching_server_cpus_0.csv
+[2026-04-21 12:59:18] Starting perf for client1 on CPUs 1 → /proj/microbench25-PG0/ApplePie/homecopy/results/retpoline_only_bin_20260420_190532/datacaching/general_high/datacaching_1776789766_c9e05ec7/perf_cloudsuite_datacaching_client1_cpus_1.csv
+[2026-04-21 12:59:18] Starting perf for client2 on CPUs 2 → /proj/microbench25-PG0/ApplePie/homecopy/results/retpoline_only_bin_20260420_190532/datacaching/general_high/datacaching_1776789766_c9e05ec7/perf_cloudsuite_datacaching_client2_cpus_2.csv
+[2026-04-21 12:59:18] Starting RPS workload on both clients for 120s...
+[2026-04-21 12:59:18] Params: S=28, g=0.8, c=200, w=8, r=80000 per client
+[2026-04-21 12:59:18] Waiting for client workloads to finish...
+[2026-04-21 13:01:18] Client workloads done.
+[2026-04-21 13:01:18] Client latency logs:
+[2026-04-21 13:01:18]   client1: /proj/microbench25-PG0/ApplePie/homecopy/results/retpoline_only_bin_20260420_190532/datacaching/general_high/datacaching_1776789766_c9e05ec7/client1_rps.log
+[2026-04-21 13:01:18]   client2: /proj/microbench25-PG0/ApplePie/homecopy/results/retpoline_only_bin_20260420_190532/datacaching/general_high/datacaching_1776789766_c9e05ec7/client2_rps.log
+[2026-04-21 13:01:18] Waiting for 3 perf instance(s) to finish...
+[2026-04-21 13:01:28] CloudSuite Data Caching: PERF_DONE_TS 1776790888.115297055
+[2026-04-21 13:01:28] Perf CSVs written under: /proj/microbench25-PG0/ApplePie/homecopy/results/retpoline_only_bin_20260420_190532/datacaching/general_high/datacaching_1776789766_c9e05ec7
+[2026-04-21 13:01:28] Saving server logs to /proj/microbench25-PG0/ApplePie/homecopy/results/retpoline_only_bin_20260420_190532/datacaching/general_high/datacaching_1776789766_c9e05ec7/server_latency.log (Memcached does not expose per-request latency; this is its stdout/stats).
+[2026-04-21 13:01:28] Run config saved to /proj/microbench25-PG0/ApplePie/homecopy/results/retpoline_only_bin_20260420_190532/datacaching/general_high/datacaching_1776789766_c9e05ec7/run_config.txt
+[2026-04-21 13:01:28] Done. Per-run artifacts are in: /proj/microbench25-PG0/ApplePie/homecopy/results/retpoline_only_bin_20260420_190532/datacaching/general_high/datacaching_1776789766_c9e05ec7

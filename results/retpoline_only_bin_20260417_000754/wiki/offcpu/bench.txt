@@ -1,0 +1,9 @@
+Will run 1 job(s)
+Running "oss_performance_mediawiki_mlp": Tuned +MLP run for oss_performance_mediawiki
+Job execution command: ['./packages/mediawiki/run.sh', '-r/usr/local/hphpi/legacy/bin/hhvm', '-nnginx', '-L', 'wrk', '-s', 'benchmarks/oss_performance_mediawiki/wrk/wrk', '-R0', '-c16', '--', '--mediawiki-mlp', '--client-duration=10m', '--client-timeout=11m', '--run-as-root', '--i-am-not-benchmarking']
+stdout:
+	1
+stderr:
+	Job for mariadb.service failed because the control process exited with error code.
+	See "systemctl status mariadb.service" and "journalctl -xeu mariadb.service" for details.
+	Make sure either 'mariadb' or 'mysql' is running.

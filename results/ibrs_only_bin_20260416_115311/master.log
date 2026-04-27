@@ -1,0 +1,9 @@
+[2026-04-16 11:53:11] ======================================================
+[2026-04-16 11:53:11] Kernel: 6.13.8-ibrs_only_bin  tag: ibrs_only_bin
+[2026-04-16 11:53:11] Results: /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260416_115311
+[2026-04-16 11:53:11] TEST_MODE: 1
+[2026-04-16 11:53:11] ======================================================
+Linux node0.applepie-298064.microbench25-pg0.clemson.cloudlab.us 6.13.8-ibrs_only_bin #1 SMP PREEMPT_DYNAMIC Mon Apr  6 15:42:17 EDT 2026 x86_64 x86_64 x86_64 GNU/Linux
+pti=off mds=off tsx_async_abort=off mmio_stale_data=off gather_data_sampling=off spec_store_bypass_disable=off l1tf=off itlb_multihit=off retbleed=off spectre_bhi=off spec_rstack_overflow=off spectre_v2=ibrs spectre_v2_user=off console=ttyS0,115200 BOOT_IMAGE=/boot/vmlinuz-6.13.8-ibrs_only_bin root=UUID=571337a8-0ea6-44bd-9cfc-6cb9719427c1 ro console=ttyS0,115200 emulabcnet=3c:fd:fe:55:e9:e0
+[2026-04-16 11:53:11] Sourcing DCPerf setup.sh
+/proj/microbench25-PG0/ApplePie/homecopy/DCPerf/setup.sh: line 7: LD_LIBRARY_PATH: unbound variable

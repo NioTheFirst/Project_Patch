@@ -1,0 +1,8 @@
+[2026-04-16 12:03:56] Data Serving uksplit: SERVER_IP=130.127.133.235
+[2026-04-16 12:03:56] TARGET_RPS=100, RUN_SECS=15, OP_COUNT=1500
+[2026-04-16 12:03:57] Starting Cassandra server...
+b24315b2b522e46775cd2abf505a68eb55fdac72ffef5b83ed4d9322f88ccebc
+[2026-04-16 12:03:58] Populating database (10000 records)...
+docker: Error response from daemon: failed to create task for container: failed to create shim task: OCI runtime create failed: runc create failed: unable to start container process: error during container init: exec: "warmup.sh": executable file not found in $PATH: unknown
+
+Run 'docker run --help' for more information

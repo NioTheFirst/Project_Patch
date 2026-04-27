@@ -1,0 +1,14 @@
+run_name=datacaching_1776789766_c9e05ec7
+run_ts=1776789766
+server_cpus=0
+client1_cpus=1
+client2_cpus=2
+scale_factor=28
+server_mem_mb=10240
+client_threads=8
+connections=200
+get_ratio=0.8
+rps_per_client=80000
+run_secs=120
+kernel_release=6.13.8-retpoline_only_bin
+kernel_cmdline=pti=off mds=off tsx_async_abort=off mmio_stale_data=off gather_data_sampling=off spec_store_bypass_disable=off l1tf=off itlb_multihit=off retbleed=off spectre_bhi=off spec_rstack_overflow=off spectre_v2=retpoline spectre_v2_user=off console=ttyS0,115200 BOOT_IMAGE=/boot/vmlinuz-6.13.8-retpoline_only_bin root=UUID=571337a8-0ea6-44bd-9cfc-6cb9719427c1 ro console=ttyS0,115200 emulabcnet=3c:fd:fe:55:e9:e0

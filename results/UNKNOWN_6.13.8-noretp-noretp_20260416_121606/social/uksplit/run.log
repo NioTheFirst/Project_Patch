@@ -1,0 +1,67 @@
+== cooldown: 3s ==
+UKSPLIT_PERF_START_TS 1776356594.101618145
+== RUN: duration=15s rate=10 ==
+Running 15s test @ http://127.0.0.1:8080
+  2 threads and 4 connections
+
+  Thread calibration: mean lat.: 2.263ms, rate sampling interval: 11ms
+  Thread calibration: mean lat.: 2.503ms, rate sampling interval: 12ms
+
+-----------------------------------------------------------------------
+Test Results @ http://127.0.0.1:8080 
+  Thread Stats   Avg      Stdev     99%   +/- Stdev
+    Latency     2.19ms    1.94ms   9.31ms   89.36%
+    Req/Sec     4.59     20.76    90.00     95.12%
+  Latency Distribution (HdrHistogram - Recorded Latency)
+ 50.000%    1.72ms
+ 75.000%    2.10ms
+ 90.000%    3.50ms
+ 99.000%    9.31ms
+ 99.900%    9.31ms
+ 99.990%    9.31ms
+ 99.999%    9.31ms
+100.000%    9.31ms
+
+  Detailed Percentile spectrum:
+       Value   Percentile   TotalCount 1/(1-Percentile)
+
+       0.523     0.000000            1         1.00
+       0.899     0.100000            5         1.11
+       1.031     0.200000           10         1.25
+       1.234     0.300000           15         1.43
+       1.433     0.400000           19         1.67
+       1.718     0.500000           24         2.00
+       1.743     0.550000           26         2.22
+       1.853     0.600000           29         2.50
+       1.943     0.650000           31         2.86
+       2.015     0.700000           33         3.33
+       2.175     0.750000           36         4.00
+       2.211     0.775000           37         4.44
+       2.245     0.800000           38         5.00
+       2.313     0.825000           39         5.71
+       2.421     0.850000           40         6.67
+       3.503     0.875000           42         8.00
+       3.503     0.887500           42         8.89
+       5.423     0.900000           43        10.00
+       5.423     0.912500           43        11.43
+       5.827     0.925000           44        13.33
+       7.935     0.937500           45        16.00
+       7.935     0.943750           45        17.78
+       7.935     0.950000           45        20.00
+       7.935     0.956250           45        22.86
+       8.295     0.962500           46        26.67
+       8.295     0.968750           46        32.00
+       8.295     0.971875           46        35.56
+       8.295     0.975000           46        40.00
+       8.295     0.978125           46        45.71
+       9.311     0.981250           47        53.33
+       9.311     1.000000           47          inf
+#[Mean    =        2.187, StdDeviation   =        1.936]
+#[Max     =        9.304, Total count    =           47]
+#[Buckets =           27, SubBuckets     =         2048]
+-----------------------------------------------------------------------
+  166 requests in 15.47s, 32.54KB read
+Requests/sec:     10.73  
+Transfer/sec:      2.10KB
+UKSPLIT_PERF_DONE_TS 1776356614.193415607
+uksplit CSV: /proj/microbench25-PG0/ApplePie/homecopy/results/UNKNOWN_6.13.8-noretp-noretp_20260416_121606/social/uksplit/perf_uksplit.csv

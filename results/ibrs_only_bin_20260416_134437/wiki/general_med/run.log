@@ -1,0 +1,7 @@
+usage: benchpress_cli.py [-h] [-b BENCHMARKS] [-j JOBS_FILE]
+                         [--toolchain-config TOOLCHAIN_FILE] [-u UUID]
+                         [-t TIMESTAMP] [-s HOOK_PATH] [-d HOOK_BG_DURATION]
+                         [-i ITERATION_NUM] [-o OVERRIDE_JOB_ARGS]
+                         [-r results dir] [--verbose] [--version]
+                         {list,report,run,install,clean,info,system_check} ...
+benchpress_cli.py: error: unrecognized arguments: -o client_threads=16

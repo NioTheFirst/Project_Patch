@@ -1,0 +1,4 @@
+Will run 1 job(s)
+role_input must be json dictionary format
+example input format for iperf:
+./benchpress run iperf --role client --role_input='{"server_hostname":"rtptest1234.prn1"}'

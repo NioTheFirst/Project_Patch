@@ -1,0 +1,115 @@
+================ MediaWiki config ================
+BENCH_NAME=oss_performance_mediawiki_mlp
+TOTAL_S=690
+
+PERF_STAT_ENABLE=1
+PERF_INTERVAL_MS=1000
+PERF_CPUS=2
+PERF_STAT_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/retibrs_bin_20260418_031645/wiki/mpki/perf_mpki.csv
+PERF_TS_FILE=/proj/microbench25-PG0/ApplePie/homecopy/results/retibrs_bin_20260418_031645/wiki/mpki/ts.txt
+
+PERF_OFFCPU_ENABLE=0
+PERF_OFFCPU_SCOPE=system
+TARGET_PID=
+PERF_OFFCPU_DATA=perf_offcpu_mediawiki.data
+PERF_OFFCPU_REPORT=perf_offcpu_mediawiki.txt
+PERF_REPORT_ERR=perf_mediawiki_report.err
+REPORT_HEADER_OUT=perf_offcpu_mediawiki_header.txt
+
+PROCSTAT_ENABLE=0
+PROCSTAT_CPU=2
+PROCSTAT_INTERVAL_MS=100
+PROCSTAT_OUT=procstat_mediawiki.csv
+
+BENCH_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/retibrs_bin_20260418_031645/wiki/mpki/bench.txt
+=================================================
+DCPerf MediaWiki: PERF_START_TS 1776517673.246257680
+[2026-04-18 09:07:53] Starting perf stat on CPUs 2 for 690s
+[2026-04-18 09:07:53] perf stat PID=1895247
+[2026-04-18 09:07:53] Running MediaWiki benchmark -> /proj/microbench25-PG0/ApplePie/homecopy/results/retibrs_bin_20260418_031645/wiki/mpki/bench.txt
+Will run 1 job(s)
+Running "oss_performance_mediawiki_mlp": Tuned +MLP run for oss_performance_mediawiki
+Job execution command: ['./packages/mediawiki/run.sh', '-r/usr/local/hphpi/legacy/bin/hhvm', '-nnginx', '-L', 'wrk', '-s', 'benchmarks/oss_performance_mediawiki/wrk/wrk', '-R0', '-c16', '--', '--mediawiki-mlp', '--client-duration=10m', '--client-timeout=11m', '--run-as-root', '--i-am-not-benchmarking']
+stdout:
+	1
+	{
+	    "Combined": {
+	        "Wrk requests": 418469,
+	        "Wrk wall sec": 600.09,
+	        "Wrk RPS": 697.34,
+	        "Wrk successful requests": 401025,
+	        "Wrk failed requests": 17444,
+	        "Nginx hits": 418485,
+	        "Nginx avg bytes": 158902.32686237,
+	        "Nginx avg time": 0.020609699272396,
+	        "Nginx P50 time": 0.018,
+	        "Nginx P90 time": 0.038,
+	        "Nginx P95 time": 0.041,
+	        "Nginx P99 time": 0.044,
+	        "Nginx 200": 401041,
+	        "Nginx 499": 3,
+	        "Nginx 404": 17441,
+	        "canonical": 0
+	    }
+	}
+stderr:
+
+[...trimmed to last 50 lines...]
+	
+	*****************************************************
+	** 2026-04-18 09:13:00 EDT
+	** Wrk output: /tmp/hhvm-nginxY7KUZa/wrk_warmupTQS8kR
+	
+	***************************************************
+	** 2026-04-18 09:13:00 EDT
+	** Extending warmup, server is not done warming up.
+	
+	****************************************
+	** 2026-04-18 09:13:03 EDT
+	** Starting wrk for multi request warmup
+	command to run: timeout '--signal=9' '11m' '/proj/microbench25-PG0/ApplePie/homecopy/DCPerf/benchmarks/oss_performance_mediawiki/wrk/wrk' '-c' '16' '-d' '10' '-s' 'scripts/multi-request-txt.lua' 'http://localhost:8090' '--' '/tmp/hhvm-nginxY7KUZa/urlsB8sp9L'
+	
+	*****************************************************
+	** 2026-04-18 09:13:13 EDT
+	** Wrk output: /tmp/hhvm-nginxY7KUZa/wrk_warmupbI6kSk
+	
+	****************************************
+	** 2026-04-18 09:13:13 EDT
+	** Server warmed, checking queue status.
+	
+	****************************
+	** 2026-04-18 09:13:13 EDT
+	** Clearing nginx access.log
+	
+	*******************************************************************************************************************
+	** 2026-04-18 09:13:13 EDT
+	** Starting execution of command: /proj/microbench25-PG0/ApplePie/homecopy/DCPerf/packages/mediawiki/perf-record.sh
+	
+	*****************************
+	** 2026-04-18 09:13:43 EDT
+	** Starting wrk for benchmark
+	command to run: timeout '--signal=9' '11m' '/proj/microbench25-PG0/ApplePie/homecopy/DCPerf/benchmarks/oss_performance_mediawiki/wrk/wrk' '-c' '16' '-t' '16' '-s' 'scripts/multi-request-txt.lua' '-d' '10m' 'http://localhost:8090' '--' '/tmp/hhvm-nginxY7KUZa/urlsBybIbd'
+	
+	**********************************************
+	** 2026-04-18 09:23:44 EDT
+	** Wrk output: /tmp/hhvm-nginxY7KUZa/wrkO0tlIa
+	
+	**************************
+	** 2026-04-18 09:23:44 EDT
+	** Collecting results
+	
+	**************************
+	** 2026-04-18 09:23:45 EDT
+	** Collecting TC/PCRE data
+	
+	***************************
+	** 2026-04-18 09:23:46 EDT
+	** There is no tearDownTest
+Results Report:
+{"machines": [{"hostname": "node0.applepie-298064.microbench25-pg0.clemson.cloudlab.us", "os_release_name": "Ubuntu 22.04.2 LTS", "os_distro": "ubuntu", "kernel_version": "6.13.8-retibrs_bin", "cpu_architecture": "x86_64", "cpu_model": "Intel(R) Xeon(R) Gold 6142 CPU @ 2.60GHz", "num_logical_cpus": "64", "mem_total_kib": "394822160 KiB"}], "metadata": {"L1d cache": "1 MiB (32 instances)", "L1i cache": "1 MiB (32 instances)", "L2 cache": "32 MiB (32 instances)", "L3 cache": "44 MiB (2 instances)"}, "run_id": "9b34b52c", "timestamp": 1776517673, "benchmark_name": "oss_performance_mediawiki_mlp", "benchmark_desc": "Tuned +MLP run for oss_performance_mediawiki", "benchmark_hooks": ["copymove: {'is_move': True, 'after': ['oss-performance/perf.data']}"], "benchmark_args": ["-r/usr/local/hphpi/legacy/bin/hhvm", "-nnginx", "-L wrk", "-s benchmarks/oss_performance_mediawiki/wrk/wrk", "-R0", "-c16", "--", "--mediawiki-mlp", "--client-duration=10m", "--client-timeout=11m", "--run-as-root", "--i-am-not-benchmarking", ""], "metrics": {"Combined": {"Wrk requests": 418469, "Wrk wall sec": 600.09, "Wrk RPS": 697.34, "Wrk successful requests": 401025, "Wrk failed requests": 17444, "Nginx hits": 418485, "Nginx avg bytes": 158902.32686237, "Nginx avg time": 0.020609699272396, "Nginx P50 time": 0.018, "Nginx P90 time": 0.038, "Nginx P95 time": 0.041, "Nginx P99 time": 0.044, "Nginx 200": 401041, "Nginx 499": 3, "Nginx 404": 17441, "canonical": 0}, "score": 0.5447968750000001}}
+Finished running "oss_performance_mediawiki_mlp": Tuned +MLP run for oss_performance_mediawiki with uuid: 9b34b52c
+[2026-04-18 09:23:47] perf stat PID=1895247 already exited
+DCPerf MediaWiki: PERF_DONE_TS 1776518627.626555722
+[2026-04-18 09:23:47] Done.
+[2026-04-18 09:23:47] perf stat CSV: /proj/microbench25-PG0/ApplePie/homecopy/results/retibrs_bin_20260418_031645/wiki/mpki/perf_mpki.csv
+[2026-04-18 09:23:47] benchmark stdout: /proj/microbench25-PG0/ApplePie/homecopy/results/retibrs_bin_20260418_031645/wiki/mpki/bench.txt

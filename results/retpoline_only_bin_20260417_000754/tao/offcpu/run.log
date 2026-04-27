@@ -1,0 +1,70 @@
+================ TaoBench config ================
+BENCH_NAME=tao_bench_standalone
+BENCH_INPUT_JSON={"clients_per_thread":200,"warmup_time":1200,"memsize":64,"test_time":600,"stats-interval":10,"timout_buffer":35}
+
+WARMUP_S=1200
+RUN_S=600
+BUFFER_S=35
+PERF_PAD_S=15
+TOTAL_S=1862
+
+PERF_STAT_ENABLE=0
+PERF_INTERVAL_MS=1000
+PERF_CPUS=0-63
+PERF_STAT_OUT=perf_kernel_allcores_tao_mpki_raw.csv
+PERF_TS_FILE=perf_start_ts.txt
+
+PERF_OFFCPU_ENABLE=1
+PERF_OFFCPU_SCOPE=system
+TARGET_PID=
+PERF_OFFCPU_DATA=/proj/microbench25-PG0/ApplePie/homecopy/results/retpoline_only_bin_20260417_000754/tao/offcpu/perf_offcpu.data
+PERF_OFFCPU_REPORT=/proj/microbench25-PG0/ApplePie/homecopy/results/retpoline_only_bin_20260417_000754/tao/offcpu/perf_offcpu.txt
+PERF_REPORT_ERR=perf_tao_report.err
+REPORT_HEADER_OUT=perf_offcpu_tao_header.txt
+
+PROCSTAT_ENABLE=0
+PROCSTAT_CPU=2
+PROCSTAT_INTERVAL_MS=100
+PROCSTAT_OUT=procstat_tao.csv
+
+BENCH_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/retpoline_only_bin_20260417_000754/tao/offcpu/bench.txt
+================================================
+[2026-04-17 04:39:29] Starting system-wide perf off-CPU profiling
+[2026-04-17 04:39:29] perf offcpu PID=732893
+[2026-04-17 04:39:29] Running TaoBench benchmark -> /proj/microbench25-PG0/ApplePie/homecopy/results/retpoline_only_bin_20260417_000754/tao/offcpu/bench.txt
+./benchpress_cli.py run tao_bench_standalone -i '{"clients_per_thread":200,"warmup_time":1200,"memsize":64,"test_time":600,"stats-interval":10,"timout_buffer":35}'
+Will run 1 job(s)
+Running "tao_bench_standalone": Spawns multiple Tao benchmark servers depending on the CPU core count. After executing this job, please see the tail of benchpress.log for instructions on starting clients. Clients start on the same instance. MAKE SURE to start clients within 1 minute.
+Unrecognized user input parameter 'stats-interval' for role ''
+Unrecognized user input parameter 'timout_buffer' for role ''
+Job execution command: ['./packages/tao_bench/run_standalone.py', '--num-servers=0', '--memsize=64', '--fast-threads-ratio=0.75', '--slow-to-fast-ratio=3', '--warmup-time=1200', '--test-time=600', '--num-clients=2', '--clients-per-thread=200', '--bind-cpu=1', '--bind-mem=1', '--stats-interval=5000', '--port-number-start=11211', '--disable-tls=0']
+stdout:
+	['numactl', '--cpunodebind', '0,1', '--membind', '0,1', 'taskset', '--cpu-list', '0-63', '/proj/microbench25-PG0/ApplePie/homecopy/DCPerf/packages/tao_bench/run.py', 'server', '--memsize', '64.0', '--nic-channel-ratio', '0.5', '--fast-threads-ratio', '0.75', '--dispatcher-to-fast-ratio', '0.25', '--slow-to-fast-ratio', '3.0', '--slow-threads-use-semaphore', '0', '--pin-threads', '0', '--interface-name', 'lo', '--stats-interval', '5000', '--timeout-buffer', '0', '--warmup-time', '1200', '--test-time', '600', '--disable-tls', '0', '--smart-nanosleep', '0', '--real', '--port-number', '11211', '--real']
+	Spawn server instance: numactl --cpunodebind 0,1 --membind 0,1 taskset --cpu-list 0-63 /proj/microbench25-PG0/ApplePie/homecopy/DCPerf/packages/tao_bench/run.py server --memsize 64.0 --nic-channel-ratio 0.5 --fast-threads-ratio 0.75 --dispatcher-to-fast-ratio 0.25 --slow-to-fast-ratio 3.0 --slow-threads-use-semaphore 0 --pin-threads 0 --interface-name lo --stats-interval 5000 --timeout-buffer 0 --warmup-time 1200 --test-time 600 --disable-tls 0 --smart-nanosleep 0 --real --port-number 11211 --real
+	{
+	    "spawned_instances": 1,
+	    "successful_instances": 1,
+	    "role": "server",
+	    "fast_qps": 399900.49354838714,
+	    "slow_qps": 50338.956451612896,
+	    "hit_ratio": 0.8881951449354052,
+	    "total_qps": 450239.45,
+	    "num_data_points": 62
+	}
+	
+stderr:
+	
+Results Report:
+{"machines": [{"hostname": "node0.applepie-298064.microbench25-pg0.clemson.cloudlab.us", "os_release_name": "Ubuntu 22.04.2 LTS", "os_distro": "ubuntu", "kernel_version": "6.13.8-retpoline_only_bin", "cpu_architecture": "x86_64", "cpu_model": "Intel(R) Xeon(R) Gold 6142 CPU @ 2.60GHz", "num_logical_cpus": "64", "mem_total_kib": "394822148 KiB"}], "metadata": {"L1d cache": "1 MiB (32 instances)", "L1i cache": "1 MiB (32 instances)", "L2 cache": "32 MiB (32 instances)", "L3 cache": "44 MiB (2 instances)"}, "run_id": "54774e75", "timestamp": 1776415169, "benchmark_name": "tao_bench_standalone", "benchmark_desc": "Spawns multiple Tao benchmark servers depending on the CPU core count. After executing this job, please see the tail of benchpress.log for instructions on starting clients. Clients start on the same instance. MAKE SURE to start clients within 1 minute.", "benchmark_hooks": ["copymove: {'is_move': True, 'after': ['benchmarks/tao_bench/server*.csv', 'tao-bench-server-*.log', 'client_*.log', 'perf.data']}"], "benchmark_args": ["--num-servers=0", "--memsize=64", "--fast-threads-ratio=0.75", "--slow-to-fast-ratio=3", "--warmup-time=1200", "--test-time=600", "--num-clients=2", "--clients-per-thread=200", "--bind-cpu=1", "--bind-mem=1", "--stats-interval=5000", "--port-number-start=11211", "--disable-tls=0"], "metrics": {"spawned_instances": 1, "successful_instances": 1, "role": "server", "fast_qps": 399900.49354838714, "slow_qps": 50338.956451612896, "hit_ratio": 0.8881951449354052, "total_qps": 450239.45, "num_data_points": 62, "score": 0.6592085651537335}}
+Finished running "tao_bench_standalone": Spawns multiple Tao benchmark servers depending on the CPU core count. After executing this job, please see the tail of benchpress.log for instructions on starting clients. Clients start on the same instance. MAKE SURE to start clients within 1 minute. with uuid: 54774e75
+[2026-04-17 05:10:28] Waiting for perf offcpu PID=732893
+[2026-04-17 05:16:13] Rendering off-CPU report to /proj/microbench25-PG0/ApplePie/homecopy/results/retpoline_only_bin_20260417_000754/tao/offcpu/perf_offcpu.txt
+run_tao_with_perf_offcpu.sh: line 215: 734859 Killed                  sudo perf report -i "${PERF_OFFCPU_DATA}" --stdio -n > "${PERF_OFFCPU_REPORT}" 2>> "${PERF_REPORT_ERR}"
+[2026-04-17 06:37:48] perf report failed; see perf_tao_report.err
+run_tao_with_perf_offcpu.sh: line 215: 737120 Killed                  sudo perf report -i "${PERF_OFFCPU_DATA}" --header > "${REPORT_HEADER_OUT}" 2>> "${PERF_REPORT_ERR}"
+[2026-04-17 07:47:37] perf report --header failed; see perf_tao_report.err
+DCPerf TaoBench: PERF_DONE_TS 1776426457.070563445
+[2026-04-17 07:47:37] Done.
+[2026-04-17 07:47:37] perf offcpu data: /proj/microbench25-PG0/ApplePie/homecopy/results/retpoline_only_bin_20260417_000754/tao/offcpu/perf_offcpu.data
+[2026-04-17 07:47:37] perf offcpu text: /proj/microbench25-PG0/ApplePie/homecopy/results/retpoline_only_bin_20260417_000754/tao/offcpu/perf_offcpu.txt
+[2026-04-17 07:47:37] benchmark stdout: /proj/microbench25-PG0/ApplePie/homecopy/results/retpoline_only_bin_20260417_000754/tao/offcpu/bench.txt

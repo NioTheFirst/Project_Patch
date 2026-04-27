@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(awk -F',' '{print $6}')",
+      "Bash(awk -F',' '{print $5}')",
+      "Bash(awk -F',' '{print $2}')",
+      "Bash(awk -F',' '{print $1}')",
+      "Read(//proj/microbench25-PG0/ApplePie/homecopy/**)",
+      "Read(//proj/microbench25-PG0/ApplePie/homecopy/results/**)",
+      "Bash(python3 *)"
+    ]
+  }
+}

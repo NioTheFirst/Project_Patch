@@ -1,0 +1,1562 @@
+# started on Mon Apr 20 08:06:32 2026
+
+1.001030124,CPU2,1982459778,,cycles:u,1002470676,100.00,,
+1.001030124,CPU2,1061667555,,cycles:k,1002465138,100.00,,
+1.001030124,CPU2,1817931945,,instructions:u,1002462692,100.00,0.92,insn per cycle
+1.001030124,CPU2,690686191,,instructions:k,1002460583,100.00,0.65,insn per cycle
+1.001030124,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+1.001030124,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+1.001030124,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+1.001030124,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+1.001030124,CPU2,1002.46,msec,task-clock,1002458412,100.00,1.002,CPUs utilized
+1.001030124,CPU2,419,,context-switches,1002458685,100.00,417.972,/sec
+1.001030124,CPU2,10,,cpu-migrations,1002458852,100.00,9.975,/sec
+1.001030124,CPU2,2249,,page-faults,1002458616,100.00,2.243,K/sec
+2.003601819,CPU2,2480022349,,cycles:u,1001247677,100.00,,
+2.003601819,CPU2,813544493,,cycles:k,1001247914,100.00,,
+2.003601819,CPU2,2939230106,,instructions:u,1001247828,100.00,1.19,insn per cycle
+2.003601819,CPU2,542288768,,instructions:k,1001247968,100.00,0.67,insn per cycle
+2.003601819,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+2.003601819,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+2.003601819,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+2.003601819,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+2.003601819,CPU2,1001.25,msec,task-clock,1001248158,100.00,1.001,CPUs utilized
+2.003601819,CPU2,26,,context-switches,1001248230,100.00,25.968,/sec
+2.003601819,CPU2,1,,cpu-migrations,1001247956,100.00,0.999,/sec
+2.003601819,CPU2,94608,,page-faults,1001248168,100.00,94.490,K/sec
+3.004781468,CPU2,2457826267,,cycles:u,1001174599,100.00,,
+3.004781468,CPU2,835526266,,cycles:k,1001174415,100.00,,
+3.004781468,CPU2,2915350727,,instructions:u,1001174844,100.00,1.19,insn per cycle
+3.004781468,CPU2,560250973,,instructions:k,1001174649,100.00,0.67,insn per cycle
+3.004781468,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+3.004781468,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+3.004781468,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+3.004781468,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+3.004781468,CPU2,1001.17,msec,task-clock,1001174675,100.00,1.001,CPUs utilized
+3.004781468,CPU2,14,,context-switches,1001174732,100.00,13.984,/sec
+3.004781468,CPU2,1,,cpu-migrations,1001175271,100.00,0.999,/sec
+3.004781468,CPU2,93854,,page-faults,1001175160,100.00,93.744,K/sec
+4.005953820,CPU2,2446520015,,cycles:u,1001184512,100.00,,
+4.005953820,CPU2,846877548,,cycles:k,1001184819,100.00,,
+4.005953820,CPU2,2916794149,,instructions:u,1001184535,100.00,1.19,insn per cycle
+4.005953820,CPU2,570053530,,instructions:k,1001184926,100.00,0.67,insn per cycle
+4.005953820,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+4.005953820,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+4.005953820,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+4.005953820,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+4.005953820,CPU2,1001.18,msec,task-clock,1001184811,100.00,1.001,CPUs utilized
+4.005953820,CPU2,20,,context-switches,1001184515,100.00,19.976,/sec
+4.005953820,CPU2,1,,cpu-migrations,1001184030,100.00,0.999,/sec
+4.005953820,CPU2,93372,,page-faults,1001184155,100.00,93.262,K/sec
+5.006445223,CPU2,2464565387,,cycles:u,1000489599,100.00,,
+5.006445223,CPU2,826522545,,cycles:k,1000489418,100.00,,
+5.006445223,CPU2,2943059150,,instructions:u,1000489515,100.00,1.19,insn per cycle
+5.006445223,CPU2,549410130,,instructions:k,1000489187,100.00,0.66,insn per cycle
+5.006445223,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+5.006445223,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+5.006445223,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+5.006445223,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+5.006445223,CPU2,1000.49,msec,task-clock,1000489229,100.00,1.000,CPUs utilized
+5.006445223,CPU2,14,,context-switches,1000489099,100.00,13.993,/sec
+5.006445223,CPU2,1,,cpu-migrations,1000489246,100.00,1.000,/sec
+5.006445223,CPU2,94127,,page-faults,1000489145,100.00,94.081,K/sec
+6.007634293,CPU2,2472458801,,cycles:u,1001193645,100.00,,
+6.007634293,CPU2,820938491,,cycles:k,1001193630,100.00,,
+6.007634293,CPU2,2951158280,,instructions:u,1001193478,100.00,1.19,insn per cycle
+6.007634293,CPU2,552808224,,instructions:k,1001193481,100.00,0.67,insn per cycle
+6.007634293,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+6.007634293,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+6.007634293,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+6.007634293,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+6.007634293,CPU2,1001.19,msec,task-clock,1001193682,100.00,1.001,CPUs utilized
+6.007634293,CPU2,22,,context-switches,1001193813,100.00,21.974,/sec
+6.007634293,CPU2,1,,cpu-migrations,1001193682,100.00,0.999,/sec
+6.007634293,CPU2,94386,,page-faults,1001194006,100.00,94.273,K/sec
+7.008798201,CPU2,1614671520,,cycles:u,1001164671,100.00,,
+7.008798201,CPU2,1578873767,,cycles:k,1001165116,100.00,,
+7.008798201,CPU2,1853468475,,instructions:u,1001164916,100.00,1.15,insn per cycle
+7.008798201,CPU2,1254227919,,instructions:k,1001164888,100.00,0.79,insn per cycle
+7.008798201,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+7.008798201,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+7.008798201,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+7.008798201,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+7.008798201,CPU2,1001.17,msec,task-clock,1001165021,100.00,1.001,CPUs utilized
+7.008798201,CPU2,3235,,context-switches,1001165237,100.00,3.231,K/sec
+7.008798201,CPU2,1,,cpu-migrations,1001165440,100.00,0.999,/sec
+7.008798201,CPU2,41004,,page-faults,1001165145,100.00,40.956,K/sec
+8.009974955,CPU2,982527280,,cycles:u,1001174279,100.00,,
+8.009974955,CPU2,2124253967,,cycles:k,1001174220,100.00,,
+8.009974955,CPU2,1044642864,,instructions:u,1001174243,100.00,1.06,insn per cycle
+8.009974955,CPU2,1719404731,,instructions:k,1001174149,100.00,0.81,insn per cycle
+8.009974955,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+8.009974955,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+8.009974955,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+8.009974955,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+8.009974955,CPU2,1001.17,msec,task-clock,1001173797,100.00,1.001,CPUs utilized
+8.009974955,CPU2,6622,,context-switches,1001173903,100.00,6.614,K/sec
+8.009974955,CPU2,1,,cpu-migrations,1001173939,100.00,0.999,/sec
+8.009974955,CPU2,100,,page-faults,1001173913,100.00,99.883,/sec
+9.010450477,CPU2,973510914,,cycles:u,1000513817,100.00,,
+9.010450477,CPU2,2115183382,,cycles:k,1000514413,100.00,,
+9.010450477,CPU2,1032869547,,instructions:u,1000514441,100.00,1.06,insn per cycle
+9.010450477,CPU2,1710708494,,instructions:k,1000514472,100.00,0.81,insn per cycle
+9.010450477,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+9.010450477,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+9.010450477,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+9.010450477,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+9.010450477,CPU2,1000.52,msec,task-clock,1000515127,100.00,1.001,CPUs utilized
+9.010450477,CPU2,6928,,context-switches,1000523868,100.00,6.924,K/sec
+9.010450477,CPU2,1,,cpu-migrations,1000523857,100.00,0.999,/sec
+9.010450477,CPU2,211,,page-faults,1000523682,100.00,210.891,/sec
+10.011655549,CPU2,828834293,,cycles:u,1001180476,100.00,,
+10.011655549,CPU2,2337087795,,cycles:k,1001179344,100.00,,
+10.011655549,CPU2,835709471,,instructions:u,1001179263,100.00,1.01,insn per cycle
+10.011655549,CPU2,1562378316,,instructions:k,1001179500,100.00,0.67,insn per cycle
+10.011655549,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+10.011655549,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+10.011655549,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+10.011655549,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+10.011655549,CPU2,1001.18,msec,task-clock,1001178819,100.00,1.001,CPUs utilized
+10.011655549,CPU2,5058,,context-switches,1001169656,100.00,5.052,K/sec
+10.011655549,CPU2,1,,cpu-migrations,1001169425,100.00,0.999,/sec
+10.011655549,CPU2,164,,page-faults,1001169535,100.00,163.807,/sec
+11.012805073,CPU2,971394046,,cycles:u,1001154602,100.00,,
+11.012805073,CPU2,2109054749,,cycles:k,1001154279,100.00,,
+11.012805073,CPU2,1026951826,,instructions:u,1001154562,100.00,1.06,insn per cycle
+11.012805073,CPU2,1707730894,,instructions:k,1001154401,100.00,0.81,insn per cycle
+11.012805073,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+11.012805073,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+11.012805073,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+11.012805073,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+11.012805073,CPU2,1001.15,msec,task-clock,1001154398,100.00,1.001,CPUs utilized
+11.012805073,CPU2,6777,,context-switches,1001154231,100.00,6.769,K/sec
+11.012805073,CPU2,1,,cpu-migrations,1001154258,100.00,0.999,/sec
+11.012805073,CPU2,98,,page-faults,1001154404,100.00,97.887,/sec
+12.013946249,CPU2,969353779,,cycles:u,1001151583,100.00,,
+12.013946249,CPU2,2105795812,,cycles:k,1001151819,100.00,,
+12.013946249,CPU2,1027695120,,instructions:u,1001151750,100.00,1.06,insn per cycle
+12.013946249,CPU2,1703101722,,instructions:k,1001151808,100.00,0.81,insn per cycle
+12.013946249,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+12.013946249,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+12.013946249,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+12.013946249,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+12.013946249,CPU2,1001.15,msec,task-clock,1001152163,100.00,1.001,CPUs utilized
+12.013946249,CPU2,6481,,context-switches,1001152600,100.00,6.474,K/sec
+12.013946249,CPU2,1,,cpu-migrations,1001152503,100.00,0.999,/sec
+12.013946249,CPU2,96,,page-faults,1001152358,100.00,95.890,/sec
+13.014442396,CPU2,988878124,,cycles:u,1000515348,100.00,,
+13.014442396,CPU2,2121393910,,cycles:k,1000515121,100.00,,
+13.014442396,CPU2,1055278038,,instructions:u,1000515528,100.00,1.07,insn per cycle
+13.014442396,CPU2,1719894398,,instructions:k,1000515767,100.00,0.81,insn per cycle
+13.014442396,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+13.014442396,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+13.014442396,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+13.014442396,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+13.014442396,CPU2,1000.52,msec,task-clock,1000515421,100.00,1.001,CPUs utilized
+13.014442396,CPU2,6207,,context-switches,1000514995,100.00,6.204,K/sec
+13.014442396,CPU2,1,,cpu-migrations,1000515056,100.00,0.999,/sec
+13.014442396,CPU2,97,,page-faults,1000515027,100.00,96.950,/sec
+14.015599812,CPU2,983351269,,cycles:u,1001149383,100.00,,
+14.015599812,CPU2,2120100419,,cycles:k,1001149622,100.00,,
+14.015599812,CPU2,1047531954,,instructions:u,1001149081,100.00,1.07,insn per cycle
+14.015599812,CPU2,1714232235,,instructions:k,1001148688,100.00,0.81,insn per cycle
+14.015599812,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+14.015599812,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+14.015599812,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+14.015599812,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+14.015599812,CPU2,1001.15,msec,task-clock,1001148688,100.00,1.001,CPUs utilized
+14.015599812,CPU2,6504,,context-switches,1001149207,100.00,6.497,K/sec
+14.015599812,CPU2,1,,cpu-migrations,1001149324,100.00,0.999,/sec
+14.015599812,CPU2,100,,page-faults,1001149531,100.00,99.885,/sec
+15.016741960,CPU2,982923230,,cycles:u,1001209062,100.00,,
+15.016741960,CPU2,2131237289,,cycles:k,1001209209,100.00,,
+15.016741960,CPU2,1032741541,,instructions:u,1001209374,100.00,1.05,insn per cycle
+15.016741960,CPU2,1730742189,,instructions:k,1001209472,100.00,0.81,insn per cycle
+15.016741960,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+15.016741960,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+15.016741960,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+15.016741960,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+15.016741960,CPU2,1001.21,msec,task-clock,1001209729,100.00,1.001,CPUs utilized
+15.016741960,CPU2,5834,,context-switches,1001209206,100.00,5.827,K/sec
+15.016741960,CPU2,1,,cpu-migrations,1001209100,100.00,0.999,/sec
+15.016741960,CPU2,9560,,page-faults,1001208895,100.00,9.548,K/sec
+16.017948370,CPU2,995826171,,cycles:u,1001276841,100.00,,
+16.017948370,CPU2,2138622089,,cycles:k,1001276827,100.00,,
+16.017948370,CPU2,1053089126,,instructions:u,1001276602,100.00,1.06,insn per cycle
+16.017948370,CPU2,1730908795,,instructions:k,1001276540,100.00,0.81,insn per cycle
+16.017948370,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+16.017948370,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+16.017948370,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+16.017948370,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+16.017948370,CPU2,1001.28,msec,task-clock,1001276419,100.00,1.001,CPUs utilized
+16.017948370,CPU2,6073,,context-switches,1001276831,100.00,6.065,K/sec
+16.017948370,CPU2,1,,cpu-migrations,1001276962,100.00,0.999,/sec
+16.017948370,CPU2,5496,,page-faults,1001276867,100.00,5.489,K/sec
+17.018447164,CPU2,981315250,,cycles:u,1000411248,100.00,,
+17.018447164,CPU2,2115684692,,cycles:k,1000411724,100.00,,
+17.018447164,CPU2,1039889128,,instructions:u,1000411763,100.00,1.06,insn per cycle
+17.018447164,CPU2,1711715142,,instructions:k,1000411707,100.00,0.81,insn per cycle
+17.018447164,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+17.018447164,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+17.018447164,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+17.018447164,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+17.018447164,CPU2,1000.41,msec,task-clock,1000411946,100.00,1.000,CPUs utilized
+17.018447164,CPU2,6159,,context-switches,1000412248,100.00,6.156,K/sec
+17.018447164,CPU2,1,,cpu-migrations,1000412325,100.00,1.000,/sec
+17.018447164,CPU2,1955,,page-faults,1000412388,100.00,1.954,K/sec
+18.019660862,CPU2,972912508,,cycles:u,1003917383,100.00,,
+18.019660862,CPU2,2104054843,,cycles:k,1003916745,100.00,,
+18.019660862,CPU2,1029957315,,instructions:u,1003916772,100.00,1.06,insn per cycle
+18.019660862,CPU2,1701553367,,instructions:k,1003916988,100.00,0.81,insn per cycle
+18.019660862,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+18.019660862,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+18.019660862,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+18.019660862,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+18.019660862,CPU2,1003.92,msec,task-clock,1003916468,100.00,1.004,CPUs utilized
+18.019660862,CPU2,6407,,context-switches,1003915729,100.00,6.382,K/sec
+18.019660862,CPU2,1,,cpu-migrations,1003915596,100.00,0.996,/sec
+18.019660862,CPU2,1076,,page-faults,1003915651,100.00,1.072,K/sec
+19.023534142,CPU2,973905194,,cycles:u,1001151487,100.00,,
+19.023534142,CPU2,2109884529,,cycles:k,1001151745,100.00,,
+19.023534142,CPU2,1028983043,,instructions:u,1001151867,100.00,1.06,insn per cycle
+19.023534142,CPU2,1706245648,,instructions:k,1001151662,100.00,0.81,insn per cycle
+19.023534142,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+19.023534142,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+19.023534142,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+19.023534142,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+19.023534142,CPU2,1001.15,msec,task-clock,1001152147,100.00,1.001,CPUs utilized
+19.023534142,CPU2,6435,,context-switches,1001152276,100.00,6.428,K/sec
+19.023534142,CPU2,1,,cpu-migrations,1001152192,100.00,0.999,/sec
+19.023534142,CPU2,798,,page-faults,1001152210,100.00,797.082,/sec
+20.024678582,CPU2,816133654,,cycles:u,1001159438,100.00,,
+20.024678582,CPU2,2321760416,,cycles:k,1001159497,100.00,,
+20.024678582,CPU2,815187746,,instructions:u,1001159451,100.00,1.00,insn per cycle
+20.024678582,CPU2,1550763972,,instructions:k,1001159525,100.00,0.67,insn per cycle
+20.024678582,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+20.024678582,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+20.024678582,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+20.024678582,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+20.024678582,CPU2,1001.16,msec,task-clock,1001159543,100.00,1.001,CPUs utilized
+20.024678582,CPU2,5022,,context-switches,1001159457,100.00,5.016,K/sec
+20.024678582,CPU2,1,,cpu-migrations,1001159594,100.00,0.999,/sec
+20.024678582,CPU2,728,,page-faults,1001159583,100.00,727.157,/sec
+21.025838658,CPU2,975027108,,cycles:u,1001157802,100.00,,
+21.025838658,CPU2,2104845936,,cycles:k,1001157314,100.00,,
+21.025838658,CPU2,1035759003,,instructions:u,1001157284,100.00,1.06,insn per cycle
+21.025838658,CPU2,1704869754,,instructions:k,1001157611,100.00,0.81,insn per cycle
+21.025838658,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+21.025838658,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+21.025838658,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+21.025838658,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+21.025838658,CPU2,1001.16,msec,task-clock,1001157288,100.00,1.001,CPUs utilized
+21.025838658,CPU2,6422,,context-switches,1001157305,100.00,6.415,K/sec
+21.025838658,CPU2,1,,cpu-migrations,1001157204,100.00,0.999,/sec
+21.025838658,CPU2,644,,page-faults,1001157079,100.00,643.256,/sec
+22.026445461,CPU2,962008558,,cycles:u,1000622899,100.00,,
+22.026445461,CPU2,2098458464,,cycles:k,1000623456,100.00,,
+22.026445461,CPU2,1014530916,,instructions:u,1000623596,100.00,1.05,insn per cycle
+22.026445461,CPU2,1695167216,,instructions:k,1000623284,100.00,0.81,insn per cycle
+22.026445461,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+22.026445461,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+22.026445461,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+22.026445461,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+22.026445461,CPU2,1000.62,msec,task-clock,1000623604,100.00,1.001,CPUs utilized
+22.026445461,CPU2,6635,,context-switches,1000623634,100.00,6.631,K/sec
+22.026445461,CPU2,1,,cpu-migrations,1000623954,100.00,0.999,/sec
+22.026445461,CPU2,553,,page-faults,1000623943,100.00,552.655,/sec
+23.027601060,CPU2,995583976,,cycles:u,1001150737,100.00,,
+23.027601060,CPU2,2125396381,,cycles:k,1001150724,100.00,,
+23.027601060,CPU2,1065082223,,instructions:u,1001150527,100.00,1.07,insn per cycle
+23.027601060,CPU2,1721120550,,instructions:k,1001150577,100.00,0.81,insn per cycle
+23.027601060,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+23.027601060,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+23.027601060,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+23.027601060,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+23.027601060,CPU2,1001.15,msec,task-clock,1001150499,100.00,1.001,CPUs utilized
+23.027601060,CPU2,5706,,context-switches,1001150421,100.00,5.699,K/sec
+23.027601060,CPU2,1,,cpu-migrations,1001150095,100.00,0.999,/sec
+23.027601060,CPU2,492,,page-faults,1001150226,100.00,491.435,/sec
+24.028752898,CPU2,993615872,,cycles:u,1001155113,100.00,,
+24.028752898,CPU2,2174611524,,cycles:k,1001154644,100.00,,
+24.028752898,CPU2,1036847208,,instructions:u,1001155062,100.00,1.04,insn per cycle
+24.028752898,CPU2,1771631570,,instructions:k,1001154983,100.00,0.81,insn per cycle
+24.028752898,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+24.028752898,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+24.028752898,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+24.028752898,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+24.028752898,CPU2,1001.15,msec,task-clock,1001154914,100.00,1.001,CPUs utilized
+24.028752898,CPU2,5066,,context-switches,1001155003,100.00,5.060,K/sec
+24.028752898,CPU2,1,,cpu-migrations,1001154950,100.00,0.999,/sec
+24.028752898,CPU2,23762,,page-faults,1001154941,100.00,23.735,K/sec
+25.029891715,CPU2,988871040,,cycles:u,1001147656,100.00,,
+25.029891715,CPU2,2142002498,,cycles:k,1001147882,100.00,,
+25.029891715,CPU2,1037239690,,instructions:u,1001147863,100.00,1.05,insn per cycle
+25.029891715,CPU2,1732589339,,instructions:k,1001147881,100.00,0.81,insn per cycle
+25.029891715,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+25.029891715,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+25.029891715,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+25.029891715,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+25.029891715,CPU2,1001.15,msec,task-clock,1001147820,100.00,1.001,CPUs utilized
+25.029891715,CPU2,5618,,context-switches,1001147801,100.00,5.612,K/sec
+25.029891715,CPU2,1,,cpu-migrations,1001147851,100.00,0.999,/sec
+25.029891715,CPU2,14313,,page-faults,1001147758,100.00,14.297,K/sec
+26.030431360,CPU2,975957028,,cycles:u,1000518818,100.00,,
+26.030431360,CPU2,2119349488,,cycles:k,1000517859,100.00,,
+26.030431360,CPU2,1027731372,,instructions:u,1000517404,100.00,1.05,insn per cycle
+26.030431360,CPU2,1712164407,,instructions:k,1000517300,100.00,0.81,insn per cycle
+26.030431360,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+26.030431360,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+26.030431360,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+26.030431360,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+26.030431360,CPU2,1000.52,msec,task-clock,1000517254,100.00,1.001,CPUs utilized
+26.030431360,CPU2,5733,,context-switches,1000517904,100.00,5.730,K/sec
+26.030431360,CPU2,1,,cpu-migrations,1000517930,100.00,0.999,/sec
+26.030431360,CPU2,8086,,page-faults,1000518065,100.00,8.082,K/sec
+27.031544688,CPU2,975347991,,cycles:u,1001319362,100.00,,
+27.031544688,CPU2,2114137363,,cycles:k,1001319791,100.00,,
+27.031544688,CPU2,1028719600,,instructions:u,1001319929,100.00,1.05,insn per cycle
+27.031544688,CPU2,1708414579,,instructions:k,1001320187,100.00,0.81,insn per cycle
+27.031544688,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+27.031544688,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+27.031544688,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+27.031544688,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+27.031544688,CPU2,1001.32,msec,task-clock,1001320236,100.00,1.001,CPUs utilized
+27.031544688,CPU2,5912,,context-switches,1001319584,100.00,5.904,K/sec
+27.031544688,CPU2,1,,cpu-migrations,1001319529,100.00,0.999,/sec
+27.031544688,CPU2,5324,,page-faults,1001319557,100.00,5.317,K/sec
+28.032863264,CPU2,983267574,,cycles:u,1001167276,100.00,,
+28.032863264,CPU2,2117901874,,cycles:k,1001167851,100.00,,
+28.032863264,CPU2,1042442202,,instructions:u,1001167740,100.00,1.06,insn per cycle
+28.032863264,CPU2,1715810446,,instructions:k,1001167613,100.00,0.81,insn per cycle
+28.032863264,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+28.032863264,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+28.032863264,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+28.032863264,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+28.032863264,CPU2,1001.17,msec,task-clock,1001167781,100.00,1.001,CPUs utilized
+28.032863264,CPU2,6040,,context-switches,1001167791,100.00,6.033,K/sec
+28.032863264,CPU2,1,,cpu-migrations,1001168121,100.00,0.999,/sec
+28.032863264,CPU2,3845,,page-faults,1001168078,100.00,3.841,K/sec
+29.034025649,CPU2,993472044,,cycles:u,1001220402,100.00,,
+29.034025649,CPU2,2123182401,,cycles:k,1001220416,100.00,,
+29.034025649,CPU2,1056496189,,instructions:u,1001221195,100.00,1.06,insn per cycle
+29.034025649,CPU2,1718084922,,instructions:k,1001221079,100.00,0.81,insn per cycle
+29.034025649,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+29.034025649,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+29.034025649,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+29.034025649,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+29.034025649,CPU2,1001.22,msec,task-clock,1001220678,100.00,1.001,CPUs utilized
+29.034025649,CPU2,5597,,context-switches,1001221206,100.00,5.590,K/sec
+29.034025649,CPU2,2,,cpu-migrations,1001221015,100.00,1.998,/sec
+29.034025649,CPU2,2872,,page-faults,1001220988,100.00,2.868,K/sec
+30.034436046,CPU2,669454862,,cycles:u,1000324101,100.00,,
+30.034436046,CPU2,2120233836,,cycles:k,1000323114,100.00,,
+30.034436046,CPU2,602993539,,instructions:u,1000322870,100.00,0.90,insn per cycle
+30.034436046,CPU2,1388516786,,instructions:k,1000323235,100.00,0.65,insn per cycle
+30.034436046,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+30.034436046,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+30.034436046,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+30.034436046,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+30.034436046,CPU2,1000.32,msec,task-clock,1000323234,100.00,1.000,CPUs utilized
+30.034436046,CPU2,4705,,context-switches,1000322748,100.00,4.703,K/sec
+30.034436046,CPU2,0,,cpu-migrations,1000322574,100.00,0.000,/sec
+30.034436046,CPU2,2318,,page-faults,1000322453,100.00,2.317,K/sec
+31.035536513,CPU2,737974503,,cycles:u,1001106067,100.00,,
+31.035536513,CPU2,1781910851,,cycles:k,1001106101,100.00,,
+31.035536513,CPU2,694552489,,instructions:u,1001105613,100.00,0.94,insn per cycle
+31.035536513,CPU2,1451190848,,instructions:k,1001105368,100.00,0.81,insn per cycle
+31.035536513,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+31.035536513,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+31.035536513,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+31.035536513,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+31.035536513,CPU2,1001.11,msec,task-clock,1001105661,100.00,1.001,CPUs utilized
+31.035536513,CPU2,5737,,context-switches,1001105584,100.00,5.731,K/sec
+31.035536513,CPU2,0,,cpu-migrations,1001105501,100.00,0.000,/sec
+31.035536513,CPU2,1761,,page-faults,1001105842,100.00,1.759,K/sec
+32.036736749,CPU2,781567135,,cycles:u,1001231349,100.00,,
+32.036736749,CPU2,1842329421,,cycles:k,1001232313,100.00,,
+32.036736749,CPU2,757438285,,instructions:u,1001232489,100.00,0.97,insn per cycle
+32.036736749,CPU2,1498008308,,instructions:k,1001232475,100.00,0.81,insn per cycle
+32.036736749,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+32.036736749,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+32.036736749,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+32.036736749,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+32.036736749,CPU2,1001.23,msec,task-clock,1001232679,100.00,1.001,CPUs utilized
+32.036736749,CPU2,5909,,context-switches,1001232756,100.00,5.902,K/sec
+32.036736749,CPU2,1,,cpu-migrations,1001233100,100.00,0.999,/sec
+32.036736749,CPU2,1541,,page-faults,1001232872,100.00,1.539,K/sec
+33.037873743,CPU2,697550650,,cycles:u,1001286977,100.00,,
+33.037873743,CPU2,1753289739,,cycles:k,1001286794,100.00,,
+33.037873743,CPU2,634947755,,instructions:u,1001287158,100.00,0.91,insn per cycle
+33.037873743,CPU2,1435286767,,instructions:k,1001287457,100.00,0.82,insn per cycle
+33.037873743,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+33.037873743,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+33.037873743,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+33.037873743,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+33.037873743,CPU2,1001.29,msec,task-clock,1001287272,100.00,1.001,CPUs utilized
+33.037873743,CPU2,5825,,context-switches,1001287393,100.00,5.818,K/sec
+33.037873743,CPU2,1,,cpu-migrations,1001287099,100.00,0.999,/sec
+33.037873743,CPU2,5009,,page-faults,1001287299,100.00,5.003,K/sec
+34.038437569,CPU2,726813054,,cycles:u,1000425974,100.00,,
+34.038437569,CPU2,1798358839,,cycles:k,1000425791,100.00,,
+34.038437569,CPU2,665700885,,instructions:u,1000425360,100.00,0.92,insn per cycle
+34.038437569,CPU2,1459661832,,instructions:k,1000425182,100.00,0.81,insn per cycle
+34.038437569,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+34.038437569,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+34.038437569,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+34.038437569,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+34.038437569,CPU2,1000.43,msec,task-clock,1000425024,100.00,1.000,CPUs utilized
+34.038437569,CPU2,6013,,context-switches,1000424911,100.00,6.010,K/sec
+34.038437569,CPU2,1,,cpu-migrations,1000424959,100.00,1.000,/sec
+34.038437569,CPU2,13665,,page-faults,1000424887,100.00,13.659,K/sec
+35.039579843,CPU2,775673367,,cycles:u,1001149021,100.00,,
+35.039579843,CPU2,1846750364,,cycles:k,1001149259,100.00,,
+35.039579843,CPU2,737210716,,instructions:u,1001149242,100.00,0.95,insn per cycle
+35.039579843,CPU2,1497502364,,instructions:k,1001149559,100.00,0.81,insn per cycle
+35.039579843,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+35.039579843,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+35.039579843,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+35.039579843,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+35.039579843,CPU2,1001.15,msec,task-clock,1001149922,100.00,1.001,CPUs utilized
+35.039579843,CPU2,5655,,context-switches,1001150601,100.00,5.649,K/sec
+35.039579843,CPU2,1,,cpu-migrations,1001150677,100.00,0.999,/sec
+35.039579843,CPU2,8858,,page-faults,1001150624,100.00,8.848,K/sec
+36.040716065,CPU2,743354735,,cycles:u,1001214702,100.00,,
+36.040716065,CPU2,1807384647,,cycles:k,1001214337,100.00,,
+36.040716065,CPU2,692357498,,instructions:u,1001214268,100.00,0.93,insn per cycle
+36.040716065,CPU2,1467648621,,instructions:k,1001214345,100.00,0.81,insn per cycle
+36.040716065,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+36.040716065,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+36.040716065,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+36.040716065,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+36.040716065,CPU2,1001.21,msec,task-clock,1001214041,100.00,1.001,CPUs utilized
+36.040716065,CPU2,6216,,context-switches,1001213304,100.00,6.208,K/sec
+36.040716065,CPU2,1,,cpu-migrations,1001213201,100.00,0.999,/sec
+36.040716065,CPU2,6784,,page-faults,1001213569,100.00,6.776,K/sec
+37.041926778,CPU2,729337819,,cycles:u,1001202669,100.00,,
+37.041926778,CPU2,1781362131,,cycles:k,1001202591,100.00,,
+37.041926778,CPU2,675308842,,instructions:u,1001202558,100.00,0.93,insn per cycle
+37.041926778,CPU2,1448103466,,instructions:k,1001202440,100.00,0.81,insn per cycle
+37.041926778,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+37.041926778,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+37.041926778,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+37.041926778,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+37.041926778,CPU2,1001.20,msec,task-clock,1001202304,100.00,1.001,CPUs utilized
+37.041926778,CPU2,6124,,context-switches,1001202789,100.00,6.117,K/sec
+37.041926778,CPU2,2,,cpu-migrations,1001203131,100.00,1.998,/sec
+37.041926778,CPU2,5541,,page-faults,1001202600,100.00,5.534,K/sec
+38.042435534,CPU2,969272008,,cycles:u,1000456060,100.00,,
+38.042435534,CPU2,2098747767,,cycles:k,1000456233,100.00,,
+38.042435534,CPU2,1019868793,,instructions:u,1000456486,100.00,1.05,insn per cycle
+38.042435534,CPU2,1697175883,,instructions:k,1000456072,100.00,0.81,insn per cycle
+38.042435534,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+38.042435534,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+38.042435534,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+38.042435534,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+38.042435534,CPU2,1000.46,msec,task-clock,1000456112,100.00,1.000,CPUs utilized
+38.042435534,CPU2,5969,,context-switches,1000455664,100.00,5.966,K/sec
+38.042435534,CPU2,1,,cpu-migrations,1000455313,100.00,1.000,/sec
+38.042435534,CPU2,4350,,page-faults,1000455647,100.00,4.348,K/sec
+39.043568847,CPU2,998643459,,cycles:u,1001494940,100.00,,
+39.043568847,CPU2,2130176084,,cycles:k,1001494820,100.00,,
+39.043568847,CPU2,1060947978,,instructions:u,1001494622,100.00,1.06,insn per cycle
+39.043568847,CPU2,1726834843,,instructions:k,1001494675,100.00,0.81,insn per cycle
+39.043568847,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+39.043568847,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+39.043568847,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+39.043568847,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+39.043568847,CPU2,1001.49,msec,task-clock,1001494818,100.00,1.001,CPUs utilized
+39.043568847,CPU2,5600,,context-switches,1001494738,100.00,5.592,K/sec
+39.043568847,CPU2,1,,cpu-migrations,1001494860,100.00,0.999,/sec
+39.043568847,CPU2,3865,,page-faults,1001494478,100.00,3.859,K/sec
+40.045063182,CPU2,973345027,,cycles:u,1007782654,100.00,,
+40.045063182,CPU2,2189375793,,cycles:k,1007783254,100.00,,
+40.045063182,CPU2,1034516850,,instructions:u,1007783593,100.00,1.06,insn per cycle
+40.045063182,CPU2,1694865108,,instructions:k,1007783670,100.00,0.77,insn per cycle
+40.045063182,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+40.045063182,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+40.045063182,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+40.045063182,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+40.045063182,CPU2,1007.78,msec,task-clock,1007783961,100.00,1.008,CPUs utilized
+40.045063182,CPU2,5400,,context-switches,1007784041,100.00,5.358,K/sec
+40.045063182,CPU2,1,,cpu-migrations,1007783906,100.00,0.992,/sec
+40.045063182,CPU2,3181,,page-faults,1007784133,100.00,3.156,K/sec
+41.052849096,CPU2,858862512,,cycles:u,1001157880,100.00,,
+41.052849096,CPU2,2279920692,,cycles:k,1001157673,100.00,,
+41.052849096,CPU2,862330318,,instructions:u,1001157266,100.00,1.00,insn per cycle
+41.052849096,CPU2,1599731452,,instructions:k,1001157117,100.00,0.70,insn per cycle
+41.052849096,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+41.052849096,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+41.052849096,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+41.052849096,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+41.052849096,CPU2,1001.16,msec,task-clock,1001156569,100.00,1.001,CPUs utilized
+41.052849096,CPU2,4607,,context-switches,1001156915,100.00,4.602,K/sec
+41.052849096,CPU2,1,,cpu-migrations,1001156979,100.00,0.999,/sec
+41.052849096,CPU2,2893,,page-faults,1001156811,100.00,2.890,K/sec
+42.053990317,CPU2,976042008,,cycles:u,1001551076,100.00,,
+42.053990317,CPU2,2127587808,,cycles:k,1001551226,100.00,,
+42.053990317,CPU2,1028718718,,instructions:u,1001551953,100.00,1.05,insn per cycle
+42.053990317,CPU2,1728577088,,instructions:k,1001552581,100.00,0.81,insn per cycle
+42.053990317,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+42.053990317,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+42.053990317,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+42.053990317,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+42.053990317,CPU2,1001.55,msec,task-clock,1001553854,100.00,1.002,CPUs utilized
+42.053990317,CPU2,5750,,context-switches,1001554101,100.00,5.741,K/sec
+42.053990317,CPU2,2,,cpu-migrations,1001554993,100.00,1.997,/sec
+42.053990317,CPU2,5625,,page-faults,1001555491,100.00,5.616,K/sec
+43.055538865,CPU2,997352624,,cycles:u,1001147494,100.00,,
+43.055538865,CPU2,2140655464,,cycles:k,1001147094,100.00,,
+43.055538865,CPU2,1053120394,,instructions:u,1001146581,100.00,1.06,insn per cycle
+43.055538865,CPU2,1733905309,,instructions:k,1001145883,100.00,0.81,insn per cycle
+43.055538865,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+43.055538865,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+43.055538865,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+43.055538865,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+43.055538865,CPU2,1001.14,msec,task-clock,1001144904,100.00,1.001,CPUs utilized
+43.055538865,CPU2,5503,,context-switches,1001144228,100.00,5.497,K/sec
+43.055538865,CPU2,1,,cpu-migrations,1001143694,100.00,0.999,/sec
+43.055538865,CPU2,11188,,page-faults,1001143173,100.00,11.175,K/sec
+44.056669572,CPU2,797807370,,cycles:u,1001127994,100.00,,
+44.056669572,CPU2,1899367165,,cycles:k,1001128331,100.00,,
+44.056669572,CPU2,771437577,,instructions:u,1001128226,100.00,0.97,insn per cycle
+44.056669572,CPU2,1548199568,,instructions:k,1001128333,100.00,0.82,insn per cycle
+44.056669572,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+44.056669572,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+44.056669572,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+44.056669572,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+44.056669572,CPU2,1001.13,msec,task-clock,1001127967,100.00,1.001,CPUs utilized
+44.056669572,CPU2,5916,,context-switches,1001128008,100.00,5.909,K/sec
+44.056669572,CPU2,1,,cpu-migrations,1001127564,100.00,0.999,/sec
+44.056669572,CPU2,9897,,page-faults,1001127682,100.00,9.886,K/sec
+45.057803326,CPU2,709681752,,cycles:u,1001151190,100.00,,
+45.057803326,CPU2,1786967581,,cycles:k,1001151105,100.00,,
+45.057803326,CPU2,636834740,,instructions:u,1001151073,100.00,0.90,insn per cycle
+45.057803326,CPU2,1444892937,,instructions:k,1001151240,100.00,0.81,insn per cycle
+45.057803326,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+45.057803326,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+45.057803326,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+45.057803326,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+45.057803326,CPU2,1001.15,msec,task-clock,1001151824,100.00,1.001,CPUs utilized
+45.057803326,CPU2,6429,,context-switches,1001151772,100.00,6.422,K/sec
+45.057803326,CPU2,1,,cpu-migrations,1001151911,100.00,0.999,/sec
+45.057803326,CPU2,14420,,page-faults,1001151745,100.00,14.403,K/sec
+46.058433429,CPU2,690326181,,cycles:u,1000613275,100.00,,
+46.058433429,CPU2,1733926997,,cycles:k,1000613033,100.00,,
+46.058433429,CPU2,619551443,,instructions:u,1000613642,100.00,0.90,insn per cycle
+46.058433429,CPU2,1414031335,,instructions:k,1000614337,100.00,0.82,insn per cycle
+46.058433429,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+46.058433429,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+46.058433429,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+46.058433429,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+46.058433429,CPU2,1000.61,msec,task-clock,1000614797,100.00,1.001,CPUs utilized
+46.058433429,CPU2,5524,,context-switches,1000615264,100.00,5.521,K/sec
+46.058433429,CPU2,0,,cpu-migrations,1000615527,100.00,0.000,/sec
+46.058433429,CPU2,10644,,page-faults,1000616144,100.00,10.637,K/sec
+47.059546705,CPU2,719646134,,cycles:u,1001293743,100.00,,
+47.059546705,CPU2,1782409715,,cycles:k,1001293841,100.00,,
+47.059546705,CPU2,657510926,,instructions:u,1001293213,100.00,0.91,insn per cycle
+47.059546705,CPU2,1445872046,,instructions:k,1001292243,100.00,0.81,insn per cycle
+47.059546705,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+47.059546705,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+47.059546705,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+47.059546705,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+47.059546705,CPU2,1001.29,msec,task-clock,1001291734,100.00,1.001,CPUs utilized
+47.059546705,CPU2,6255,,context-switches,1001291320,100.00,6.247,K/sec
+47.059546705,CPU2,1,,cpu-migrations,1001291179,100.00,0.999,/sec
+47.059546705,CPU2,9147,,page-faults,1001290651,100.00,9.135,K/sec
+48.060827396,CPU2,701939961,,cycles:u,1001111795,100.00,,
+48.060827396,CPU2,1748747644,,cycles:k,1001111059,100.00,,
+48.060827396,CPU2,637061484,,instructions:u,1001111188,100.00,0.91,insn per cycle
+48.060827396,CPU2,1420822723,,instructions:k,1001111306,100.00,0.81,insn per cycle
+48.060827396,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+48.060827396,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+48.060827396,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+48.060827396,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+48.060827396,CPU2,1001.11,msec,task-clock,1001110723,100.00,1.001,CPUs utilized
+48.060827396,CPU2,5662,,context-switches,1001110671,100.00,5.656,K/sec
+48.060827396,CPU2,1,,cpu-migrations,1001110386,100.00,0.999,/sec
+48.060827396,CPU2,7802,,page-faults,1001110497,100.00,7.793,K/sec
+49.061998995,CPU2,693151617,,cycles:u,1001293403,100.00,,
+49.061998995,CPU2,1743502829,,cycles:k,1001293949,100.00,,
+49.061998995,CPU2,625601764,,instructions:u,1001293821,100.00,0.90,insn per cycle
+49.061998995,CPU2,1416247461,,instructions:k,1001293876,100.00,0.81,insn per cycle
+49.061998995,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+49.061998995,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+49.061998995,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+49.061998995,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+49.061998995,CPU2,1001.29,msec,task-clock,1001294385,100.00,1.001,CPUs utilized
+49.061998995,CPU2,6220,,context-switches,1001294580,100.00,6.212,K/sec
+49.061998995,CPU2,1,,cpu-migrations,1001294594,100.00,0.999,/sec
+49.061998995,CPU2,7065,,page-faults,1001294865,100.00,7.056,K/sec
+50.062436393,CPU2,679881052,,cycles:u,1000352264,100.00,,
+50.062436393,CPU2,1722931765,,cycles:k,1000352751,100.00,,
+50.062436393,CPU2,608823666,,instructions:u,1000352798,100.00,0.90,insn per cycle
+50.062436393,CPU2,1398497523,,instructions:k,1000352666,100.00,0.81,insn per cycle
+50.062436393,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+50.062436393,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+50.062436393,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+50.062436393,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+50.062436393,CPU2,1000.35,msec,task-clock,1000352330,100.00,1.000,CPUs utilized
+50.062436393,CPU2,5994,,context-switches,1000352616,100.00,5.992,K/sec
+50.062436393,CPU2,1,,cpu-migrations,1000352810,100.00,1.000,/sec
+50.062436393,CPU2,6224,,page-faults,1000352947,100.00,6.222,K/sec
+51.063573745,CPU2,626597989,,cycles:u,1001744850,100.00,,
+51.063573745,CPU2,2064635397,,cycles:k,1001744777,100.00,,
+51.063573745,CPU2,537196831,,instructions:u,1001744671,100.00,0.86,insn per cycle
+51.063573745,CPU2,1351763794,,instructions:k,1001745014,100.00,0.65,insn per cycle
+51.063573745,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+51.063573745,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+51.063573745,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+51.063573745,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+51.063573745,CPU2,1001.75,msec,task-clock,1001745012,100.00,1.002,CPUs utilized
+51.063573745,CPU2,4802,,context-switches,1001744597,100.00,4.794,K/sec
+51.063573745,CPU2,1,,cpu-migrations,1001744516,100.00,0.998,/sec
+51.063573745,CPU2,5546,,page-faults,1001744034,100.00,5.536,K/sec
+52.065307448,CPU2,687133148,,cycles:u,1001115106,100.00,,
+52.065307448,CPU2,1728377719,,cycles:k,1001114218,100.00,,
+52.065307448,CPU2,618274057,,instructions:u,1001114659,100.00,0.90,insn per cycle
+52.065307448,CPU2,1403506877,,instructions:k,1001232255,100.00,0.81,insn per cycle
+52.065307448,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+52.065307448,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+52.065307448,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+52.065307448,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+52.065307448,CPU2,1001.23,msec,task-clock,1001233017,100.00,1.001,CPUs utilized
+52.065307448,CPU2,6132,,context-switches,1001233012,100.00,6.124,K/sec
+52.065307448,CPU2,0,,cpu-migrations,1001232952,100.00,0.000,/sec
+52.065307448,CPU2,4918,,page-faults,1001233147,100.00,4.912,K/sec
+53.066438571,CPU2,721577268,,cycles:u,1001165094,100.00,,
+53.066438571,CPU2,1775099493,,cycles:k,1001165916,100.00,,
+53.066438571,CPU2,667500448,,instructions:u,1001165664,100.00,0.93,insn per cycle
+53.066438571,CPU2,1440349989,,instructions:k,1001047765,100.00,0.81,insn per cycle
+53.066438571,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+53.066438571,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+53.066438571,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+53.066438571,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+53.066438571,CPU2,1001.05,msec,task-clock,1001047351,100.00,1.001,CPUs utilized
+53.066438571,CPU2,5959,,context-switches,1001047910,100.00,5.953,K/sec
+53.066438571,CPU2,1,,cpu-migrations,1001048015,100.00,0.999,/sec
+53.066438571,CPU2,4512,,page-faults,1001047870,100.00,4.507,K/sec
+54.067579731,CPU2,698759746,,cycles:u,1001248870,100.00,,
+54.067579731,CPU2,1741228641,,cycles:k,1001248711,100.00,,
+54.067579731,CPU2,635581339,,instructions:u,1001248782,100.00,0.91,insn per cycle
+54.067579731,CPU2,1415117225,,instructions:k,1001248797,100.00,0.81,insn per cycle
+54.067579731,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+54.067579731,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+54.067579731,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+54.067579731,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+54.067579731,CPU2,1001.25,msec,task-clock,1001248666,100.00,1.001,CPUs utilized
+54.067579731,CPU2,5787,,context-switches,1001248093,100.00,5.780,K/sec
+54.067579731,CPU2,1,,cpu-migrations,1001247970,100.00,0.999,/sec
+54.067579731,CPU2,4115,,page-faults,1001247893,100.00,4.110,K/sec
+55.068823335,CPU2,687135170,,cycles:u,1001144368,100.00,,
+55.068823335,CPU2,1751349068,,cycles:k,1001144653,100.00,,
+55.068823335,CPU2,618684494,,instructions:u,1001144548,100.00,0.90,insn per cycle
+55.068823335,CPU2,1427808498,,instructions:k,1001144512,100.00,0.82,insn per cycle
+55.068823335,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+55.068823335,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+55.068823335,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+55.068823335,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+55.068823335,CPU2,1001.14,msec,task-clock,1001144608,100.00,1.001,CPUs utilized
+55.068823335,CPU2,5934,,context-switches,1001144628,100.00,5.927,K/sec
+55.068823335,CPU2,1,,cpu-migrations,1001144744,100.00,0.999,/sec
+55.068823335,CPU2,6930,,page-faults,1001144764,100.00,6.922,K/sec
+56.070015513,CPU2,715718137,,cycles:u,1001196360,100.00,,
+56.070015513,CPU2,1773507978,,cycles:k,1001196098,100.00,,
+56.070015513,CPU2,654331431,,instructions:u,1001196496,100.00,0.91,insn per cycle
+56.070015513,CPU2,1437834631,,instructions:k,1001196747,100.00,0.81,insn per cycle
+56.070015513,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+56.070015513,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+56.070015513,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+56.070015513,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+56.070015513,CPU2,1001.20,msec,task-clock,1001196524,100.00,1.001,CPUs utilized
+56.070015513,CPU2,5985,,context-switches,1001196592,100.00,5.978,K/sec
+56.070015513,CPU2,1,,cpu-migrations,1001196746,100.00,0.999,/sec
+56.070015513,CPU2,9262,,page-faults,1001196975,100.00,9.251,K/sec
+57.070436341,CPU2,842192697,,cycles:u,1000743566,100.00,,
+57.070436341,CPU2,1933753244,,cycles:k,1000743758,100.00,,
+57.070436341,CPU2,838524483,,instructions:u,1000743281,100.00,1.00,insn per cycle
+57.070436341,CPU2,1565953011,,instructions:k,1000743026,100.00,0.81,insn per cycle
+57.070436341,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+57.070436341,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+57.070436341,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+57.070436341,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+57.070436341,CPU2,1000.74,msec,task-clock,1000742906,100.00,1.001,CPUs utilized
+57.070436341,CPU2,5840,,context-switches,1000743258,100.00,5.836,K/sec
+57.070436341,CPU2,1,,cpu-migrations,1000743133,100.00,0.999,/sec
+57.070436341,CPU2,7466,,page-faults,1000742893,100.00,7.460,K/sec
+58.071885241,CPU2,991653988,,cycles:u,1001138526,100.00,,
+58.071885241,CPU2,2132266625,,cycles:k,1001138345,100.00,,
+58.071885241,CPU2,1048449217,,instructions:u,1001138343,100.00,1.06,insn per cycle
+58.071885241,CPU2,1725863180,,instructions:k,1001138361,100.00,0.81,insn per cycle
+58.071885241,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+58.071885241,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+58.071885241,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+58.071885241,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+58.071885241,CPU2,1001.14,msec,task-clock,1001138666,100.00,1.001,CPUs utilized
+58.071885241,CPU2,5772,,context-switches,1001138166,100.00,5.765,K/sec
+58.071885241,CPU2,1,,cpu-migrations,1001138116,100.00,0.999,/sec
+58.071885241,CPU2,6710,,page-faults,1001138125,100.00,6.702,K/sec
+59.073023594,CPU2,985984057,,cycles:u,1001154044,100.00,,
+59.073023594,CPU2,2123408006,,cycles:k,1001154051,100.00,,
+59.073023594,CPU2,1042194623,,instructions:u,1001154050,100.00,1.06,insn per cycle
+59.073023594,CPU2,1719642375,,instructions:k,1001154221,100.00,0.81,insn per cycle
+59.073023594,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+59.073023594,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+59.073023594,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+59.073023594,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+59.073023594,CPU2,1001.15,msec,task-clock,1001154394,100.00,1.001,CPUs utilized
+59.073023594,CPU2,5671,,context-switches,1001154598,100.00,5.664,K/sec
+59.073023594,CPU2,1,,cpu-migrations,1001154782,100.00,0.999,/sec
+59.073023594,CPU2,5597,,page-faults,1001154786,100.00,5.591,K/sec
+60.074172920,CPU2,973055201,,cycles:u,1001156825,100.00,,
+60.074172920,CPU2,2115559223,,cycles:k,1001156875,100.00,,
+60.074172920,CPU2,1021891280,,instructions:u,1001156816,100.00,1.05,insn per cycle
+60.074172920,CPU2,1708700765,,instructions:k,1001156959,100.00,0.81,insn per cycle
+60.074172920,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+60.074172920,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+60.074172920,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+60.074172920,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+60.074172920,CPU2,1001.16,msec,task-clock,1001156621,100.00,1.001,CPUs utilized
+60.074172920,CPU2,6315,,context-switches,1001156520,100.00,6.308,K/sec
+60.074172920,CPU2,1,,cpu-migrations,1001156588,100.00,0.999,/sec
+60.074172920,CPU2,5273,,page-faults,1001156982,100.00,5.267,K/sec
+61.074446835,CPU2,812839199,,cycles:u,1000271924,100.00,,
+61.074446835,CPU2,2326872557,,cycles:k,1000272318,100.00,,
+61.074446835,CPU2,805272712,,instructions:u,1000272352,100.00,0.99,insn per cycle
+61.074446835,CPU2,1543599584,,instructions:k,1000272473,100.00,0.66,insn per cycle
+61.074446835,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+61.074446835,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+61.074446835,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+61.074446835,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+61.074446835,CPU2,1000.27,msec,task-clock,1000272341,100.00,1.000,CPUs utilized
+61.074446835,CPU2,4284,,context-switches,1000272294,100.00,4.283,K/sec
+61.074446835,CPU2,1,,cpu-migrations,1000272103,100.00,1.000,/sec
+61.074446835,CPU2,4879,,page-faults,1000271940,100.00,4.878,K/sec
+62.075585901,CPU2,969924064,,cycles:u,1001146557,100.00,,
+62.075585901,CPU2,2102719054,,cycles:k,1001146382,100.00,,
+62.075585901,CPU2,1020738056,,instructions:u,1001146561,100.00,1.05,insn per cycle
+62.075585901,CPU2,1699906198,,instructions:k,1001146088,100.00,0.81,insn per cycle
+62.075585901,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+62.075585901,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+62.075585901,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+62.075585901,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+62.075585901,CPU2,1001.15,msec,task-clock,1001146295,100.00,1.001,CPUs utilized
+62.075585901,CPU2,6028,,context-switches,1001146371,100.00,6.021,K/sec
+62.075585901,CPU2,1,,cpu-migrations,1001146597,100.00,0.999,/sec
+62.075585901,CPU2,4381,,page-faults,1001146323,100.00,4.376,K/sec
+63.076726694,CPU2,997530188,,cycles:u,1002812886,100.00,,
+63.076726694,CPU2,2155663488,,cycles:k,1002812534,100.00,,
+63.076726694,CPU2,1055333763,,instructions:u,1002812388,100.00,1.06,insn per cycle
+63.076726694,CPU2,1753329551,,instructions:k,1002812410,100.00,0.81,insn per cycle
+63.076726694,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+63.076726694,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+63.076726694,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+63.076726694,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+63.076726694,CPU2,1002.81,msec,task-clock,1002812309,100.00,1.003,CPUs utilized
+63.076726694,CPU2,5881,,context-switches,1002812573,100.00,5.865,K/sec
+63.076726694,CPU2,2,,cpu-migrations,1002812364,100.00,1.994,/sec
+63.076726694,CPU2,8085,,page-faults,1002812424,100.00,8.062,K/sec
+64.079536044,CPU2,976149312,,cycles:u,1001148415,100.00,,
+64.079536044,CPU2,2125585491,,cycles:k,1001148392,100.00,,
+64.079536044,CPU2,1023297403,,instructions:u,1001148381,100.00,1.05,insn per cycle
+64.079536044,CPU2,1718313369,,instructions:k,1001148544,100.00,0.81,insn per cycle
+64.079536044,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+64.079536044,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+64.079536044,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+64.079536044,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+64.079536044,CPU2,1001.15,msec,task-clock,1001148820,100.00,1.001,CPUs utilized
+64.079536044,CPU2,6108,,context-switches,1001148406,100.00,6.101,K/sec
+64.079536044,CPU2,1,,cpu-migrations,1001148288,100.00,0.999,/sec
+64.079536044,CPU2,8508,,page-faults,1001148361,100.00,8.498,K/sec
+65.080674581,CPU2,993861190,,cycles:u,1001143454,100.00,,
+65.080674581,CPU2,2135387840,,cycles:k,1001143378,100.00,,
+65.080674581,CPU2,1050427436,,instructions:u,1001143471,100.00,1.06,insn per cycle
+65.080674581,CPU2,1728029299,,instructions:k,1001143368,100.00,0.81,insn per cycle
+65.080674581,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+65.080674581,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+65.080674581,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+65.080674581,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+65.080674581,CPU2,1001.14,msec,task-clock,1001143308,100.00,1.001,CPUs utilized
+65.080674581,CPU2,5783,,context-switches,1001143332,100.00,5.776,K/sec
+65.080674581,CPU2,1,,cpu-migrations,1001143351,100.00,0.999,/sec
+65.080674581,CPU2,7242,,page-faults,1001143264,100.00,7.234,K/sec
+66.081811516,CPU2,977119445,,cycles:u,1001144462,100.00,,
+66.081811516,CPU2,2131465057,,cycles:k,1001144654,100.00,,
+66.081811516,CPU2,1027062749,,instructions:u,1001144489,100.00,1.05,insn per cycle
+66.081811516,CPU2,1734995532,,instructions:k,1001144470,100.00,0.81,insn per cycle
+66.081811516,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+66.081811516,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+66.081811516,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+66.081811516,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+66.081811516,CPU2,1001.14,msec,task-clock,1001144476,100.00,1.001,CPUs utilized
+66.081811516,CPU2,5869,,context-switches,1001144557,100.00,5.862,K/sec
+66.081811516,CPU2,1,,cpu-migrations,1001144931,100.00,0.999,/sec
+66.081811516,CPU2,8264,,page-faults,1001145058,100.00,8.255,K/sec
+67.082436913,CPU2,982707417,,cycles:u,1000632930,100.00,,
+67.082436913,CPU2,2125413274,,cycles:k,1000632712,100.00,,
+67.082436913,CPU2,1031990881,,instructions:u,1000632794,100.00,1.05,insn per cycle
+67.082436913,CPU2,1718940273,,instructions:k,1000632693,100.00,0.81,insn per cycle
+67.082436913,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+67.082436913,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+67.082436913,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+67.082436913,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+67.082436913,CPU2,1000.63,msec,task-clock,1000632628,100.00,1.001,CPUs utilized
+67.082436913,CPU2,5581,,context-switches,1000632717,100.00,5.577,K/sec
+67.082436913,CPU2,1,,cpu-migrations,1000632345,100.00,0.999,/sec
+67.082436913,CPU2,10590,,page-faults,1000632255,100.00,10.583,K/sec
+68.083572640,CPU2,997741759,,cycles:u,1001139665,100.00,,
+68.083572640,CPU2,2134044654,,cycles:k,1001139787,100.00,,
+68.083572640,CPU2,1053456767,,instructions:u,1001140175,100.00,1.06,insn per cycle
+68.083572640,CPU2,1729277888,,instructions:k,1001140568,100.00,0.81,insn per cycle
+68.083572640,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+68.083572640,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+68.083572640,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+68.083572640,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+68.083572640,CPU2,1001.14,msec,task-clock,1001140350,100.00,1.001,CPUs utilized
+68.083572640,CPU2,5551,,context-switches,1001140268,100.00,5.545,K/sec
+68.083572640,CPU2,1,,cpu-migrations,1001140233,100.00,0.999,/sec
+68.083572640,CPU2,9170,,page-faults,1001140274,100.00,9.160,K/sec
+69.084713119,CPU2,973157715,,cycles:u,1001146741,100.00,,
+69.084713119,CPU2,2111735864,,cycles:k,1001146787,100.00,,
+69.084713119,CPU2,1020367362,,instructions:u,1001146637,100.00,1.05,insn per cycle
+69.084713119,CPU2,1708085910,,instructions:k,1001146394,100.00,0.81,insn per cycle
+69.084713119,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+69.084713119,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+69.084713119,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+69.084713119,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+69.084713119,CPU2,1001.15,msec,task-clock,1001146439,100.00,1.001,CPUs utilized
+69.084713119,CPU2,5816,,context-switches,1001146366,100.00,5.809,K/sec
+69.084713119,CPU2,1,,cpu-migrations,1001146472,100.00,0.999,/sec
+69.084713119,CPU2,8182,,page-faults,1001146666,100.00,8.173,K/sec
+70.085846719,CPU2,980172599,,cycles:u,1001139906,100.00,,
+70.085846719,CPU2,2122846379,,cycles:k,1001139705,100.00,,
+70.085846719,CPU2,1033391175,,instructions:u,1001139572,100.00,1.05,insn per cycle
+70.085846719,CPU2,1714084418,,instructions:k,1001139747,100.00,0.81,insn per cycle
+70.085846719,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+70.085846719,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+70.085846719,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+70.085846719,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+70.085846719,CPU2,1001.14,msec,task-clock,1001139774,100.00,1.001,CPUs utilized
+70.085846719,CPU2,6091,,context-switches,1001139865,100.00,6.084,K/sec
+70.085846719,CPU2,1,,cpu-migrations,1001140468,100.00,0.999,/sec
+70.085846719,CPU2,7077,,page-faults,1001140248,100.00,7.069,K/sec
+71.086439851,CPU2,824035973,,cycles:u,1000839009,100.00,,
+71.086439851,CPU2,2330398734,,cycles:k,1000839273,100.00,,
+71.086439851,CPU2,820317305,,instructions:u,1000839344,100.00,1.00,insn per cycle
+71.086439851,CPU2,1560222466,,instructions:k,1000839263,100.00,0.67,insn per cycle
+71.086439851,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+71.086439851,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+71.086439851,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+71.086439851,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+71.086439851,CPU2,1000.84,msec,task-clock,1000839162,100.00,1.001,CPUs utilized
+71.086439851,CPU2,4451,,context-switches,1000839034,100.00,4.447,K/sec
+71.086439851,CPU2,2,,cpu-migrations,1000838496,100.00,1.998,/sec
+71.086439851,CPU2,6804,,page-faults,1000838767,100.00,6.798,K/sec
+72.087807599,CPU2,954614708,,cycles:u,1001110752,100.00,,
+72.087807599,CPU2,2094426559,,cycles:k,1001110407,100.00,,
+72.087807599,CPU2,994620864,,instructions:u,1001110068,100.00,1.04,insn per cycle
+72.087807599,CPU2,1691927207,,instructions:k,1001109880,100.00,0.81,insn per cycle
+72.087807599,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+72.087807599,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+72.087807599,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+72.087807599,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+72.087807599,CPU2,1001.11,msec,task-clock,1001109707,100.00,1.001,CPUs utilized
+72.087807599,CPU2,6080,,context-switches,1001109808,100.00,6.073,K/sec
+72.087807599,CPU2,0,,cpu-migrations,1001109655,100.00,0.000,/sec
+72.087807599,CPU2,6033,,page-faults,1001109254,100.00,6.026,K/sec
+73.089004084,CPU2,994881693,,cycles:u,1001226121,100.00,,
+73.089004084,CPU2,2128597031,,cycles:k,1001226452,100.00,,
+73.089004084,CPU2,1053772645,,instructions:u,1001226785,100.00,1.06,insn per cycle
+73.089004084,CPU2,1723164855,,instructions:k,1001226887,100.00,0.81,insn per cycle
+73.089004084,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+73.089004084,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+73.089004084,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+73.089004084,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+73.089004084,CPU2,1001.23,msec,task-clock,1001227173,100.00,1.001,CPUs utilized
+73.089004084,CPU2,5777,,context-switches,1001227084,100.00,5.770,K/sec
+73.089004084,CPU2,1,,cpu-migrations,1001227050,100.00,0.999,/sec
+73.089004084,CPU2,5972,,page-faults,1001227564,100.00,5.965,K/sec
+74.090138956,CPU2,963204936,,cycles:u,1001322329,100.00,,
+74.090138956,CPU2,2113354301,,cycles:k,1001322365,100.00,,
+74.090138956,CPU2,1005987914,,instructions:u,1001322165,100.00,1.04,insn per cycle
+74.090138956,CPU2,1714064530,,instructions:k,1001322094,100.00,0.81,insn per cycle
+74.090138956,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+74.090138956,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+74.090138956,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+74.090138956,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+74.090138956,CPU2,1001.32,msec,task-clock,1001322152,100.00,1.001,CPUs utilized
+74.090138956,CPU2,5905,,context-switches,1001322642,100.00,5.897,K/sec
+74.090138956,CPU2,1,,cpu-migrations,1001322786,100.00,0.999,/sec
+74.090138956,CPU2,7703,,page-faults,1001322403,100.00,7.693,K/sec
+75.091466592,CPU2,985222600,,cycles:u,1001151842,100.00,,
+75.091466592,CPU2,2132461623,,cycles:k,1001151942,100.00,,
+75.091466592,CPU2,1038899372,,instructions:u,1001152494,100.00,1.05,insn per cycle
+75.091466592,CPU2,1722259251,,instructions:k,1001152427,100.00,0.81,insn per cycle
+75.091466592,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+75.091466592,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+75.091466592,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+75.091466592,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+75.091466592,CPU2,1001.15,msec,task-clock,1001152476,100.00,1.001,CPUs utilized
+75.091466592,CPU2,6179,,context-switches,1001152429,100.00,6.172,K/sec
+75.091466592,CPU2,1,,cpu-migrations,1001152469,100.00,0.999,/sec
+75.091466592,CPU2,7115,,page-faults,1001152322,100.00,7.107,K/sec
+76.092600197,CPU2,990972160,,cycles:u,1001141946,100.00,,
+76.092600197,CPU2,2128098509,,cycles:k,1001141811,100.00,,
+76.092600197,CPU2,1048319781,,instructions:u,1001141523,100.00,1.06,insn per cycle
+76.092600197,CPU2,1721985011,,instructions:k,1001141629,100.00,0.81,insn per cycle
+76.092600197,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+76.092600197,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+76.092600197,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+76.092600197,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+76.092600197,CPU2,1001.14,msec,task-clock,1001141649,100.00,1.001,CPUs utilized
+76.092600197,CPU2,5659,,context-switches,1001141292,100.00,5.653,K/sec
+76.092600197,CPU2,1,,cpu-migrations,1001141113,100.00,0.999,/sec
+76.092600197,CPU2,6685,,page-faults,1001141147,100.00,6.677,K/sec
+77.093737950,CPU2,983439707,,cycles:u,1001143608,100.00,,
+77.093737950,CPU2,2119771158,,cycles:k,1001143491,100.00,,
+77.093737950,CPU2,1041224296,,instructions:u,1001143217,100.00,1.06,insn per cycle
+77.093737950,CPU2,1715063569,,instructions:k,1001143073,100.00,0.81,insn per cycle
+77.093737950,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+77.093737950,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+77.093737950,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+77.093737950,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+77.093737950,CPU2,1001.14,msec,task-clock,1001143295,100.00,1.001,CPUs utilized
+77.093737950,CPU2,5823,,context-switches,1001143848,100.00,5.816,K/sec
+77.093737950,CPU2,1,,cpu-migrations,1001143899,100.00,0.999,/sec
+77.093737950,CPU2,5769,,page-faults,1001144074,100.00,5.762,K/sec
+78.094438170,CPU2,977943730,,cycles:u,1000713741,100.00,,
+78.094438170,CPU2,2129445319,,cycles:k,1000713889,100.00,,
+78.094438170,CPU2,1029046431,,instructions:u,1000713936,100.00,1.05,insn per cycle
+78.094438170,CPU2,1716930980,,instructions:k,1000714085,100.00,0.81,insn per cycle
+78.094438170,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+78.094438170,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+78.094438170,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+78.094438170,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+78.094438170,CPU2,1000.71,msec,task-clock,1000713613,100.00,1.001,CPUs utilized
+78.094438170,CPU2,6456,,context-switches,1000713067,100.00,6.451,K/sec
+78.094438170,CPU2,1,,cpu-migrations,1000713079,100.00,0.999,/sec
+78.094438170,CPU2,5904,,page-faults,1000713629,100.00,5.900,K/sec
+79.095587338,CPU2,987733845,,cycles:u,1003957131,100.00,,
+79.095587338,CPU2,2130706584,,cycles:k,1003956948,100.00,,
+79.095587338,CPU2,1044120533,,instructions:u,1003957233,100.00,1.06,insn per cycle
+79.095587338,CPU2,1721399670,,instructions:k,1003957227,100.00,0.81,insn per cycle
+79.095587338,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+79.095587338,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+79.095587338,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+79.095587338,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+79.095587338,CPU2,1003.96,msec,task-clock,1003957506,100.00,1.004,CPUs utilized
+79.095587338,CPU2,5975,,context-switches,1003957511,100.00,5.951,K/sec
+79.095587338,CPU2,1,,cpu-migrations,1003957489,100.00,0.996,/sec
+79.095587338,CPU2,5085,,page-faults,1003956783,100.00,5.065,K/sec
+80.099531077,CPU2,996128183,,cycles:u,1001142976,100.00,,
+80.099531077,CPU2,2157843866,,cycles:k,1001142945,100.00,,
+80.099531077,CPU2,1042097195,,instructions:u,1001142636,100.00,1.05,insn per cycle
+80.099531077,CPU2,1746101806,,instructions:k,1001142985,100.00,0.81,insn per cycle
+80.099531077,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+80.099531077,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+80.099531077,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+80.099531077,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+80.099531077,CPU2,1001.14,msec,task-clock,1001142816,100.00,1.001,CPUs utilized
+80.099531077,CPU2,5777,,context-switches,1001143129,100.00,5.770,K/sec
+80.099531077,CPU2,1,,cpu-migrations,1001143463,100.00,0.999,/sec
+80.099531077,CPU2,16216,,page-faults,1001143627,100.00,16.197,K/sec
+81.100671277,CPU2,885524901,,cycles:u,1028562218,100.00,,
+81.100671277,CPU2,2353544715,,cycles:k,1028562613,100.00,,
+81.100671277,CPU2,913602602,,instructions:u,1028562596,100.00,1.03,insn per cycle
+81.100671277,CPU2,1605625821,,instructions:k,1028562495,100.00,0.68,insn per cycle
+81.100671277,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+81.100671277,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+81.100671277,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+81.100671277,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+81.100671277,CPU2,1028.56,msec,task-clock,1028562543,100.00,1.029,CPUs utilized
+81.100671277,CPU2,5280,,context-switches,1028562255,100.00,5.133,K/sec
+81.100671277,CPU2,1,,cpu-migrations,1028561844,100.00,0.972,/sec
+81.100671277,CPU2,6791,,page-faults,1028561688,100.00,6.602,K/sec
+82.129232442,CPU2,930103930,,cycles:u,1001158602,100.00,,
+82.129232442,CPU2,2138975575,,cycles:k,1001158929,100.00,,
+82.129232442,CPU2,939064214,,instructions:u,1001159251,100.00,1.01,insn per cycle
+82.129232442,CPU2,1699376479,,instructions:k,1001159446,100.00,0.79,insn per cycle
+82.129232442,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+82.129232442,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+82.129232442,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+82.129232442,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+82.129232442,CPU2,1001.16,msec,task-clock,1001159426,100.00,1.001,CPUs utilized
+82.129232442,CPU2,5565,,context-switches,1001159339,100.00,5.559,K/sec
+82.129232442,CPU2,1,,cpu-migrations,1001159562,100.00,0.999,/sec
+82.129232442,CPU2,5436,,page-faults,1001159691,100.00,5.430,K/sec
+83.130397124,CPU2,983616327,,cycles:u,1001236129,100.00,,
+83.130397124,CPU2,2122483913,,cycles:k,1001235733,100.00,,
+83.130397124,CPU2,1038007230,,instructions:u,1001235609,100.00,1.06,insn per cycle
+83.130397124,CPU2,1715754802,,instructions:k,1001235218,100.00,0.81,insn per cycle
+83.130397124,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+83.130397124,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+83.130397124,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+83.130397124,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+83.130397124,CPU2,1001.24,msec,task-clock,1001235097,100.00,1.001,CPUs utilized
+83.130397124,CPU2,6060,,context-switches,1001235283,100.00,6.053,K/sec
+83.130397124,CPU2,2,,cpu-migrations,1001235327,100.00,1.998,/sec
+83.130397124,CPU2,4454,,page-faults,1001235207,100.00,4.449,K/sec
+84.131625237,CPU2,970478285,,cycles:u,1003935824,100.00,,
+84.131625237,CPU2,2106998615,,cycles:k,1003935664,100.00,,
+84.131625237,CPU2,1022851874,,instructions:u,1003935622,100.00,1.05,insn per cycle
+84.131625237,CPU2,1702107087,,instructions:k,1003936218,100.00,0.81,insn per cycle
+84.131625237,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+84.131625237,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+84.131625237,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+84.131625237,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+84.131625237,CPU2,1003.94,msec,task-clock,1003936322,100.00,1.004,CPUs utilized
+84.131625237,CPU2,6013,,context-switches,1003936171,100.00,5.989,K/sec
+84.131625237,CPU2,1,,cpu-migrations,1003935943,100.00,0.996,/sec
+84.131625237,CPU2,3924,,page-faults,1003936335,100.00,3.909,K/sec
+85.135548948,CPU2,995633439,,cycles:u,1001166034,100.00,,
+85.135548948,CPU2,2138962199,,cycles:k,1001165929,100.00,,
+85.135548948,CPU2,1056188954,,instructions:u,1001165624,100.00,1.06,insn per cycle
+85.135548948,CPU2,1728679283,,instructions:k,1001164947,100.00,0.81,insn per cycle
+85.135548948,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+85.135548948,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+85.135548948,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+85.135548948,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+85.135548948,CPU2,1001.17,msec,task-clock,1001165962,100.00,1.001,CPUs utilized
+85.135548948,CPU2,6140,,context-switches,1001166003,100.00,6.133,K/sec
+85.135548948,CPU2,1,,cpu-migrations,1001166396,100.00,0.999,/sec
+85.135548948,CPU2,4006,,page-faults,1001165973,100.00,4.001,K/sec
+86.136710645,CPU2,978438355,,cycles:u,1001169056,100.00,,
+86.136710645,CPU2,2177406303,,cycles:k,1001169292,100.00,,
+86.136710645,CPU2,1003738203,,instructions:u,1001169496,100.00,1.03,insn per cycle
+86.136710645,CPU2,1766402936,,instructions:k,1001169580,100.00,0.81,insn per cycle
+86.136710645,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+86.136710645,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+86.136710645,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+86.136710645,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+86.136710645,CPU2,1001.17,msec,task-clock,1001168588,100.00,1.001,CPUs utilized
+86.136710645,CPU2,5522,,context-switches,1001169109,100.00,5.516,K/sec
+86.136710645,CPU2,1,,cpu-migrations,1001168804,100.00,0.999,/sec
+86.136710645,CPU2,30292,,page-faults,1001168832,100.00,30.257,K/sec
+87.137869638,CPU2,984408751,,cycles:u,1001164983,100.00,,
+87.137869638,CPU2,2140815207,,cycles:k,1001165078,100.00,,
+87.137869638,CPU2,1026639577,,instructions:u,1001164958,100.00,1.04,insn per cycle
+87.137869638,CPU2,1728322149,,instructions:k,1001165192,100.00,0.81,insn per cycle
+87.137869638,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+87.137869638,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+87.137869638,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+87.137869638,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+87.137869638,CPU2,1001.17,msec,task-clock,1001165171,100.00,1.001,CPUs utilized
+87.137869638,CPU2,5615,,context-switches,1001164634,100.00,5.608,K/sec
+87.137869638,CPU2,1,,cpu-migrations,1001164855,100.00,0.999,/sec
+87.137869638,CPU2,15359,,page-faults,1001165089,100.00,15.341,K/sec
+88.138444997,CPU2,967269594,,cycles:u,1000583220,100.00,,
+88.138444997,CPU2,2112743903,,cycles:k,1000582914,100.00,,
+88.138444997,CPU2,1009633525,,instructions:u,1000583090,100.00,1.04,insn per cycle
+88.138444997,CPU2,1705786687,,instructions:k,1000582946,100.00,0.81,insn per cycle
+88.138444997,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+88.138444997,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+88.138444997,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+88.138444997,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+88.138444997,CPU2,1000.58,msec,task-clock,1000582882,100.00,1.001,CPUs utilized
+88.138444997,CPU2,6026,,context-switches,1000582845,100.00,6.022,K/sec
+88.138444997,CPU2,1,,cpu-migrations,1000582901,100.00,0.999,/sec
+88.138444997,CPU2,10274,,page-faults,1000583005,100.00,10.268,K/sec
+89.139612716,CPU2,964133397,,cycles:u,1001744369,100.00,,
+89.139612716,CPU2,2108032916,,cycles:k,1001744497,100.00,,
+89.139612716,CPU2,1006809560,,instructions:u,1001744241,100.00,1.04,insn per cycle
+89.139612716,CPU2,1699313510,,instructions:k,1001744117,100.00,0.81,insn per cycle
+89.139612716,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+89.139612716,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+89.139612716,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+89.139612716,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+89.139612716,CPU2,1001.74,msec,task-clock,1001744333,100.00,1.002,CPUs utilized
+89.139612716,CPU2,6272,,context-switches,1001744865,100.00,6.261,K/sec
+89.139612716,CPU2,2,,cpu-migrations,1001744650,100.00,1.997,/sec
+89.139612716,CPU2,7720,,page-faults,1001744398,100.00,7.707,K/sec
+90.141346047,CPU2,968949779,,cycles:u,1001173300,100.00,,
+90.141346047,CPU2,2129118675,,cycles:k,1001173301,100.00,,
+90.141346047,CPU2,1011537695,,instructions:u,1001173504,100.00,1.04,insn per cycle
+90.141346047,CPU2,1729394453,,instructions:k,1001173480,100.00,0.81,insn per cycle
+90.141346047,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+90.141346047,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+90.141346047,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+90.141346047,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+90.141346047,CPU2,1001.17,msec,task-clock,1001173289,100.00,1.001,CPUs utilized
+90.141346047,CPU2,5809,,context-switches,1001172857,100.00,5.802,K/sec
+90.141346047,CPU2,1,,cpu-migrations,1001172714,100.00,0.999,/sec
+90.141346047,CPU2,10943,,page-faults,1001173025,100.00,10.930,K/sec
+91.142442391,CPU2,976247303,,cycles:u,1001096837,100.00,,
+91.142442391,CPU2,2137794022,,cycles:k,1001097043,100.00,,
+91.142442391,CPU2,1012700303,,instructions:u,1001096997,100.00,1.04,insn per cycle
+91.142442391,CPU2,1727117429,,instructions:k,1001097132,100.00,0.81,insn per cycle
+91.142442391,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+91.142442391,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+91.142442391,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+91.142442391,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+91.142442391,CPU2,1001.10,msec,task-clock,1001097229,100.00,1.001,CPUs utilized
+91.142442391,CPU2,5982,,context-switches,1001097181,100.00,5.975,K/sec
+91.142442391,CPU2,1,,cpu-migrations,1001097241,100.00,0.999,/sec
+91.142442391,CPU2,17500,,page-faults,1001096968,100.00,17.481,K/sec
+92.143604170,CPU2,817222417,,cycles:u,1001169285,100.00,,
+92.143604170,CPU2,2339725237,,cycles:k,1001169374,100.00,,
+92.143604170,CPU2,799697205,,instructions:u,1001169408,100.00,0.98,insn per cycle
+92.143604170,CPU2,1562799910,,instructions:k,1001169365,100.00,0.67,insn per cycle
+92.143604170,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+92.143604170,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+92.143604170,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+92.143604170,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+92.143604170,CPU2,1001.17,msec,task-clock,1001169325,100.00,1.001,CPUs utilized
+92.143604170,CPU2,4638,,context-switches,1001169292,100.00,4.633,K/sec
+92.143604170,CPU2,1,,cpu-migrations,1001169388,100.00,0.999,/sec
+92.143604170,CPU2,12532,,page-faults,1001169342,100.00,12.517,K/sec
+93.144764143,CPU2,971233676,,cycles:u,1001132899,100.00,,
+93.144764143,CPU2,2124112043,,cycles:k,1001132064,100.00,,
+93.144764143,CPU2,1013971883,,instructions:u,1001132117,100.00,1.04,insn per cycle
+93.144764143,CPU2,1712076667,,instructions:k,1001132058,100.00,0.81,insn per cycle
+93.144764143,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+93.144764143,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+93.144764143,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+93.144764143,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+93.144764143,CPU2,1001.13,msec,task-clock,1001131889,100.00,1.001,CPUs utilized
+93.144764143,CPU2,6284,,context-switches,1001131992,100.00,6.277,K/sec
+93.144764143,CPU2,0,,cpu-migrations,1001131791,100.00,0.000,/sec
+93.144764143,CPU2,10110,,page-faults,1001131917,100.00,10.099,K/sec
+94.145888265,CPU2,966670037,,cycles:u,1001203828,100.00,,
+94.145888265,CPU2,2119689192,,cycles:k,1001204417,100.00,,
+94.145888265,CPU2,1009896731,,instructions:u,1001204400,100.00,1.04,insn per cycle
+94.145888265,CPU2,1706797196,,instructions:k,1001204292,100.00,0.81,insn per cycle
+94.145888265,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+94.145888265,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+94.145888265,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+94.145888265,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+94.145888265,CPU2,1001.20,msec,task-clock,1001204444,100.00,1.001,CPUs utilized
+94.145888265,CPU2,6412,,context-switches,1001204948,100.00,6.404,K/sec
+94.145888265,CPU2,1,,cpu-migrations,1001205092,100.00,0.999,/sec
+94.145888265,CPU2,8049,,page-faults,1001204856,100.00,8.039,K/sec
+95.146438249,CPU2,972311337,,cycles:u,1000513960,100.00,,
+95.146438249,CPU2,2113498320,,cycles:k,1000514162,100.00,,
+95.146438249,CPU2,1019548020,,instructions:u,1000514132,100.00,1.05,insn per cycle
+95.146438249,CPU2,1707398476,,instructions:k,1000514296,100.00,0.81,insn per cycle
+95.146438249,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+95.146438249,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+95.146438249,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+95.146438249,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+95.146438249,CPU2,1000.51,msec,task-clock,1000514262,100.00,1.001,CPUs utilized
+95.146438249,CPU2,6058,,context-switches,1000513714,100.00,6.055,K/sec
+95.146438249,CPU2,1,,cpu-migrations,1000513666,100.00,0.999,/sec
+95.146438249,CPU2,7173,,page-faults,1000513685,100.00,7.169,K/sec
+96.147716308,CPU2,981106203,,cycles:u,1001278418,100.00,,
+96.147716308,CPU2,2115010787,,cycles:k,1001278203,100.00,,
+96.147716308,CPU2,1033286399,,instructions:u,1001278334,100.00,1.05,insn per cycle
+96.147716308,CPU2,1712115176,,instructions:k,1001278154,100.00,0.81,insn per cycle
+96.147716308,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+96.147716308,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+96.147716308,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+96.147716308,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+96.147716308,CPU2,1001.28,msec,task-clock,1001278420,100.00,1.001,CPUs utilized
+96.147716308,CPU2,5761,,context-switches,1001278486,100.00,5.754,K/sec
+96.147716308,CPU2,1,,cpu-migrations,1001278494,100.00,0.999,/sec
+96.147716308,CPU2,6154,,page-faults,1001278588,100.00,6.146,K/sec
+97.148868403,CPU2,964834548,,cycles:u,1001307465,100.00,,
+97.148868403,CPU2,2124464722,,cycles:k,1001307557,100.00,,
+97.148868403,CPU2,1004332551,,instructions:u,1001307609,100.00,1.04,insn per cycle
+97.148868403,CPU2,1725266327,,instructions:k,1001307599,100.00,0.81,insn per cycle
+97.148868403,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+97.148868403,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+97.148868403,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+97.148868403,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+97.148868403,CPU2,1001.31,msec,task-clock,1001307345,100.00,1.001,CPUs utilized
+97.148868403,CPU2,5759,,context-switches,1001307814,100.00,5.751,K/sec
+97.148868403,CPU2,1,,cpu-migrations,1001307830,100.00,0.999,/sec
+97.148868403,CPU2,12633,,page-faults,1001307953,100.00,12.617,K/sec
+98.150171905,CPU2,985932823,,cycles:u,1001160504,100.00,,
+98.150171905,CPU2,2140419099,,cycles:k,1001160662,100.00,,
+98.150171905,CPU2,1034434274,,instructions:u,1001160497,100.00,1.05,insn per cycle
+98.150171905,CPU2,1729617247,,instructions:k,1001160533,100.00,0.81,insn per cycle
+98.150171905,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+98.150171905,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+98.150171905,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+98.150171905,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+98.150171905,CPU2,1001.16,msec,task-clock,1001160607,100.00,1.001,CPUs utilized
+98.150171905,CPU2,5967,,context-switches,1001160245,100.00,5.960,K/sec
+98.150171905,CPU2,1,,cpu-migrations,1001161077,100.00,0.999,/sec
+98.150171905,CPU2,12480,,page-faults,1001160826,100.00,12.466,K/sec
+99.150440387,CPU2,968993370,,cycles:u,1000289687,100.00,,
+99.150440387,CPU2,2116398650,,cycles:k,1000289326,100.00,,
+99.150440387,CPU2,1011672202,,instructions:u,1000289342,100.00,1.04,insn per cycle
+99.150440387,CPU2,1709415908,,instructions:k,1000289795,100.00,0.81,insn per cycle
+99.150440387,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+99.150440387,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+99.150440387,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+99.150440387,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+99.150440387,CPU2,1000.29,msec,task-clock,1000289801,100.00,1.000,CPUs utilized
+99.150440387,CPU2,6044,,context-switches,1000289621,100.00,6.042,K/sec
+99.150440387,CPU2,1,,cpu-migrations,1000288846,100.00,1.000,/sec
+99.150440387,CPU2,10060,,page-faults,1000288824,100.00,10.057,K/sec
+100.151615910,CPU2,970068651,,cycles:u,1001210663,100.00,,
+100.151615910,CPU2,2113274910,,cycles:k,1001210944,100.00,,
+100.151615910,CPU2,1016399049,,instructions:u,1001210959,100.00,1.05,insn per cycle
+100.151615910,CPU2,1707439763,,instructions:k,1001210659,100.00,0.81,insn per cycle
+100.151615910,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+100.151615910,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+100.151615910,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+100.151615910,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+100.151615910,CPU2,1001.21,msec,task-clock,1001210556,100.00,1.001,CPUs utilized
+100.151615910,CPU2,6086,,context-switches,1001210725,100.00,6.079,K/sec
+100.151615910,CPU2,1,,cpu-migrations,1001210624,100.00,0.999,/sec
+100.151615910,CPU2,8374,,page-faults,1001210896,100.00,8.364,K/sec
+101.152803230,CPU2,971335863,,cycles:u,1001945388,100.00,,
+101.152803230,CPU2,2111445484,,cycles:k,1001945228,100.00,,
+101.152803230,CPU2,1017485742,,instructions:u,1001945540,100.00,1.05,insn per cycle
+101.152803230,CPU2,1706659775,,instructions:k,1001945434,100.00,0.81,insn per cycle
+101.152803230,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+101.152803230,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+101.152803230,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+101.152803230,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+101.152803230,CPU2,1001.95,msec,task-clock,1001945348,100.00,1.002,CPUs utilized
+101.152803230,CPU2,6158,,context-switches,1001945064,100.00,6.146,K/sec
+101.152803230,CPU2,1,,cpu-migrations,1001945953,100.00,0.998,/sec
+101.152803230,CPU2,7352,,page-faults,1001945706,100.00,7.338,K/sec
+102.154431773,CPU2,803101818,,cycles:u,1000828141,100.00,,
+102.154431773,CPU2,2336879455,,cycles:k,1000828541,100.00,,
+102.154431773,CPU2,779505117,,instructions:u,1000828301,100.00,0.97,insn per cycle
+102.154431773,CPU2,1568128960,,instructions:k,1000828300,100.00,0.67,insn per cycle
+102.154431773,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+102.154431773,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+102.154431773,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+102.154431773,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+102.154431773,CPU2,1000.83,msec,task-clock,1000828658,100.00,1.001,CPUs utilized
+102.154431773,CPU2,4585,,context-switches,1000828710,100.00,4.581,K/sec
+102.154431773,CPU2,2,,cpu-migrations,1000827781,100.00,1.998,/sec
+102.154431773,CPU2,12182,,page-faults,1000827948,100.00,12.172,K/sec
+103.155569384,CPU2,978968106,,cycles:u,1001143912,100.00,,
+103.155569384,CPU2,2121010427,,cycles:k,1001144411,100.00,,
+103.155569384,CPU2,1022983098,,instructions:u,1001144288,100.00,1.04,insn per cycle
+103.155569384,CPU2,1713047203,,instructions:k,1001144203,100.00,0.81,insn per cycle
+103.155569384,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+103.155569384,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+103.155569384,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+103.155569384,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+103.155569384,CPU2,1001.14,msec,task-clock,1001143731,100.00,1.001,CPUs utilized
+103.155569384,CPU2,5895,,context-switches,1001143782,100.00,5.888,K/sec
+103.155569384,CPU2,1,,cpu-migrations,1001143791,100.00,0.999,/sec
+103.155569384,CPU2,11878,,page-faults,1001143950,100.00,11.864,K/sec
+104.156698077,CPU2,981410970,,cycles:u,1001133247,100.00,,
+104.156698077,CPU2,2128716631,,cycles:k,1001132859,100.00,,
+104.156698077,CPU2,1024040455,,instructions:u,1001132926,100.00,1.04,insn per cycle
+104.156698077,CPU2,1719615888,,instructions:k,1001133090,100.00,0.81,insn per cycle
+104.156698077,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+104.156698077,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+104.156698077,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+104.156698077,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+104.156698077,CPU2,1001.13,msec,task-clock,1001133381,100.00,1.001,CPUs utilized
+104.156698077,CPU2,5910,,context-switches,1001133311,100.00,5.903,K/sec
+104.156698077,CPU2,1,,cpu-migrations,1001133343,100.00,0.999,/sec
+104.156698077,CPU2,10255,,page-faults,1001133290,100.00,10.243,K/sec
+105.157834930,CPU2,993226455,,cycles:u,1001155416,100.00,,
+105.157834930,CPU2,2135209422,,cycles:k,1001155119,100.00,,
+105.157834930,CPU2,1045957579,,instructions:u,1001154923,100.00,1.05,insn per cycle
+105.157834930,CPU2,1725891811,,instructions:k,1001155523,100.00,0.81,insn per cycle
+105.157834930,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+105.157834930,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+105.157834930,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+105.157834930,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+105.157834930,CPU2,1001.16,msec,task-clock,1001155473,100.00,1.001,CPUs utilized
+105.157834930,CPU2,5634,,context-switches,1001155621,100.00,5.627,K/sec
+105.157834930,CPU2,1,,cpu-migrations,1001155679,100.00,0.999,/sec
+105.157834930,CPU2,8526,,page-faults,1001156060,100.00,8.516,K/sec
+106.158435397,CPU2,983514854,,cycles:u,1000607365,100.00,,
+106.158435397,CPU2,2128485561,,cycles:k,1000607593,100.00,,
+106.158435397,CPU2,1030860814,,instructions:u,1000607719,100.00,1.05,insn per cycle
+106.158435397,CPU2,1717492167,,instructions:k,1000606996,100.00,0.81,insn per cycle
+106.158435397,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+106.158435397,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+106.158435397,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+106.158435397,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+106.158435397,CPU2,1000.61,msec,task-clock,1000606975,100.00,1.001,CPUs utilized
+106.158435397,CPU2,6172,,context-switches,1000606956,100.00,6.168,K/sec
+106.158435397,CPU2,1,,cpu-migrations,1000606908,100.00,0.999,/sec
+106.158435397,CPU2,7937,,page-faults,1000606453,100.00,7.932,K/sec
+107.159594263,CPU2,983367816,,cycles:u,1001172944,100.00,,
+107.159594263,CPU2,2125404140,,cycles:k,1001172881,100.00,,
+107.159594263,CPU2,1034079906,,instructions:u,1001172983,100.00,1.05,insn per cycle
+107.159594263,CPU2,1715946905,,instructions:k,1001172913,100.00,0.81,insn per cycle
+107.159594263,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+107.159594263,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+107.159594263,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+107.159594263,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+107.159594263,CPU2,1001.17,msec,task-clock,1001173261,100.00,1.001,CPUs utilized
+107.159594263,CPU2,6077,,context-switches,1001173557,100.00,6.070,K/sec
+107.159594263,CPU2,1,,cpu-migrations,1001173699,100.00,0.999,/sec
+107.159594263,CPU2,7073,,page-faults,1001173537,100.00,7.065,K/sec
+108.160754340,CPU2,991881183,,cycles:u,1001160315,100.00,,
+108.160754340,CPU2,2145975724,,cycles:k,1001160617,100.00,,
+108.160754340,CPU2,1044515877,,instructions:u,1001160354,100.00,1.05,insn per cycle
+108.160754340,CPU2,1743174533,,instructions:k,1001160339,100.00,0.81,insn per cycle
+108.160754340,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+108.160754340,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+108.160754340,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+108.160754340,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+108.160754340,CPU2,1001.16,msec,task-clock,1001159945,100.00,1.001,CPUs utilized
+108.160754340,CPU2,5391,,context-switches,1001159562,100.00,5.385,K/sec
+108.160754340,CPU2,1,,cpu-migrations,1001159418,100.00,0.999,/sec
+108.160754340,CPU2,10069,,page-faults,1001159767,100.00,10.057,K/sec
+109.161908836,CPU2,981291925,,cycles:u,1001171309,100.00,,
+109.161908836,CPU2,2129533277,,cycles:k,1001170926,100.00,,
+109.161908836,CPU2,1024386200,,instructions:u,1001171071,100.00,1.04,insn per cycle
+109.161908836,CPU2,1721172927,,instructions:k,1001171145,100.00,0.81,insn per cycle
+109.161908836,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+109.161908836,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+109.161908836,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+109.161908836,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+109.161908836,CPU2,1001.17,msec,task-clock,1001171597,100.00,1.001,CPUs utilized
+109.161908836,CPU2,5982,,context-switches,1001171603,100.00,5.975,K/sec
+109.161908836,CPU2,1,,cpu-migrations,1001171714,100.00,0.999,/sec
+109.161908836,CPU2,11145,,page-faults,1001171436,100.00,11.132,K/sec
+110.162434583,CPU2,975469952,,cycles:u,1000519185,100.00,,
+110.162434583,CPU2,2112453172,,cycles:k,1000518975,100.00,,
+110.162434583,CPU2,1022565251,,instructions:u,1000518805,100.00,1.05,insn per cycle
+110.162434583,CPU2,1706639933,,instructions:k,1000518854,100.00,0.81,insn per cycle
+110.162434583,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+110.162434583,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+110.162434583,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+110.162434583,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+110.162434583,CPU2,1000.52,msec,task-clock,1000518961,100.00,1.001,CPUs utilized
+110.162434583,CPU2,5830,,context-switches,1000519511,100.00,5.827,K/sec
+110.162434583,CPU2,1,,cpu-migrations,1000519530,100.00,0.999,/sec
+110.162434583,CPU2,9071,,page-faults,1000519443,100.00,9.066,K/sec
+111.163580773,CPU2,975206317,,cycles:u,1001151453,100.00,,
+111.163580773,CPU2,2139103884,,cycles:k,1001151616,100.00,,
+111.163580773,CPU2,1014805366,,instructions:u,1001151823,100.00,1.04,insn per cycle
+111.163580773,CPU2,1734233399,,instructions:k,1001151800,100.00,0.81,insn per cycle
+111.163580773,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+111.163580773,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+111.163580773,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+111.163580773,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+111.163580773,CPU2,1001.15,msec,task-clock,1001151251,100.00,1.001,CPUs utilized
+111.163580773,CPU2,6030,,context-switches,1001150757,100.00,6.023,K/sec
+111.163580773,CPU2,1,,cpu-migrations,1001151012,100.00,0.999,/sec
+111.163580773,CPU2,11304,,page-faults,1001150974,100.00,11.291,K/sec
+112.164853232,CPU2,818041895,,cycles:u,1001279940,100.00,,
+112.164853232,CPU2,2332006929,,cycles:k,1001280600,100.00,,
+112.164853232,CPU2,804549379,,instructions:u,1001280485,100.00,0.98,insn per cycle
+112.164853232,CPU2,1559390196,,instructions:k,1001280452,100.00,0.67,insn per cycle
+112.164853232,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+112.164853232,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+112.164853232,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+112.164853232,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+112.164853232,CPU2,1001.28,msec,task-clock,1001280566,100.00,1.001,CPUs utilized
+112.164853232,CPU2,4170,,context-switches,1001280987,100.00,4.165,K/sec
+112.164853232,CPU2,1,,cpu-migrations,1001280625,100.00,0.999,/sec
+112.164853232,CPU2,12201,,page-faults,1001280728,100.00,12.185,K/sec
+113.166001902,CPU2,976154338,,cycles:u,1001324404,100.00,,
+113.166001902,CPU2,2120365311,,cycles:k,1001323924,100.00,,
+113.166001902,CPU2,1022274730,,instructions:u,1001324283,100.00,1.05,insn per cycle
+113.166001902,CPU2,1715295536,,instructions:k,1001324538,100.00,0.81,insn per cycle
+113.166001902,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+113.166001902,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+113.166001902,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+113.166001902,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+113.166001902,CPU2,1001.32,msec,task-clock,1001324562,100.00,1.001,CPUs utilized
+113.166001902,CPU2,5582,,context-switches,1001324299,100.00,5.575,K/sec
+113.166001902,CPU2,1,,cpu-migrations,1001324643,100.00,0.999,/sec
+113.166001902,CPU2,10267,,page-faults,1001324614,100.00,10.253,K/sec
+114.166435163,CPU2,979903004,,cycles:u,1000267762,100.00,,
+114.166435163,CPU2,2123546039,,cycles:k,1000267427,100.00,,
+114.166435163,CPU2,1027789900,,instructions:u,1000267272,100.00,1.05,insn per cycle
+114.166435163,CPU2,1714880757,,instructions:k,1000267080,100.00,0.81,insn per cycle
+114.166435163,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+114.166435163,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+114.166435163,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+114.166435163,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+114.166435163,CPU2,1000.27,msec,task-clock,1000267331,100.00,1.000,CPUs utilized
+114.166435163,CPU2,5710,,context-switches,1000267251,100.00,5.708,K/sec
+114.166435163,CPU2,1,,cpu-migrations,1000266999,100.00,1.000,/sec
+114.166435163,CPU2,9572,,page-faults,1000267054,100.00,9.569,K/sec
+115.167581081,CPU2,994938246,,cycles:u,1001150155,100.00,,
+115.167581081,CPU2,2140961159,,cycles:k,1001150614,100.00,,
+115.167581081,CPU2,1051073258,,instructions:u,1001150547,100.00,1.06,insn per cycle
+115.167581081,CPU2,1729998390,,instructions:k,1001150509,100.00,0.81,insn per cycle
+115.167581081,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+115.167581081,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+115.167581081,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+115.167581081,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+115.167581081,CPU2,1001.15,msec,task-clock,1001150470,100.00,1.001,CPUs utilized
+115.167581081,CPU2,5830,,context-switches,1001150963,100.00,5.823,K/sec
+115.167581081,CPU2,1,,cpu-migrations,1001150940,100.00,0.999,/sec
+115.167581081,CPU2,8409,,page-faults,1001151146,100.00,8.399,K/sec
+116.168724775,CPU2,974710268,,cycles:u,1001220596,100.00,,
+116.168724775,CPU2,2115164233,,cycles:k,1001220242,100.00,,
+116.168724775,CPU2,1021110402,,instructions:u,1001220026,100.00,1.05,insn per cycle
+116.168724775,CPU2,1709786554,,instructions:k,1001220330,100.00,0.81,insn per cycle
+116.168724775,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+116.168724775,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+116.168724775,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+116.168724775,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+116.168724775,CPU2,1001.22,msec,task-clock,1001219972,100.00,1.001,CPUs utilized
+116.168724775,CPU2,5890,,context-switches,1001219320,100.00,5.883,K/sec
+116.168724775,CPU2,1,,cpu-migrations,1001219483,100.00,0.999,/sec
+116.168724775,CPU2,7526,,page-faults,1001219466,100.00,7.517,K/sec
+117.169943856,CPU2,981694703,,cycles:u,1001278973,100.00,,
+117.169943856,CPU2,2119352084,,cycles:k,1001279147,100.00,,
+117.169943856,CPU2,1034131674,,instructions:u,1001279514,100.00,1.05,insn per cycle
+117.169943856,CPU2,1714268202,,instructions:k,1001279228,100.00,0.81,insn per cycle
+117.169943856,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+117.169943856,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+117.169943856,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+117.169943856,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+117.169943856,CPU2,1001.28,msec,task-clock,1001279218,100.00,1.001,CPUs utilized
+117.169943856,CPU2,5666,,context-switches,1001279307,100.00,5.659,K/sec
+117.169943856,CPU2,1,,cpu-migrations,1001279107,100.00,0.999,/sec
+117.169943856,CPU2,7183,,page-faults,1001279081,100.00,7.174,K/sec
+118.170435114,CPU2,990645713,,cycles:u,1000374655,100.00,,
+118.170435114,CPU2,2121127552,,cycles:k,1000374594,100.00,,
+118.170435114,CPU2,1044109714,,instructions:u,1000374588,100.00,1.05,insn per cycle
+118.170435114,CPU2,1716704445,,instructions:k,1000374527,100.00,0.81,insn per cycle
+118.170435114,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+118.170435114,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+118.170435114,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+118.170435114,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+118.170435114,CPU2,1000.37,msec,task-clock,1000374594,100.00,1.000,CPUs utilized
+118.170435114,CPU2,5433,,context-switches,1000374655,100.00,5.431,K/sec
+118.170435114,CPU2,1,,cpu-migrations,1000374809,100.00,1.000,/sec
+118.170435114,CPU2,6600,,page-faults,1000374663,100.00,6.598,K/sec
+119.171577996,CPU2,965473439,,cycles:u,1003968115,100.00,,
+119.171577996,CPU2,2106262462,,cycles:k,1003968208,100.00,,
+119.171577996,CPU2,1010688639,,instructions:u,1003968008,100.00,1.05,insn per cycle
+119.171577996,CPU2,1700247203,,instructions:k,1003968144,100.00,0.81,insn per cycle
+119.171577996,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+119.171577996,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+119.171577996,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+119.171577996,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+119.171577996,CPU2,1003.97,msec,task-clock,1003968178,100.00,1.004,CPUs utilized
+119.171577996,CPU2,6282,,context-switches,1003968283,100.00,6.257,K/sec
+119.171577996,CPU2,1,,cpu-migrations,1003968180,100.00,0.996,/sec
+119.171577996,CPU2,5999,,page-faults,1003968118,100.00,5.975,K/sec
+120.175543498,CPU2,902332246,,cycles:u,1001170876,100.00,,
+120.175543498,CPU2,2187608597,,cycles:k,1001171347,100.00,,
+120.175543498,CPU2,943912069,,instructions:u,1001171620,100.00,1.05,insn per cycle
+120.175543498,CPU2,1947857092,,instructions:k,1001171466,100.00,0.89,insn per cycle
+120.175543498,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+120.175543498,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+120.175543498,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+120.175543498,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+120.175543498,CPU2,1001.17,msec,task-clock,1001171720,100.00,1.001,CPUs utilized
+120.175543498,CPU2,5633,,context-switches,1001171573,100.00,5.626,K/sec
+120.175543498,CPU2,1,,cpu-migrations,1001171655,100.00,0.999,/sec
+120.175543498,CPU2,5485,,page-faults,1001171786,100.00,5.479,K/sec
+121.176731287,CPU2,255141,,cycles:u,1001171526,100.00,,
+121.176731287,CPU2,244269517,,cycles:k,1001172449,100.00,,
+121.176731287,CPU2,137633,,instructions:u,1001173813,100.00,0.54,insn per cycle
+121.176731287,CPU2,397877121,,instructions:k,1001175484,100.00,1.63,insn per cycle
+121.176731287,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+121.176731287,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+121.176731287,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+121.176731287,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+121.176731287,CPU2,1001.18,msec,task-clock,1001177391,100.00,1.001,CPUs utilized
+121.176731287,CPU2,9,,context-switches,1001178833,100.00,8.989,/sec
+121.176731287,CPU2,0,,cpu-migrations,1001180090,100.00,0.000,/sec
+121.176731287,CPU2,0,,page-faults,1001181336,100.00,0.000,/sec
+122.177997801,CPU2,154531,,cycles:u,1001260303,100.00,,
+122.177997801,CPU2,181768,,cycles:k,1001259124,100.00,,
+122.177997801,CPU2,133047,,instructions:u,1001258606,100.00,0.86,insn per cycle
+122.177997801,CPU2,114036,,instructions:k,1001258134,100.00,0.63,insn per cycle
+122.177997801,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+122.177997801,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+122.177997801,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+122.177997801,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+122.177997801,CPU2,1001.26,msec,task-clock,1001257188,100.00,1.001,CPUs utilized
+122.177997801,CPU2,4,,context-switches,1001256862,100.00,3.995,/sec
+122.177997801,CPU2,0,,cpu-migrations,1001256539,100.00,0.000,/sec
+122.177997801,CPU2,0,,page-faults,1001256397,100.00,0.000,/sec
+123.179201723,CPU2,131518,,cycles:u,1001209010,100.00,,
+123.179201723,CPU2,135037,,cycles:k,1001208890,100.00,,
+123.179201723,CPU2,131696,,instructions:u,1001208907,100.00,1.00,insn per cycle
+123.179201723,CPU2,93711,,instructions:k,1001208900,100.00,0.69,insn per cycle
+123.179201723,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+123.179201723,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+123.179201723,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+123.179201723,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+123.179201723,CPU2,1001.21,msec,task-clock,1001208743,100.00,1.001,CPUs utilized
+123.179201723,CPU2,4,,context-switches,1001208663,100.00,3.995,/sec
+123.179201723,CPU2,0,,cpu-migrations,1001208589,100.00,0.000,/sec
+123.179201723,CPU2,0,,page-faults,1001208586,100.00,0.000,/sec
+124.180398352,CPU2,129582,,cycles:u,1001201703,100.00,,
+124.180398352,CPU2,96866,,cycles:k,1001201673,100.00,,
+124.180398352,CPU2,131320,,instructions:u,1001201664,100.00,1.01,insn per cycle
+124.180398352,CPU2,72767,,instructions:k,1001201714,100.00,0.75,insn per cycle
+124.180398352,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+124.180398352,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+124.180398352,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+124.180398352,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+124.180398352,CPU2,1001.20,msec,task-clock,1001201690,100.00,1.001,CPUs utilized
+124.180398352,CPU2,2,,context-switches,1001201790,100.00,1.998,/sec
+124.180398352,CPU2,0,,cpu-migrations,1001201780,100.00,0.000,/sec
+124.180398352,CPU2,0,,page-faults,1001201756,100.00,0.000,/sec
+125.181591453,CPU2,127884,,cycles:u,1001199759,100.00,,
+125.181591453,CPU2,95493,,cycles:k,1001199681,100.00,,
+125.181591453,CPU2,131148,,instructions:u,1001199690,100.00,1.03,insn per cycle
+125.181591453,CPU2,72923,,instructions:k,1001199668,100.00,0.76,insn per cycle
+125.181591453,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+125.181591453,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+125.181591453,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+125.181591453,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+125.181591453,CPU2,1001.20,msec,task-clock,1001199727,100.00,1.001,CPUs utilized
+125.181591453,CPU2,2,,context-switches,1001199615,100.00,1.998,/sec
+125.181591453,CPU2,0,,cpu-migrations,1001199657,100.00,0.000,/sec
+125.181591453,CPU2,0,,page-faults,1001199678,100.00,0.000,/sec
+126.182802820,CPU2,126881,,cycles:u,1001217974,100.00,,
+126.182802820,CPU2,195584,,cycles:k,1001218112,100.00,,
+126.182802820,CPU2,131232,,instructions:u,1001218078,100.00,1.03,insn per cycle
+126.182802820,CPU2,139021,,instructions:k,1001218106,100.00,0.71,insn per cycle
+126.182802820,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+126.182802820,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+126.182802820,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+126.182802820,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+126.182802820,CPU2,1001.22,msec,task-clock,1001218068,100.00,1.001,CPUs utilized
+126.182802820,CPU2,6,,context-switches,1001218065,100.00,5.993,/sec
+126.182802820,CPU2,0,,cpu-migrations,1001218065,100.00,0.000,/sec
+126.182802820,CPU2,0,,page-faults,1001218123,100.00,0.000,/sec
+127.183996687,CPU2,128195,,cycles:u,1001199498,100.00,,
+127.183996687,CPU2,142343,,cycles:k,1001199404,100.00,,
+127.183996687,CPU2,131517,,instructions:u,1001199439,100.00,1.03,insn per cycle
+127.183996687,CPU2,105041,,instructions:k,1001199387,100.00,0.74,insn per cycle
+127.183996687,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+127.183996687,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+127.183996687,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+127.183996687,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+127.183996687,CPU2,1001.20,msec,task-clock,1001199398,100.00,1.001,CPUs utilized
+127.183996687,CPU2,2,,context-switches,1001199414,100.00,1.998,/sec
+127.183996687,CPU2,0,,cpu-migrations,1001199414,100.00,0.000,/sec
+127.183996687,CPU2,0,,page-faults,1001199356,100.00,0.000,/sec
+128.185186761,CPU2,127002,,cycles:u,1001196454,100.00,,
+128.185186761,CPU2,167287,,cycles:k,1001196425,100.00,,
+128.185186761,CPU2,131566,,instructions:u,1001196355,100.00,1.04,insn per cycle
+128.185186761,CPU2,134885,,instructions:k,1001196394,100.00,0.81,insn per cycle
+128.185186761,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+128.185186761,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+128.185186761,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+128.185186761,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+128.185186761,CPU2,1001.20,msec,task-clock,1001196390,100.00,1.001,CPUs utilized
+128.185186761,CPU2,4,,context-switches,1001196380,100.00,3.995,/sec
+128.185186761,CPU2,0,,cpu-migrations,1001196406,100.00,0.000,/sec
+128.185186761,CPU2,0,,page-faults,1001196435,100.00,0.000,/sec
+129.186380236,CPU2,127449,,cycles:u,1001202979,100.00,,
+129.186380236,CPU2,145468,,cycles:k,1001203028,100.00,,
+129.186380236,CPU2,131569,,instructions:u,1001203042,100.00,1.03,insn per cycle
+129.186380236,CPU2,105175,,instructions:k,1001202996,100.00,0.72,insn per cycle
+129.186380236,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+129.186380236,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+129.186380236,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+129.186380236,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+129.186380236,CPU2,1001.20,msec,task-clock,1001203060,100.00,1.001,CPUs utilized
+129.186380236,CPU2,4,,context-switches,1001203056,100.00,3.995,/sec
+129.186380236,CPU2,0,,cpu-migrations,1001214845,100.00,0.000,/sec
+129.186380236,CPU2,0,,page-faults,1001223390,100.00,0.000,/sec
+130.002194524,CPU2,153225,,cycles:u,815815594,100.00,,
+130.002194524,CPU2,521463,,cycles:k,815814065,100.00,,
+130.002194524,CPU2,133552,,instructions:u,815812796,100.00,0.87,insn per cycle
+130.002194524,CPU2,474688,,instructions:k,815811656,100.00,0.91,insn per cycle
+130.002194524,CPU2,<not supported>,,stalled-cycles-frontend:u,0,100.00,,
+130.002194524,CPU2,<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+130.002194524,CPU2,<not supported>,,stalled-cycles-backend:u,0,100.00,,
+130.002194524,CPU2,<not supported>,,stalled-cycles-backend:k,0,100.00,,
+130.002194524,CPU2,815.81,msec,task-clock,815810691,100.00,0.816,CPUs utilized
+130.002194524,CPU2,6,,context-switches,815809396,100.00,7.355,/sec
+130.002194524,CPU2,0,,cpu-migrations,815796537,100.00,0.000,/sec
+130.002194524,CPU2,3,,page-faults,815786661,100.00,3.677,/sec

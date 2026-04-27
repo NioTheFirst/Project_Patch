@@ -1,0 +1,316 @@
+================ experiment config ================
+URL=http://127.0.0.1:8080
+SN_BASE_URL=http://127.0.0.1:8080
+SCRIPT=./wrk2/scripts/social-network/mixed.lua
+THREADS=1
+CONNS=16
+RATE=200
+
+WARMUP_S=120
+RUN_S=300
+COOLDOWN_S=10
+WARMUP_SEED=1
+RUN_SEED=1
+
+PERF_STAT_ENABLE=0
+PERF_INTERVAL_MS=0
+PERF_CPUS=0-63
+PERF_STAT_OUT=perf_sn.csv
+
+PERF_OFFCPU_ENABLE=1
+PERF_OFFCPU_DATA=/proj/microbench25-PG0/ApplePie/homecopy/results/retibrs_bin_20260418_125749/social/offcpu/perf_offcpu.data
+PERF_OFFCPU_REPORT=/proj/microbench25-PG0/ApplePie/homecopy/results/retibrs_bin_20260418_125749/social/offcpu/perf_offcpu.txt
+PERF_OFFCPU_SCOPE=compose
+TARGET_PID=
+PERF_REPORT_ERR=perf_sn_report.err
+REPORT_HEADER_OUT=perf_offcpu_sn_header.txt
+
+PID_COLLECT_SCRIPT=./collect_sn_pids.sh
+PID_SNAPSHOT_CSV=sn_pids.csv
+PID_SNAPSHOT_TXT=sn_pids.txt
+PID_SNAPSHOT_PERF=sn_pids.perf.txt
+PID_VERIFY=1
+
+PROCSTAT_ENABLE=0
+PROCSTAT_CPU=2
+PROCSTAT_INTERVAL_MS=100
+PROCSTAT_OUT=procstat_sn.csv
+
+WRK_CPUS=18
+PIN_DOCKER_CPUSET=2
+COMPOSE_PROJECT=socialnetwork
+===================================================
+[2026-04-18 14:31:59] Pinning compose project 'socialnetwork' containers to CPUs: 2
+[2026-04-18 14:31:59]   docker update --cpuset-cpus=2 socialnetwork-media-service-1
+[2026-04-18 14:31:59]   docker update --cpuset-cpus=2 socialnetwork-user-timeline-service-1
+[2026-04-18 14:31:59]   docker update --cpuset-cpus=2 socialnetwork-post-storage-service-1
+[2026-04-18 14:31:59]   docker update --cpuset-cpus=2 socialnetwork-social-graph-service-1
+[2026-04-18 14:31:59]   docker update --cpuset-cpus=2 socialnetwork-user-service-1
+[2026-04-18 14:31:59]   docker update --cpuset-cpus=2 socialnetwork-url-shorten-service-1
+[2026-04-18 14:31:59]   docker update --cpuset-cpus=2 socialnetwork-nginx-thrift-1
+[2026-04-18 14:31:59]   docker update --cpuset-cpus=2 socialnetwork-media-frontend-1
+[2026-04-18 14:32:00]   docker update --cpuset-cpus=2 socialnetwork-compose-post-service-1
+[2026-04-18 14:32:00]   docker update --cpuset-cpus=2 socialnetwork-user-mention-service-1
+[2026-04-18 14:32:00]   docker update --cpuset-cpus=2 socialnetwork-unique-id-service-1
+[2026-04-18 14:32:00]   docker update --cpuset-cpus=2 socialnetwork-home-timeline-service-1
+[2026-04-18 14:32:00]   docker update --cpuset-cpus=2 socialnetwork-text-service-1
+[2026-04-18 14:32:00]   docker update --cpuset-cpus=2 socialnetwork-media-mongodb-1
+[2026-04-18 14:32:00]   docker update --cpuset-cpus=2 socialnetwork-social-graph-redis-1
+[2026-04-18 14:32:00]   docker update --cpuset-cpus=2 socialnetwork-media-memcached-1
+[2026-04-18 14:32:00]   docker update --cpuset-cpus=2 socialnetwork-post-storage-mongodb-1
+[2026-04-18 14:32:00]   docker update --cpuset-cpus=2 socialnetwork-user-timeline-mongodb-1
+[2026-04-18 14:32:00]   docker update --cpuset-cpus=2 socialnetwork-user-timeline-redis-1
+[2026-04-18 14:32:00]   docker update --cpuset-cpus=2 socialnetwork-url-shorten-mongodb-1
+[2026-04-18 14:32:00]   docker update --cpuset-cpus=2 socialnetwork-post-storage-memcached-1
+[2026-04-18 14:32:01]   docker update --cpuset-cpus=2 socialnetwork-jaeger-agent-1
+[2026-04-18 14:32:01]   docker update --cpuset-cpus=2 socialnetwork-social-graph-mongodb-1
+[2026-04-18 14:32:01]   docker update --cpuset-cpus=2 socialnetwork-user-memcached-1
+[2026-04-18 14:32:01]   docker update --cpuset-cpus=2 socialnetwork-home-timeline-redis-1
+[2026-04-18 14:32:01]   docker update --cpuset-cpus=2 socialnetwork-user-mongodb-1
+[2026-04-18 14:32:01]   docker update --cpuset-cpus=2 socialnetwork-url-shorten-memcached-1
+[2026-04-18 14:32:01] Verifying Docker cpusets for compose project 'socialnetwork'
+  socialnetwork-media-service-1: HostConfig.CpusetCpus=2  kernel_allowed=2  pid=2025228
+  socialnetwork-user-timeline-service-1: HostConfig.CpusetCpus=2  kernel_allowed=2  pid=2025376
+  socialnetwork-post-storage-service-1: HostConfig.CpusetCpus=2  kernel_allowed=2  pid=2025339
+  socialnetwork-social-graph-service-1: HostConfig.CpusetCpus=2  kernel_allowed=2  pid=2025011
+  socialnetwork-user-service-1: HostConfig.CpusetCpus=2  kernel_allowed=2  pid=2024917
+  socialnetwork-url-shorten-service-1: HostConfig.CpusetCpus=2  kernel_allowed=2  pid=2024965
+  socialnetwork-nginx-thrift-1: HostConfig.CpusetCpus=2  kernel_allowed=2  pid=2025112
+  socialnetwork-media-frontend-1: HostConfig.CpusetCpus=2  kernel_allowed=2  pid=2025185
+  socialnetwork-compose-post-service-1: HostConfig.CpusetCpus=2  kernel_allowed=2  pid=2025055
+  socialnetwork-user-mention-service-1: HostConfig.CpusetCpus=2  kernel_allowed=2  pid=2025148
+  socialnetwork-unique-id-service-1: HostConfig.CpusetCpus=2  kernel_allowed=2  pid=2024733
+  socialnetwork-home-timeline-service-1: HostConfig.CpusetCpus=2  kernel_allowed=2  pid=2025265
+  socialnetwork-text-service-1: HostConfig.CpusetCpus=2  kernel_allowed=2  pid=2025303
+  socialnetwork-media-mongodb-1: HostConfig.CpusetCpus=2  kernel_allowed=2  pid=2024005
+  socialnetwork-social-graph-redis-1: HostConfig.CpusetCpus=2  kernel_allowed=2  pid=2023779
+  socialnetwork-media-memcached-1: HostConfig.CpusetCpus=2  kernel_allowed=2  pid=2024090
+  socialnetwork-post-storage-mongodb-1: HostConfig.CpusetCpus=2  kernel_allowed=2  pid=2024053
+  socialnetwork-user-timeline-mongodb-1: HostConfig.CpusetCpus=2  kernel_allowed=2  pid=2024252
+  socialnetwork-user-timeline-redis-1: HostConfig.CpusetCpus=2  kernel_allowed=2  pid=2024138
+  socialnetwork-url-shorten-mongodb-1: HostConfig.CpusetCpus=2  kernel_allowed=2  pid=2023496
+  socialnetwork-post-storage-memcached-1: HostConfig.CpusetCpus=2  kernel_allowed=2  pid=2024176
+  socialnetwork-jaeger-agent-1: HostConfig.CpusetCpus=2  kernel_allowed=2  pid=2023935
+  socialnetwork-social-graph-mongodb-1: HostConfig.CpusetCpus=2  kernel_allowed=2  pid=2023896
+  socialnetwork-user-memcached-1: HostConfig.CpusetCpus=2  kernel_allowed=2  pid=2023690
+  socialnetwork-home-timeline-redis-1: HostConfig.CpusetCpus=2  kernel_allowed=2  pid=2023456
+  socialnetwork-user-mongodb-1: HostConfig.CpusetCpus=2  kernel_allowed=2  pid=2023836
+  socialnetwork-url-shorten-memcached-1: HostConfig.CpusetCpus=2  kernel_allowed=2  pid=2024261
+[2026-04-18 14:32:02] == WARMUP: duration=120s seed=1 warmup=1 threads=1 conns=16 rate=200 wrk_cpus='18' -> wrk_WARMUP.txt ==
+[2026-04-18 14:34:02] == cooldown: 10s ==
+[2026-04-18 14:34:12] Collecting compose-project PIDs using ./collect_sn_pids.sh
+[2026-04-18 14:34:12] Collecting PIDs for socialnetwork-media-service-1 (cid=5e63d1c57b3f, init_pid=2025228, cpuset='2', allowed='2')
+[2026-04-18 14:34:12] Collecting PIDs for socialnetwork-user-timeline-service-1 (cid=5c1016efe26f, init_pid=2025376, cpuset='2', allowed='2')
+[2026-04-18 14:34:13] Collecting PIDs for socialnetwork-post-storage-service-1 (cid=e3f3f532cb90, init_pid=2025339, cpuset='2', allowed='2')
+[2026-04-18 14:34:13] Collecting PIDs for socialnetwork-social-graph-service-1 (cid=cd9ca3a3f3a4, init_pid=2025011, cpuset='2', allowed='2')
+[2026-04-18 14:34:13] Collecting PIDs for socialnetwork-user-service-1 (cid=d50942428129, init_pid=2024917, cpuset='2', allowed='2')
+[2026-04-18 14:34:13] Collecting PIDs for socialnetwork-url-shorten-service-1 (cid=d799fbe4906c, init_pid=2024965, cpuset='2', allowed='2')
+[2026-04-18 14:34:13] Collecting PIDs for socialnetwork-nginx-thrift-1 (cid=2156d0f2243d, init_pid=2025112, cpuset='2', allowed='2')
+[2026-04-18 14:34:13] Collecting PIDs for socialnetwork-media-frontend-1 (cid=bf6f986c8a59, init_pid=2025185, cpuset='2', allowed='2')
+[2026-04-18 14:34:13] Collecting PIDs for socialnetwork-compose-post-service-1 (cid=a426f92cc813, init_pid=2025055, cpuset='2', allowed='2')
+[2026-04-18 14:34:13] Collecting PIDs for socialnetwork-user-mention-service-1 (cid=6e3cec2e77f8, init_pid=2025148, cpuset='2', allowed='2')
+[2026-04-18 14:34:13] Collecting PIDs for socialnetwork-unique-id-service-1 (cid=26e38bed38d0, init_pid=2024733, cpuset='2', allowed='2')
+[2026-04-18 14:34:13] Collecting PIDs for socialnetwork-home-timeline-service-1 (cid=b9a9c61504b3, init_pid=2025265, cpuset='2', allowed='2')
+[2026-04-18 14:34:13] Collecting PIDs for socialnetwork-text-service-1 (cid=08fa7d939f45, init_pid=2025303, cpuset='2', allowed='2')
+[2026-04-18 14:34:14] Collecting PIDs for socialnetwork-media-mongodb-1 (cid=c1fdce5e9dbe, init_pid=2024005, cpuset='2', allowed='2')
+[2026-04-18 14:34:14] Collecting PIDs for socialnetwork-social-graph-redis-1 (cid=622ee4265b9f, init_pid=2023779, cpuset='2', allowed='2')
+[2026-04-18 14:34:14] Collecting PIDs for socialnetwork-media-memcached-1 (cid=98cd89b506be, init_pid=2024090, cpuset='2', allowed='2')
+[2026-04-18 14:34:14] Collecting PIDs for socialnetwork-post-storage-mongodb-1 (cid=7e1741a74a9d, init_pid=2024053, cpuset='2', allowed='2')
+[2026-04-18 14:34:14] Collecting PIDs for socialnetwork-user-timeline-mongodb-1 (cid=c8429966a2f4, init_pid=2024252, cpuset='2', allowed='2')
+[2026-04-18 14:34:14] Collecting PIDs for socialnetwork-user-timeline-redis-1 (cid=c125d9d775e0, init_pid=2024138, cpuset='2', allowed='2')
+[2026-04-18 14:34:14] Collecting PIDs for socialnetwork-url-shorten-mongodb-1 (cid=f68e442932db, init_pid=2023496, cpuset='2', allowed='2')
+[2026-04-18 14:34:14] Collecting PIDs for socialnetwork-post-storage-memcached-1 (cid=a29fa79221d9, init_pid=2024176, cpuset='2', allowed='2')
+[2026-04-18 14:34:14] Collecting PIDs for socialnetwork-jaeger-agent-1 (cid=6bdf5e0db8ba, init_pid=2023935, cpuset='2', allowed='2')
+[2026-04-18 14:34:14] Collecting PIDs for socialnetwork-social-graph-mongodb-1 (cid=3eb3053976c3, init_pid=2023896, cpuset='2', allowed='2')
+[2026-04-18 14:34:14] Collecting PIDs for socialnetwork-user-memcached-1 (cid=53a6de3dbc65, init_pid=2023690, cpuset='2', allowed='2')
+[2026-04-18 14:34:14] Collecting PIDs for socialnetwork-home-timeline-redis-1 (cid=eb6de09febf7, init_pid=2023456, cpuset='2', allowed='2')
+[2026-04-18 14:34:15] Collecting PIDs for socialnetwork-user-mongodb-1 (cid=025f58bd28ec, init_pid=2023836, cpuset='2', allowed='2')
+[2026-04-18 14:34:15] Collecting PIDs for socialnetwork-url-shorten-memcached-1 (cid=3925e2a36df8, init_pid=2024261, cpuset='2', allowed='2')
+[2026-04-18 14:34:15] Wrote:
+[2026-04-18 14:34:15]   CSV : sn_pids.csv
+[2026-04-18 14:34:15]   PIDs: sn_pids.txt
+[2026-04-18 14:34:15]   perf: sn_pids.perf.txt
+[2026-04-18 14:34:15] Collected 107 unique host PIDs
+[2026-04-18 14:34:15] Collected 107 PIDs for compose project 'socialnetwork'
+[2026-04-18 14:34:15] perf PID list file: sn_pids.perf.txt
+[2026-04-18 14:34:15] Collecting compose-project PIDs using ./collect_sn_pids.sh
+[2026-04-18 14:34:15] Collecting PIDs for socialnetwork-media-service-1 (cid=5e63d1c57b3f, init_pid=2025228, cpuset='2', allowed='2')
+[2026-04-18 14:34:15] Collecting PIDs for socialnetwork-user-timeline-service-1 (cid=5c1016efe26f, init_pid=2025376, cpuset='2', allowed='2')
+[2026-04-18 14:34:15] Collecting PIDs for socialnetwork-post-storage-service-1 (cid=e3f3f532cb90, init_pid=2025339, cpuset='2', allowed='2')
+[2026-04-18 14:34:15] Collecting PIDs for socialnetwork-social-graph-service-1 (cid=cd9ca3a3f3a4, init_pid=2025011, cpuset='2', allowed='2')
+[2026-04-18 14:34:15] Collecting PIDs for socialnetwork-user-service-1 (cid=d50942428129, init_pid=2024917, cpuset='2', allowed='2')
+[2026-04-18 14:34:15] Collecting PIDs for socialnetwork-url-shorten-service-1 (cid=d799fbe4906c, init_pid=2024965, cpuset='2', allowed='2')
+[2026-04-18 14:34:15] Collecting PIDs for socialnetwork-nginx-thrift-1 (cid=2156d0f2243d, init_pid=2025112, cpuset='2', allowed='2')
+[2026-04-18 14:34:15] Collecting PIDs for socialnetwork-media-frontend-1 (cid=bf6f986c8a59, init_pid=2025185, cpuset='2', allowed='2')
+[2026-04-18 14:34:15] Collecting PIDs for socialnetwork-compose-post-service-1 (cid=a426f92cc813, init_pid=2025055, cpuset='2', allowed='2')
+[2026-04-18 14:34:16] Collecting PIDs for socialnetwork-user-mention-service-1 (cid=6e3cec2e77f8, init_pid=2025148, cpuset='2', allowed='2')
+[2026-04-18 14:34:16] Collecting PIDs for socialnetwork-unique-id-service-1 (cid=26e38bed38d0, init_pid=2024733, cpuset='2', allowed='2')
+[2026-04-18 14:34:16] Collecting PIDs for socialnetwork-home-timeline-service-1 (cid=b9a9c61504b3, init_pid=2025265, cpuset='2', allowed='2')
+[2026-04-18 14:34:16] Collecting PIDs for socialnetwork-text-service-1 (cid=08fa7d939f45, init_pid=2025303, cpuset='2', allowed='2')
+[2026-04-18 14:34:16] Collecting PIDs for socialnetwork-media-mongodb-1 (cid=c1fdce5e9dbe, init_pid=2024005, cpuset='2', allowed='2')
+[2026-04-18 14:34:16] Collecting PIDs for socialnetwork-social-graph-redis-1 (cid=622ee4265b9f, init_pid=2023779, cpuset='2', allowed='2')
+[2026-04-18 14:34:16] Collecting PIDs for socialnetwork-media-memcached-1 (cid=98cd89b506be, init_pid=2024090, cpuset='2', allowed='2')
+[2026-04-18 14:34:16] Collecting PIDs for socialnetwork-post-storage-mongodb-1 (cid=7e1741a74a9d, init_pid=2024053, cpuset='2', allowed='2')
+[2026-04-18 14:34:16] Collecting PIDs for socialnetwork-user-timeline-mongodb-1 (cid=c8429966a2f4, init_pid=2024252, cpuset='2', allowed='2')
+[2026-04-18 14:34:16] Collecting PIDs for socialnetwork-user-timeline-redis-1 (cid=c125d9d775e0, init_pid=2024138, cpuset='2', allowed='2')
+[2026-04-18 14:34:16] Collecting PIDs for socialnetwork-url-shorten-mongodb-1 (cid=f68e442932db, init_pid=2023496, cpuset='2', allowed='2')
+[2026-04-18 14:34:17] Collecting PIDs for socialnetwork-post-storage-memcached-1 (cid=a29fa79221d9, init_pid=2024176, cpuset='2', allowed='2')
+[2026-04-18 14:34:17] Collecting PIDs for socialnetwork-jaeger-agent-1 (cid=6bdf5e0db8ba, init_pid=2023935, cpuset='2', allowed='2')
+[2026-04-18 14:34:17] Collecting PIDs for socialnetwork-social-graph-mongodb-1 (cid=3eb3053976c3, init_pid=2023896, cpuset='2', allowed='2')
+[2026-04-18 14:34:17] Collecting PIDs for socialnetwork-user-memcached-1 (cid=53a6de3dbc65, init_pid=2023690, cpuset='2', allowed='2')
+[2026-04-18 14:34:17] Collecting PIDs for socialnetwork-home-timeline-redis-1 (cid=eb6de09febf7, init_pid=2023456, cpuset='2', allowed='2')
+[2026-04-18 14:34:17] Collecting PIDs for socialnetwork-user-mongodb-1 (cid=025f58bd28ec, init_pid=2023836, cpuset='2', allowed='2')
+[2026-04-18 14:34:17] Collecting PIDs for socialnetwork-url-shorten-memcached-1 (cid=3925e2a36df8, init_pid=2024261, cpuset='2', allowed='2')
+[2026-04-18 14:34:17] Wrote:
+[2026-04-18 14:34:17]   CSV : sn_pids.csv
+[2026-04-18 14:34:17]   PIDs: sn_pids.txt
+[2026-04-18 14:34:17]   perf: sn_pids.perf.txt
+[2026-04-18 14:34:17] Collected 107 unique host PIDs
+[2026-04-18 14:34:17] Collected 107 PIDs for compose project 'socialnetwork'
+[2026-04-18 14:34:17] perf PID list file: sn_pids.perf.txt
+[2026-04-18 14:34:17] Starting perf off-CPU profiling for compose project 'socialnetwork'
+[2026-04-18 14:34:17] perf offcpu PID=2511758
+[2026-04-18 14:34:17] == RUN: duration=300s seed=1 warmup=0 threads=1 conns=16 rate=200 wrk_cpus='18' -> wrk_RUN.txt ==
+Running 5m test @ http://127.0.0.1:8080
+  1 threads and 16 connections
+
+  Thread calibration: mean lat.: 1252.653ms, rate sampling interval: 5992ms
+
+-----------------------------------------------------------------------
+Test Results @ http://127.0.0.1:8080 
+  Thread Stats   Avg      Stdev     99%   +/- Stdev
+    Latency     1.21m    41.47s    2.48m    58.80%
+    Req/Sec   101.19     12.37   126.00     68.75%
+  Latency Distribution (HdrHistogram - Recorded Latency)
+ 50.000%    1.20m 
+ 75.000%    1.81m 
+ 90.000%    2.18m 
+ 99.000%    2.48m 
+ 99.900%    2.58m 
+ 99.990%    2.65m 
+ 99.999%    2.65m 
+100.000%    2.65m 
+
+  Detailed Percentile spectrum:
+       Value   Percentile   TotalCount 1/(1-Percentile)
+
+     464.895     0.000000            1         1.00
+   16244.735     0.100000         2948         1.11
+   30654.463     0.200000         5896         1.25
+   44433.407     0.300000         8850         1.43
+   56754.175     0.400000        11792         1.67
+   71761.919     0.500000        14736         2.00
+   78577.663     0.550000        16218         2.22
+   86441.983     0.600000        17685         2.50
+   93323.263     0.650000        19171         2.86
+  100794.367     0.700000        20637         3.33
+  108855.295     0.750000        22104         4.00
+  112001.023     0.775000        22849         4.44
+  115212.287     0.800000        23584         5.00
+  118751.231     0.825000        24321         5.71
+  122421.247     0.850000        25062         6.67
+  125304.831     0.875000        25792         8.00
+  128450.559     0.887500        26159         8.89
+  130744.319     0.900000        26524        10.00
+  132120.575     0.912500        26911        11.43
+  133431.295     0.925000        27277        13.33
+  135135.231     0.937500        27631        16.00
+  136708.095     0.943750        27827        17.78
+  138018.815     0.950000        28011        20.00
+  139198.463     0.956250        28194        22.86
+  140509.183     0.962500        28377        26.67
+  141688.831     0.968750        28563        32.00
+  142213.119     0.971875        28646        35.56
+  143785.983     0.975000        28740        40.00
+  144834.559     0.978125        28841        45.71
+  145489.919     0.981250        28920        53.33
+  147062.783     0.984375        29021        64.00
+  147324.927     0.985938        29061        71.11
+  147587.071     0.987500        29104        80.00
+  148242.431     0.989062        29152        91.43
+  148635.647     0.990625        29196       106.67
+  149159.935     0.992188        29250       128.00
+  149291.007     0.992969        29265       142.22
+  149684.223     0.993750        29294       160.00
+  150077.439     0.994531        29312       182.86
+  150601.727     0.995313        29344       213.33
+  150863.871     0.996094        29360       256.00
+  151519.231     0.996484        29368       284.44
+  152436.735     0.996875        29381       320.00
+  152698.879     0.997266        29392       365.71
+  152961.023     0.997656        29407       426.67
+  153223.167     0.998047        29416       512.00
+  153354.239     0.998242        29422       568.89
+  153485.311     0.998437        29429       640.00
+  153616.383     0.998633        29432       731.43
+  153878.527     0.998828        29437       853.33
+  154796.031     0.999023        29443      1024.00
+  156893.183     0.999121        29448      1137.78
+  156893.183     0.999219        29448      1280.00
+  157941.759     0.999316        29451      1462.86
+  158334.975     0.999414        29455      1706.67
+  158597.119     0.999512        29461      2048.00
+  158597.119     0.999561        29461      2275.56
+  158597.119     0.999609        29461      2560.00
+  158597.119     0.999658        29461      2925.71
+  158728.191     0.999707        29466      3413.33
+  158728.191     0.999756        29466      4096.00
+  158728.191     0.999780        29466      4551.11
+  158728.191     0.999805        29466      5120.00
+  158728.191     0.999829        29466      5851.43
+  158859.263     0.999854        29467      6826.67
+  158990.335     0.999878        29468      8192.00
+  158990.335     0.999890        29468      9102.22
+  159121.407     0.999902        29471     10240.00
+  159121.407     1.000000        29471          inf
+#[Mean    =    72430.681, StdDeviation   =    41469.452]
+#[Max     =   158990.336, Total count    =        29471]
+#[Buckets =           27, SubBuckets     =         2048]
+-----------------------------------------------------------------------
+  30833 requests in 5.00m, 38.33MB read
+Requests/sec:    102.77  
+Transfer/sec:    130.81KB
+[2026-04-18 14:39:17] Waiting for perf offcpu PID=2511758
+[2026-04-18 14:39:20] Rendering off-CPU report to /proj/microbench25-PG0/ApplePie/homecopy/results/retibrs_bin_20260418_125749/social/offcpu/perf_offcpu.txt
+[2026-04-18 14:40:50] perf offcpu txt size: 42453070 bytes
+[2026-04-18 14:40:50] Collecting post-run PID snapshot for verification
+[2026-04-18 14:40:50] Collecting PIDs for socialnetwork-media-service-1 (cid=5e63d1c57b3f, init_pid=2025228, cpuset='2', allowed='2')
+[2026-04-18 14:40:50] Collecting PIDs for socialnetwork-user-timeline-service-1 (cid=5c1016efe26f, init_pid=2025376, cpuset='2', allowed='2')
+[2026-04-18 14:40:50] Collecting PIDs for socialnetwork-post-storage-service-1 (cid=e3f3f532cb90, init_pid=2025339, cpuset='2', allowed='2')
+[2026-04-18 14:40:50] Collecting PIDs for socialnetwork-social-graph-service-1 (cid=cd9ca3a3f3a4, init_pid=2025011, cpuset='2', allowed='2')
+[2026-04-18 14:40:50] Collecting PIDs for socialnetwork-user-service-1 (cid=d50942428129, init_pid=2024917, cpuset='2', allowed='2')
+[2026-04-18 14:40:50] Collecting PIDs for socialnetwork-url-shorten-service-1 (cid=d799fbe4906c, init_pid=2024965, cpuset='2', allowed='2')
+[2026-04-18 14:40:50] Collecting PIDs for socialnetwork-nginx-thrift-1 (cid=2156d0f2243d, init_pid=2025112, cpuset='2', allowed='2')
+[2026-04-18 14:40:50] Collecting PIDs for socialnetwork-media-frontend-1 (cid=bf6f986c8a59, init_pid=2025185, cpuset='2', allowed='2')
+[2026-04-18 14:40:51] Collecting PIDs for socialnetwork-compose-post-service-1 (cid=a426f92cc813, init_pid=2025055, cpuset='2', allowed='2')
+[2026-04-18 14:40:51] Collecting PIDs for socialnetwork-user-mention-service-1 (cid=6e3cec2e77f8, init_pid=2025148, cpuset='2', allowed='2')
+[2026-04-18 14:40:51] Collecting PIDs for socialnetwork-unique-id-service-1 (cid=26e38bed38d0, init_pid=2024733, cpuset='2', allowed='2')
+[2026-04-18 14:40:51] Collecting PIDs for socialnetwork-home-timeline-service-1 (cid=b9a9c61504b3, init_pid=2025265, cpuset='2', allowed='2')
+[2026-04-18 14:40:51] Collecting PIDs for socialnetwork-text-service-1 (cid=08fa7d939f45, init_pid=2025303, cpuset='2', allowed='2')
+[2026-04-18 14:40:51] Collecting PIDs for socialnetwork-media-mongodb-1 (cid=c1fdce5e9dbe, init_pid=2024005, cpuset='2', allowed='2')
+[2026-04-18 14:40:51] Collecting PIDs for socialnetwork-social-graph-redis-1 (cid=622ee4265b9f, init_pid=2023779, cpuset='2', allowed='2')
+[2026-04-18 14:40:51] Collecting PIDs for socialnetwork-media-memcached-1 (cid=98cd89b506be, init_pid=2024090, cpuset='2', allowed='2')
+[2026-04-18 14:40:51] Collecting PIDs for socialnetwork-post-storage-mongodb-1 (cid=7e1741a74a9d, init_pid=2024053, cpuset='2', allowed='2')
+[2026-04-18 14:40:51] Collecting PIDs for socialnetwork-user-timeline-mongodb-1 (cid=c8429966a2f4, init_pid=2024252, cpuset='2', allowed='2')
+[2026-04-18 14:40:51] Collecting PIDs for socialnetwork-user-timeline-redis-1 (cid=c125d9d775e0, init_pid=2024138, cpuset='2', allowed='2')
+[2026-04-18 14:40:52] Collecting PIDs for socialnetwork-url-shorten-mongodb-1 (cid=f68e442932db, init_pid=2023496, cpuset='2', allowed='2')
+[2026-04-18 14:40:52] Collecting PIDs for socialnetwork-post-storage-memcached-1 (cid=a29fa79221d9, init_pid=2024176, cpuset='2', allowed='2')
+[2026-04-18 14:40:52] Collecting PIDs for socialnetwork-jaeger-agent-1 (cid=6bdf5e0db8ba, init_pid=2023935, cpuset='2', allowed='2')
+[2026-04-18 14:40:52] Collecting PIDs for socialnetwork-social-graph-mongodb-1 (cid=3eb3053976c3, init_pid=2023896, cpuset='2', allowed='2')
+[2026-04-18 14:40:52] Collecting PIDs for socialnetwork-user-memcached-1 (cid=53a6de3dbc65, init_pid=2023690, cpuset='2', allowed='2')
+[2026-04-18 14:40:52] Collecting PIDs for socialnetwork-home-timeline-redis-1 (cid=eb6de09febf7, init_pid=2023456, cpuset='2', allowed='2')
+[2026-04-18 14:40:52] Collecting PIDs for socialnetwork-user-mongodb-1 (cid=025f58bd28ec, init_pid=2023836, cpuset='2', allowed='2')
+[2026-04-18 14:40:52] Collecting PIDs for socialnetwork-url-shorten-memcached-1 (cid=3925e2a36df8, init_pid=2024261, cpuset='2', allowed='2')
+[2026-04-18 14:40:52] Wrote:
+[2026-04-18 14:40:52]   CSV : sn_pids_end.csv
+[2026-04-18 14:40:52]   PIDs: sn_pids_end.txt
+[2026-04-18 14:40:52]   perf: sn_pids_end.perf.txt
+[2026-04-18 14:40:52] Collected 107 unique host PIDs
+[2026-04-18 14:40:52] === PID diff (end vs start) ===
+--- New PIDs ---
+--- Missing PIDs ---
+[2026-04-18 14:40:52] Done.
+[2026-04-18 14:40:52] perf offcpu data: /proj/microbench25-PG0/ApplePie/homecopy/results/retibrs_bin_20260418_125749/social/offcpu/perf_offcpu.data
+[2026-04-18 14:40:52] perf offcpu text: /proj/microbench25-PG0/ApplePie/homecopy/results/retibrs_bin_20260418_125749/social/offcpu/perf_offcpu.txt
+[2026-04-18 14:40:52] compose PID CSV: sn_pids.csv
+[2026-04-18 14:40:52] wrk measured output: wrk_RUN.txt

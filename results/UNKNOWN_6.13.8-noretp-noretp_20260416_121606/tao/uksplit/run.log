@@ -1,0 +1,6 @@
+UKSPLIT_PERF_START_TS 1776356980.612950453
+./benchpress_cli.py run tao_bench_standalone -i '{"clients_per_thread":10,"warmup_time":30,"test_time":30,"stats-interval":5}}'
+Will run 1 job(s)
+role_input must be json dictionary format
+example input format for iperf:
+./benchpress run iperf --role client --role_input='{"server_hostname":"rtptest1234.prn1"}'

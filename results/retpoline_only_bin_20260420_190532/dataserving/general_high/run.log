@@ -1,0 +1,273 @@
+[2026-04-21 14:04:52] Data Serving MPKI: SERVER_IP=130.127.133.235
+[2026-04-21 14:04:52] RECORD_COUNT=10000000, TARGET_RPS=50000, RUN_SECS=60, OP_COUNT=3000000
+[2026-04-21 14:04:54] Starting Cassandra server...
+997c315daaef6834ea7140b0bceda112bca8579849a42a6ed6199a2a13bdd7d9
+[2026-04-21 14:04:56] Populating database (10000000 records, 4 threads) — this takes a while...
+======================================================
+server IP: 130.127.133.235
+Fill the database with 10000000 records
+Load generator threads count: 4
+======================================================
+======================================================
+Creating a usertable for the seed server
+======================================================
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+
+Warnings :
+Your replication factor 3 for keyspace ycsb is higher than the number of nodes 1
+
+======================================================
+Populate the database
+======================================================
+/usr/bin/java  -classpath /ycsb/conf:/ycsb/lib/HdrHistogram-2.1.4.jar:/ycsb/lib/core-0.17.0.jar:/ycsb/lib/htrace-core4-4.1.0-incubating.jar:/ycsb/lib/jackson-core-asl-1.9.4.jar:/ycsb/lib/jackson-mapper-asl-1.9.4.jar:/ycsb/cassandra-binding/lib/cassandra-binding-0.17.0.jar:/ycsb/cassandra-binding/lib/cassandra-driver-core-3.0.0.jar:/ycsb/cassandra-binding/lib/guava-16.0.1.jar:/ycsb/cassandra-binding/lib/metrics-core-3.1.2.jar:/ycsb/cassandra-binding/lib/netty-buffer-4.0.33.Final.jar:/ycsb/cassandra-binding/lib/netty-codec-4.0.33.Final.jar:/ycsb/cassandra-binding/lib/netty-common-4.0.33.Final.jar:/ycsb/cassandra-binding/lib/netty-handler-4.0.33.Final.jar:/ycsb/cassandra-binding/lib/netty-transport-4.0.33.Final.jar:/ycsb/cassandra-binding/lib/slf4j-api-1.7.25.jar site.ycsb.Client -load -db site.ycsb.db.CassandraCQLClient -p hosts=130.127.133.235 -P /ycsb/workloads/workloada -p recordcount=10000000 -s -threads 4
+Command line: -load -db site.ycsb.db.CassandraCQLClient -p hosts=130.127.133.235 -P /ycsb/workloads/workloada -p recordcount=10000000 -s -threads 4
+YCSB Client 0.17.0
+
+Loading workload...
+Starting test.
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+2026-04-21 18:06:16:824 0 sec: 0 operations; est completion in 0 second 
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by io.netty.util.internal.PlatformDependent0 (file:/ycsb/cassandra-binding/lib/netty-common-4.0.33.Final.jar) to field java.nio.Buffer.address
+WARNING: Please consider reporting this to the maintainers of io.netty.util.internal.PlatformDependent0
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+Apr 21, 2026 6:06:16 PM io.netty.util.internal.PlatformDependent <clinit>
+INFO: Your platform does not provide complete low-level API for accessing direct buffers reliably. Unless explicitly requested, heap buffer will always be preferred to avoid potential system unstability.
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+2026-04-21 18:06:26:797 10 sec: 99614 operations; 9960.4 current ops/sec; est completion in 16 minutes [INSERT: Count=99640, Max=351743, Min=120, Avg=370.43, 90=431, 99=1066, 99.9=4323, 99.99=16895] 
+2026-04-21 18:06:36:797 20 sec: 223323 operations; 12372.14 current ops/sec; est completion in 14 minutes [INSERT: Count=123692, Max=162559, Min=106, Avg=318.68, 90=377, 99=495, 99.9=1358, 99.99=15383] 
+2026-04-21 18:06:46:797 30 sec: 358423 operations; 13510 current ops/sec; est completion in 13 minutes [INSERT: Count=135112, Max=155647, Min=85, Avg=292.47, 90=346, 99=471, 99.9=1049, 99.99=10719] 
+2026-04-21 18:06:56:796 40 sec: 505334 operations; 14691.1 current ops/sec; est completion in 12 minutes [INSERT: Count=146899, Max=118463, Min=90, Avg=269.11, 90=322, 99=432, 99.9=721, 99.99=14127] 
+2026-04-21 18:07:06:796 50 sec: 643815 operations; 13848.1 current ops/sec; est completion in 12 minutes [INSERT: Count=138482, Max=163455, Min=80, Avg=285.9, 90=343, 99=468, 99.9=836, 99.99=8871] 
+2026-04-21 18:07:16:796 60 sec: 791167 operations; 14735.2 current ops/sec; est completion in 11 minutes [INSERT: Count=147354, Max=94207, Min=90, Avg=268.56, 90=319, 99=442, 99.9=716, 99.99=9311] 
+2026-04-21 18:07:26:796 70 sec: 933639 operations; 14247.2 current ops/sec; est completion in 11 minutes [INSERT: Count=142474, Max=106623, Min=77, Avg=277.7, 90=334, 99=485, 99.9=763, 99.99=12407] 
+2026-04-21 18:07:36:796 80 sec: 1079388 operations; 14574.9 current ops/sec; est completion in 11 minutes [INSERT: Count=145748, Max=133503, Min=87, Avg=271.12, 90=323, 99=445, 99.9=732, 99.99=4571] 
+2026-04-21 18:07:46:797 90 sec: 1219278 operations; 13989 current ops/sec; est completion in 10 minutes [INSERT: Count=139899, Max=74559, Min=108, Avg=282.76, 90=334, 99=493, 99.9=800, 99.99=7395] 
+2026-04-21 18:07:56:796 100 sec: 1364317 operations; 14503.9 current ops/sec; est completion in 10 minutes [INSERT: Count=145028, Max=81535, Min=100, Avg=272.91, 90=327, 99=448, 99.9=756, 99.99=12383] 
+2026-04-21 18:08:06:796 110 sec: 1505873 operations; 14155.6 current ops/sec; est completion in 10 minutes [INSERT: Count=141558, Max=46879, Min=141, Avg=279.51, 90=327, 99=474, 99.9=730, 99.99=7251] 
+Error inserting, not retrying any more. number of attempts: 1Insertion Retry Limit: 0
+Error inserting, not retrying any more. number of attempts: 1Insertion Retry Limit: 0
+Error inserting, not retrying any more. number of attempts: 1Insertion Retry Limit: 0
+2026-04-21 18:08:16:796 120 sec: 1606315 operations; 10044.2 current ops/sec; est completion in 10 minutes [CLEANUP: Count=3, Max=18, Min=2, Avg=7.67, 90=18, 99=18, 99.9=18, 99.99=18] [INSERT: Count=100429, Max=66943, Min=119, Avg=270.69, 90=315, 99=453, 99.9=697, 99.99=4835] [INSERT-FAILED: Count=3, Max=2010111, Min=2008064, Avg=2008917.33, 90=2010111, 99=2010111, 99.9=2010111, 99.99=2010111] 
+2026-04-21 18:08:26:796 130 sec: 1632471 operations; 2615.6 current ops/sec; est completion in 11 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=26164, Max=3368959, Min=243, Avg=497.25, 90=400, 99=512, 99.9=1392, 99.99=13879] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:08:36:796 140 sec: 1659433 operations; 2696.2 current ops/sec; est completion in 11 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=26960, Max=13271, Min=251, Avg=366.22, 90=391, 99=496, 99.9=1369, 99.99=11087] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:08:46:797 150 sec: 1685819 operations; 2638.6 current ops/sec; est completion in 12 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=26387, Max=12391, Min=249, Avg=373.58, 90=396, 99=525, 99.9=1360, 99.99=4251] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:08:56:796 160 sec: 1712957 operations; 2713.8 current ops/sec; est completion in 12 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=27137, Max=79999, Min=186, Avg=362.91, 90=391, 99=491, 99.9=778, 99.99=1464] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:09:06:796 170 sec: 1739689 operations; 2673.2 current ops/sec; est completion in 13 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=26732, Max=15559, Min=247, Avg=368.48, 90=398, 99=494, 99.9=801, 99.99=13223] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:09:16:796 180 sec: 1766744 operations; 2705.5 current ops/sec; est completion in 13 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=27054, Max=13151, Min=216, Avg=363.5, 90=402, 99=497, 99.9=1219, 99.99=3041] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:09:26:796 190 sec: 1792644 operations; 2590 current ops/sec; est completion in 14 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=25900, Max=10527, Min=215, Avg=380.5, 90=408, 99=510, 99.9=1387, 99.99=6135] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:09:36:796 200 sec: 1822678 operations; 3003.4 current ops/sec; est completion in 14 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=30034, Max=115263, Min=125, Avg=328.53, 90=371, 99=461, 99.9=815, 99.99=14175] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:09:46:797 210 sec: 1850894 operations; 2821.6 current ops/sec; est completion in 15 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=28218, Max=12935, Min=238, Avg=349.43, 90=384, 99=488, 99.9=1324, 99.99=12215] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:09:56:796 220 sec: 1877299 operations; 2640.5 current ops/sec; est completion in 15 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=26404, Max=3403, Min=264, Avg=373.1, 90=399, 99=502, 99.9=1302, 99.99=3149] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:10:06:796 230 sec: 1904909 operations; 2761 current ops/sec; est completion in 16 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=27609, Max=116991, Min=155, Avg=356.88, 90=388, 99=479, 99.9=777, 99.99=12215] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:10:16:796 240 sec: 1933045 operations; 2813.6 current ops/sec; est completion in 16 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=28137, Max=4915, Min=229, Avg=349.82, 90=383, 99=461, 99.9=655, 99.99=817] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:10:26:796 250 sec: 1961092 operations; 2804.7 current ops/sec; est completion in 17 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=28046, Max=3907, Min=229, Avg=350.92, 90=386, 99=477, 99.9=714, 99.99=981] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:10:36:796 260 sec: 1989272 operations; 2818 current ops/sec; est completion in 17 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=28180, Max=24847, Min=243, Avg=349.55, 90=383, 99=478, 99.9=668, 99.99=862] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:10:46:796 270 sec: 2016914 operations; 2764.2 current ops/sec; est completion in 17 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=27641, Max=88831, Min=200, Avg=357.22, 90=394, 99=503, 99.9=869, 99.99=13647] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:10:56:796 280 sec: 2044136 operations; 2722.2 current ops/sec; est completion in 18 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=27221, Max=15975, Min=258, Avg=362.8, 90=393, 99=514, 99.9=1354, 99.99=12663] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:11:06:796 290 sec: 2070782 operations; 2664.6 current ops/sec; est completion in 18 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=26648, Max=12751, Min=250, Avg=370.03, 90=396, 99=491, 99.9=1310, 99.99=11743] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:11:16:796 300 sec: 2097692 operations; 2691 current ops/sec; est completion in 18 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=26907, Max=118271, Min=161, Avg=366.06, 90=393, 99=490, 99.9=1232, 99.99=2711] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:11:26:796 310 sec: 2125348 operations; 2765.6 current ops/sec; est completion in 19 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=27658, Max=7607, Min=182, Avg=356.01, 90=383, 99=486, 99.9=731, 99.99=2038] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:11:36:796 320 sec: 2154460 operations; 2911.2 current ops/sec; est completion in 19 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=29110, Max=11919, Min=240, Avg=338.3, 90=376, 99=459, 99.9=744, 99.99=3109] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:11:46:796 330 sec: 2182467 operations; 2800.7 current ops/sec; est completion in 19 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=28007, Max=12655, Min=228, Avg=351.5, 90=381, 99=473, 99.9=700, 99.99=3113] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:11:56:796 340 sec: 2211958 operations; 2949.1 current ops/sec; est completion in 19 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=29493, Max=162943, Min=168, Avg=333.82, 90=373, 99=424, 99.9=569, 99.99=870] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:12:06:796 350 sec: 2241339 operations; 2938.1 current ops/sec; est completion in 20 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=29380, Max=152063, Min=168, Avg=334.87, 90=375, 99=452, 99.9=683, 99.99=921] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:12:16:796 360 sec: 2272181 operations; 3084.2 current ops/sec; est completion in 20 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=30843, Max=2877, Min=241, Avg=319.68, 90=363, 99=461, 99.9=623, 99.99=786] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:12:26:796 370 sec: 2302903 operations; 3072.2 current ops/sec; est completion in 20 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=30722, Max=93759, Min=184, Avg=320.99, 90=362, 99=462, 99.9=693, 99.99=794] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:12:36:796 380 sec: 2333857 operations; 3095.4 current ops/sec; est completion in 20 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=30953, Max=1315, Min=242, Avg=318.54, 90=363, 99=445, 99.9=669, 99.99=822] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:12:46:796 390 sec: 2364701 operations; 3084.4 current ops/sec; est completion in 21 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=30845, Max=16191, Min=242, Avg=319.67, 90=367, 99=420, 99.9=603, 99.99=868] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:12:56:796 400 sec: 2394837 operations; 3013.6 current ops/sec; est completion in 21 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=30136, Max=115455, Min=169, Avg=327.25, 90=373, 99=459, 99.9=691, 99.99=1168] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:13:06:796 410 sec: 2423351 operations; 2851.4 current ops/sec; est completion in 21 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=28514, Max=16215, Min=235, Avg=346.14, 90=381, 99=474, 99.9=870, 99.99=2469] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:13:16:796 420 sec: 2452898 operations; 2954.7 current ops/sec; est completion in 21 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=29547, Max=43551, Min=237, Avg=333.9, 90=376, 99=449, 99.9=709, 99.99=3319] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:13:26:796 430 sec: 2483973 operations; 3107.5 current ops/sec; est completion in 21 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=31074, Max=22719, Min=203, Avg=317.24, 90=361, 99=449, 99.9=653, 99.99=865] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:13:36:796 440 sec: 2508567 operations; 2459.4 current ops/sec; est completion in 21 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=24595, Max=1400831, Min=176, Avg=401.92, 90=387, 99=473, 99.9=810, 99.99=7399] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:13:46:796 450 sec: 2539177 operations; 3061 current ops/sec; est completion in 22 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=30610, Max=31503, Min=239, Avg=322.17, 90=364, 99=432, 99.9=646, 99.99=7799] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:13:56:797 460 sec: 2568942 operations; 2976.5 current ops/sec; est completion in 22 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=29765, Max=13191, Min=233, Avg=331.24, 90=373, 99=472, 99.9=720, 99.99=12039] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:14:06:797 470 sec: 2596707 operations; 2776.5 current ops/sec; est completion in 22 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=27765, Max=7919, Min=236, Avg=354.71, 90=385, 99=469, 99.9=737, 99.99=862] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:14:16:796 480 sec: 2624343 operations; 2763.6 current ops/sec; est completion in 22 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=27636, Max=159615, Min=178, Avg=356.19, 90=384, 99=463, 99.9=719, 99.99=5183] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:14:26:796 490 sec: 2652010 operations; 2766.7 current ops/sec; est completion in 22 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=27666, Max=7591, Min=241, Avg=355.91, 90=385, 99=479, 99.9=731, 99.99=1772] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:14:36:796 500 sec: 2681792 operations; 2978.2 current ops/sec; est completion in 22 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=29782, Max=9351, Min=235, Avg=330.88, 90=379, 99=456, 99.9=714, 99.99=889] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:14:46:796 510 sec: 2713320 operations; 3152.8 current ops/sec; est completion in 22 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=31528, Max=5487, Min=235, Avg=313.91, 90=359, 99=440, 99.9=667, 99.99=857] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:14:56:796 520 sec: 2744070 operations; 3075 current ops/sec; est completion in 22 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=30750, Max=113279, Min=174, Avg=320.78, 90=369, 99=411, 99.9=627, 99.99=1138] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:15:06:796 530 sec: 2775335 operations; 3126.5 current ops/sec; est completion in 23 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=31266, Max=977, Min=239, Avg=315.37, 90=362, 99=418, 99.9=674, 99.99=805] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:15:16:796 540 sec: 2805858 operations; 3052.3 current ops/sec; est completion in 23 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=30522, Max=3437, Min=241, Avg=323.08, 90=370, 99=426, 99.9=590, 99.99=800] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:15:26:796 550 sec: 2833389 operations; 2753.1 current ops/sec; est completion in 23 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=27531, Max=118719, Min=234, Avg=358.38, 90=390, 99=462, 99.9=749, 99.99=2201] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:15:36:797 560 sec: 2859677 operations; 2628.8 current ops/sec; est completion in 23 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=26290, Max=16591, Min=250, Avg=375.1, 90=400, 99=505, 99.9=1356, 99.99=12335] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:15:46:796 570 sec: 2886376 operations; 2669.9 current ops/sec; est completion in 23 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=26697, Max=15479, Min=237, Avg=369.38, 90=398, 99=512, 99.9=1355, 99.99=4215] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:15:56:796 580 sec: 2912430 operations; 2605.4 current ops/sec; est completion in 23 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=26054, Max=3333, Min=241, Avg=378.22, 90=405, 99=527, 99.9=875, 99.99=1439] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:16:06:796 590 sec: 2940826 operations; 2839.6 current ops/sec; est completion in 23 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=28397, Max=201599, Min=231, Avg=346.76, 90=377, 99=466, 99.9=692, 99.99=1367] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:16:16:796 600 sec: 2971225 operations; 3039.9 current ops/sec; est completion in 23 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=30398, Max=11887, Min=216, Avg=324.19, 90=371, 99=480, 99.9=702, 99.99=4771] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:16:26:796 610 sec: 3000601 operations; 2937.6 current ops/sec; est completion in 23 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=29377, Max=12663, Min=243, Avg=335.66, 90=378, 99=466, 99.9=713, 99.99=8223] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:16:36:796 620 sec: 3028230 operations; 2762.9 current ops/sec; est completion in 23 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=27630, Max=124735, Min=238, Avg=356.32, 90=381, 99=485, 99.9=721, 99.99=1356] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:16:46:796 630 sec: 3056503 operations; 2827.3 current ops/sec; est completion in 23 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=28272, Max=3099, Min=242, Avg=348.05, 90=380, 99=490, 99.9=761, 99.99=1479] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:16:56:796 640 sec: 3084928 operations; 2842.5 current ops/sec; est completion in 23 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=28424, Max=5179, Min=235, Avg=346.38, 90=380, 99=478, 99.9=723, 99.99=855] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:17:06:796 650 sec: 3114952 operations; 3002.4 current ops/sec; est completion in 23 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=30025, Max=161279, Min=203, Avg=328.17, 90=369, 99=453, 99.9=665, 99.99=11639] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:17:16:796 660 sec: 3142441 operations; 2748.9 current ops/sec; est completion in 24 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=27488, Max=1503, Min=236, Avg=358.06, 90=385, 99=491, 99.9=712, 99.99=846] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:17:26:797 670 sec: 3170182 operations; 2774.1 current ops/sec; est completion in 24 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=27743, Max=12095, Min=237, Avg=354.92, 90=384, 99=481, 99.9=695, 99.99=1046] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:17:36:796 680 sec: 3198798 operations; 2861.6 current ops/sec; est completion in 24 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=28614, Max=956, Min=240, Avg=344.06, 90=382, 99=454, 99.9=707, 99.99=838] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:17:46:796 690 sec: 3229104 operations; 3030.6 current ops/sec; est completion in 24 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=30307, Max=108031, Min=230, Avg=325.46, 90=364, 99=450, 99.9=666, 99.99=807] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:17:56:796 700 sec: 3260667 operations; 3156.3 current ops/sec; est completion in 24 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=31563, Max=4063, Min=224, Avg=312.32, 90=357, 99=457, 99.9=684, 99.99=989] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:18:06:796 710 sec: 3291573 operations; 3090.6 current ops/sec; est completion in 24 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=30905, Max=1147, Min=239, Avg=319.25, 90=365, 99=468, 99.9=700, 99.99=809] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:18:16:796 720 sec: 3322910 operations; 3133.7 current ops/sec; est completion in 24 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=31337, Max=127999, Min=158, Avg=314.6, 90=360, 99=416, 99.9=635, 99.99=1388] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:18:26:796 730 sec: 3354099 operations; 3118.9 current ops/sec; est completion in 24 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=31190, Max=1920, Min=241, Avg=316.11, 90=361, 99=464, 99.9=704, 99.99=1186] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:18:36:796 740 sec: 3384763 operations; 3066.4 current ops/sec; est completion in 24 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=30663, Max=11927, Min=238, Avg=321.46, 90=368, 99=476, 99.9=701, 99.99=1004] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:18:46:796 750 sec: 3412354 operations; 2759.1 current ops/sec; est completion in 24 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=27591, Max=64927, Min=213, Avg=356.89, 90=385, 99=491, 99.9=797, 99.99=12215] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:18:56:796 760 sec: 3438849 operations; 2649.5 current ops/sec; est completion in 24 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=26495, Max=15783, Min=251, Avg=371.83, 90=393, 99=502, 99.9=897, 99.99=3157] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:19:06:796 770 sec: 3465429 operations; 2658 current ops/sec; est completion in 24 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=26580, Max=15687, Min=251, Avg=370.68, 90=394, 99=498, 99.9=1166, 99.99=3101] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:19:16:796 780 sec: 3493667 operations; 2823.8 current ops/sec; est completion in 24 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=28239, Max=2003, Min=238, Avg=349.46, 90=384, 99=467, 99.9=821, 99.99=1413] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:19:26:796 790 sec: 3524672 operations; 3100.5 current ops/sec; est completion in 24 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=31005, Max=111423, Min=165, Avg=317.9, 90=363, 99=428, 99.9=659, 99.99=1390] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:19:36:796 800 sec: 3556027 operations; 3135.5 current ops/sec; est completion in 24 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=31354, Max=4995, Min=233, Avg=314.41, 90=360, 99=438, 99.9=654, 99.99=1017] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:19:46:796 810 sec: 3586989 operations; 3096.2 current ops/sec; est completion in 24 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=30962, Max=5939, Min=244, Avg=318.45, 90=367, 99=455, 99.9=681, 99.99=899] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:19:56:796 820 sec: 3616583 operations; 2959.4 current ops/sec; est completion in 24 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=29595, Max=129151, Min=146, Avg=333.44, 90=373, 99=450, 99.9=742, 99.99=3791] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+2026-04-21 18:20:06:796 830 sec: 3648184 operations; 3160.1 current ops/sec; est completion in 24 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=31600, Max=6759, Min=229, Avg=311.92, 90=359, 99=448, 99.9=695, 99.99=1843] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+Error inserting, not retrying any more. number of attempts: 1Insertion Retry Limit: 0
+2026-04-21 18:20:16:796 840 sec: 3669092 operations; 2090.8 current ops/sec; est completion in 24 minutes [CLEANUP: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT: Count=20905, Max=48223, Min=222, Avg=314.99, 90=358, 99=430, 99.9=628, 99.99=5355] [INSERT-FAILED: Count=1, Max=2002943, Min=2001920, Avg=2002432, 90=2002943, 99=2002943, 99.9=2002943, 99.99=2002943] 
+2026-04-21 18:20:17:730 840 sec: 3669092 operations; 0 current ops/sec; est completion in 24 minutes [CLEANUP: Count=1, Max=2250751, Min=2248704, Avg=2249728, 90=2250751, 99=2250751, 99.9=2250751, 99.99=2250751] [INSERT: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+[OVERALL], RunTime(ms), 840934
+[OVERALL], Throughput(ops/sec), 4363.115297990092
+[TOTAL_GCS_G1_Young_Generation], Count, 46
+[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 272
+[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 0.032344987834954944
+[TOTAL_GCS_G1_Old_Generation], Count, 0
+[TOTAL_GC_TIME_G1_Old_Generation], Time(ms), 0
+[TOTAL_GC_TIME_%_G1_Old_Generation], Time(%), 0.0
+[TOTAL_GCs], Count, 46
+[TOTAL_GC_TIME], Time(ms), 272
+[TOTAL_GC_TIME_%], Time(%), 0.032344987834954944
+[CLEANUP], Operations, 4
+[CLEANUP], AverageLatency(us), 562437.75
+[CLEANUP], MinLatency(us), 2
+[CLEANUP], MaxLatency(us), 2250751
+[CLEANUP], 95thPercentileLatency(us), 2250751
+[CLEANUP], 99thPercentileLatency(us), 2250751
+[INSERT], Operations, 3669092
+[INSERT], AverageLatency(us), 318.62306832317097
+[INSERT], MinLatency(us), 77
+[INSERT], MaxLatency(us), 3368959
+[INSERT], 95thPercentileLatency(us), 391
+[INSERT], 99thPercentileLatency(us), 488
+[INSERT], Return=OK, 3669092
+[INSERT], Return=ERROR, 4
+[INSERT-FAILED], Operations, 4
+[INSERT-FAILED], AverageLatency(us), 2007296.0
+[INSERT-FAILED], MinLatency(us), 2001920
+[INSERT-FAILED], MaxLatency(us), 2010111
+[INSERT-FAILED], 95thPercentileLatency(us), 2010111
+[INSERT-FAILED], 99thPercentileLatency(us), 2010111
+======================================================
+Warm up is done.
+======================================================
+[2026-04-21 14:20:28] Population complete.
+[2026-04-21 14:20:28] PERF_START_TS 1776795628.685816390
+[2026-04-21 14:20:28] Running YCSB workload A: TARGET_RPS=50000, THREADS=8, OP_COUNT=3000000
+======================================================
+server IP: 130.127.133.235
+Database record count: 10000000
+Target load: 50000 rps
+Loader threads count: 8
+Opeartion count: 3000000
+Make sure you have run the warmup.sh before loading the server, and use the same record count here.
+======================================================
+/usr/bin/java  -classpath /ycsb/conf:/ycsb/lib/HdrHistogram-2.1.4.jar:/ycsb/lib/core-0.17.0.jar:/ycsb/lib/htrace-core4-4.1.0-incubating.jar:/ycsb/lib/jackson-core-asl-1.9.4.jar:/ycsb/lib/jackson-mapper-asl-1.9.4.jar:/ycsb/cassandra-binding/lib/cassandra-binding-0.17.0.jar:/ycsb/cassandra-binding/lib/cassandra-driver-core-3.0.0.jar:/ycsb/cassandra-binding/lib/guava-16.0.1.jar:/ycsb/cassandra-binding/lib/metrics-core-3.1.2.jar:/ycsb/cassandra-binding/lib/netty-buffer-4.0.33.Final.jar:/ycsb/cassandra-binding/lib/netty-codec-4.0.33.Final.jar:/ycsb/cassandra-binding/lib/netty-common-4.0.33.Final.jar:/ycsb/cassandra-binding/lib/netty-handler-4.0.33.Final.jar:/ycsb/cassandra-binding/lib/netty-transport-4.0.33.Final.jar:/ycsb/cassandra-binding/lib/slf4j-api-1.7.25.jar site.ycsb.Client -t -db site.ycsb.db.CassandraCQLClient -p hosts=130.127.133.235 -P /ycsb/workloads/workloada -p recordcount=10000000 -p operationcount=3000000 -threads 8 -target 50000 -s
+Command line: -t -db site.ycsb.db.CassandraCQLClient -p hosts=130.127.133.235 -P /ycsb/workloads/workloada -p recordcount=10000000 -p operationcount=3000000 -threads 8 -target 50000 -s
+YCSB Client 0.17.0
+
+Loading workload...
+Starting test.
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+2026-04-21 18:20:31:145 0 sec: 0 operations; est completion in 0 second 
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by io.netty.util.internal.PlatformDependent0 (file:/ycsb/cassandra-binding/lib/netty-common-4.0.33.Final.jar) to field java.nio.Buffer.address
+WARNING: Please consider reporting this to the maintainers of io.netty.util.internal.PlatformDependent0
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+Apr 21, 2026 6:20:31 PM io.netty.util.internal.PlatformDependent <clinit>
+INFO: Your platform does not provide complete low-level API for accessing direct buffers reliably. Unless explicitly requested, heap buffer will always be preferred to avoid potential system unstability.
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+2026-04-21 18:20:41:122 10 sec: 471528 operations; 47148.09 current ops/sec; est completion in 54 seconds [READ: Count=142947, Max=26095, Min=71, Avg=173.06, 90=216, 99=444, 99.9=1221, 99.99=8919] [UPDATE: Count=236182, Max=24111, Min=65, Avg=145.65, 90=189, 99=317, 99.9=812, 99.99=9687] [READ-FAILED: Count=92722, Max=25279, Min=59, Avg=134.55, 90=172, 99=360, 99.9=1107, 99.99=7243] 
+2026-04-21 18:20:51:121 20 sec: 971823 operations; 50029.5 current ops/sec; est completion in 42 seconds [READ: Count=162647, Max=12791, Min=79, Avg=161.08, 90=199, 99=255, 99.9=381, 99.99=7603] [UPDATE: Count=249393, Max=12799, Min=62, Avg=140.07, 90=179, 99=235, 99.9=346, 99.99=6619] [READ-FAILED: Count=88023, Max=12831, Min=62, Avg=126.8, 90=157, 99=212, 99.9=315, 99.99=7559] 
+2026-04-21 18:21:01:121 30 sec: 1471804 operations; 49998.1 current ops/sec; est completion in 32 seconds [READ: Count=166866, Max=17039, Min=71, Avg=150.75, 90=190, 99=248, 99.9=323, 99.99=8263] [UPDATE: Count=249733, Max=17071, Min=63, Avg=132.67, 90=173, 99=231, 99.9=312, 99.99=8191] [READ-FAILED: Count=83352, Max=17023, Min=47, Avg=119.43, 90=152, 99=207, 99.9=274, 99.99=10271] 
+2026-04-21 18:21:11:121 40 sec: 1971796 operations; 49999.2 current ops/sec; est completion in 21 seconds [READ: Count=169931, Max=10839, Min=76, Avg=152.64, 90=191, 99=245, 99.9=318, 99.99=6323] [UPDATE: Count=249801, Max=11039, Min=63, Avg=134.11, 90=173, 99=229, 99.9=301, 99.99=1207] [READ-FAILED: Count=80253, Max=10975, Min=60, Avg=120.68, 90=153, 99=206, 99.9=267, 99.99=561] 
+2026-04-21 18:21:21:121 50 sec: 2471795 operations; 50004.9 current ops/sec; est completion in 11 seconds [READ: Count=172423, Max=24319, Min=69, Avg=154.6, 90=196, 99=252, 99.9=330, 99.99=5079] [UPDATE: Count=249840, Max=24239, Min=63, Avg=135.63, 90=176, 99=233, 99.9=312, 99.99=7659] [READ-FAILED: Count=77765, Max=24191, Min=59, Avg=123.26, 90=155, 99=209, 99.9=286, 99.99=11887] 
+2026-04-21 18:21:31:121 60 sec: 2971414 operations; 49961.9 current ops/sec; est completion in 1 second [READ: Count=174251, Max=52287, Min=69, Avg=152.75, 90=192, 99=246, 99.9=308, 99.99=7795] [UPDATE: Count=249670, Max=52255, Min=60, Avg=135.04, 90=174, 99=231, 99.9=306, 99.99=8247] [READ-FAILED: Count=75710, Max=13071, Min=59, Avg=120.15, 90=153, 99=206, 99.9=261, 99.99=7175] 
+2026-04-21 18:21:33:939 62 sec: 3000000 operations; 10140.48 current ops/sec; [READ: Count=10076, Max=12655, Min=82, Avg=165.04, 90=200, 99=271, 99.9=449, 99.99=12623] [CLEANUP: Count=8, Max=2228223, Min=1, Avg=278403.62, 90=22, 99=2228223, 99.9=2228223, 99.99=2228223] [UPDATE: Count=14279, Max=12703, Min=64, Avg=144.26, 90=183, 99=254, 99.9=431, 99.99=12599] [READ-FAILED: Count=4136, Max=12583, Min=71, Avg=127.13, 90=160, 99=229, 99.9=313, 99.99=12583] 
+[OVERALL], RunTime(ms), 62819
+[OVERALL], Throughput(ops/sec), 47756.25208933603
+[TOTAL_GCS_G1_Young_Generation], Count, 16
+[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 92
+[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 0.14645250640729715
+[TOTAL_GCS_G1_Old_Generation], Count, 0
+[TOTAL_GC_TIME_G1_Old_Generation], Time(ms), 0
+[TOTAL_GC_TIME_%_G1_Old_Generation], Time(%), 0.0
+[TOTAL_GCs], Count, 16
+[TOTAL_GC_TIME], Time(ms), 92
+[TOTAL_GC_TIME_%], Time(%), 0.14645250640729715
+[READ], Operations, 999141
+[READ], AverageLatency(us), 157.10360699841164
+[READ], MinLatency(us), 69
+[READ], MaxLatency(us), 52287
+[READ], 95thPercentileLatency(us), 215
+[READ], 99thPercentileLatency(us), 267
+[READ], Return=OK, 999141
+[READ], Return=NOT_FOUND, 501961
+[CLEANUP], Operations, 8
+[CLEANUP], AverageLatency(us), 278403.625
+[CLEANUP], MinLatency(us), 1
+[CLEANUP], MaxLatency(us), 2228223
+[CLEANUP], 95thPercentileLatency(us), 2228223
+[CLEANUP], 99thPercentileLatency(us), 2228223
+[UPDATE], Operations, 1498898
+[UPDATE], AverageLatency(us), 137.18376834180845
+[UPDATE], MinLatency(us), 60
+[UPDATE], MaxLatency(us), 52255
+[UPDATE], 95thPercentileLatency(us), 197
+[UPDATE], 99thPercentileLatency(us), 241
+[UPDATE], Return=OK, 1498898
+[READ-FAILED], Operations, 501961
+[READ-FAILED], AverageLatency(us), 124.47957112205928
+[READ-FAILED], MinLatency(us), 47
+[READ-FAILED], MaxLatency(us), 25279
+[READ-FAILED], 95thPercentileLatency(us), 175
+[READ-FAILED], 99thPercentileLatency(us), 229
+[2026-04-21 14:21:43] PERF_DONE_TS 1776795703.738906628
+[2026-04-21 14:21:43] MPKI CSV: /proj/microbench25-PG0/ApplePie/homecopy/results/retpoline_only_bin_20260420_190532/dataserving/general_high/perf_mpki.csv

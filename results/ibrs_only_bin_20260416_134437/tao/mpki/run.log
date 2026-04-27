@@ -1,0 +1,40 @@
+================ TaoBench config ================
+BENCH_NAME=tao_bench_standalone
+BENCH_INPUT_JSON={"clients_per_thread":200,"warmup_time":1200,"memsize":64,"test_time":600,"stats-interval":10,"timout_buffer":35}}
+
+WARMUP_S=1200
+RUN_S=600
+BUFFER_S=35
+PERF_PAD_S=15
+TOTAL_S=1862
+
+PERF_STAT_ENABLE=1
+PERF_INTERVAL_MS=1000
+PERF_CPUS=0-63
+PERF_STAT_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260416_134437/tao/mpki/perf_mpki.csv
+PERF_TS_FILE=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260416_134437/tao/mpki/ts.txt
+
+PERF_OFFCPU_ENABLE=0
+PERF_OFFCPU_SCOPE=system
+TARGET_PID=
+PERF_OFFCPU_DATA=perf_offcpu_tao.data
+PERF_OFFCPU_REPORT=perf_offcpu_tao.txt
+PERF_REPORT_ERR=perf_tao_report.err
+REPORT_HEADER_OUT=perf_offcpu_tao_header.txt
+
+PROCSTAT_ENABLE=0
+PROCSTAT_CPU=2
+PROCSTAT_INTERVAL_MS=100
+PROCSTAT_OUT=procstat_tao.csv
+
+BENCH_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260416_134437/tao/mpki/bench.txt
+================================================
+DCPerf TaoBench: PERF_START_TS 1776374858.322570117
+[2026-04-16 17:27:38] Starting perf stat on CPUs 0-63 for 1862s
+[2026-04-16 17:27:38] perf stat PID=569252
+[2026-04-16 17:27:38] Running TaoBench benchmark -> /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260416_134437/tao/mpki/bench.txt
+./benchpress_cli.py run tao_bench_standalone -i '{"clients_per_thread":200,"warmup_time":1200,"memsize":64,"test_time":600,"stats-interval":10,"timout_buffer":35}}'
+Will run 1 job(s)
+role_input must be json dictionary format
+example input format for iperf:
+./benchpress run iperf --role client --role_input='{"server_hostname":"rtptest1234.prn1"}'

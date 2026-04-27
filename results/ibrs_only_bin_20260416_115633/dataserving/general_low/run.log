@@ -1,0 +1,71 @@
+[2026-04-16 12:02:26] Data Serving MPKI: SERVER_IP=130.127.133.235
+[2026-04-16 12:02:26] RECORD_COUNT=10000, TARGET_RPS=100, RUN_SECS=15, OP_COUNT=1500
+[2026-04-16 12:02:27] Starting Cassandra server...
+Unable to find image 'cloudsuite/data-serving:server' locally
+server: Pulling from cloudsuite/data-serving
+677076032cca: Pulling fs layer
+7ba1a6ecde31: Pulling fs layer
+9d767631d90d: Pulling fs layer
+0d9a356ad3ca: Pulling fs layer
+130c5b98a985: Pulling fs layer
+55eb2f659ce9: Pulling fs layer
+a11d918f6785: Pulling fs layer
+130c5b98a985: Waiting
+55eb2f659ce9: Waiting
+0d9a356ad3ca: Waiting
+a11d918f6785: Waiting
+7ba1a6ecde31: Download complete
+0d9a356ad3ca: Verifying Checksum
+0d9a356ad3ca: Download complete
+130c5b98a985: Verifying Checksum
+130c5b98a985: Download complete
+677076032cca: Verifying Checksum
+677076032cca: Download complete
+55eb2f659ce9: Verifying Checksum
+55eb2f659ce9: Download complete
+a11d918f6785: Download complete
+9d767631d90d: Verifying Checksum
+9d767631d90d: Download complete
+677076032cca: Pull complete
+7ba1a6ecde31: Pull complete
+9d767631d90d: Pull complete
+0d9a356ad3ca: Pull complete
+130c5b98a985: Pull complete
+55eb2f659ce9: Pull complete
+a11d918f6785: Pull complete
+Digest: sha256:b27779b822bd0c8e8bca5a5d2b85dfe9e75c1188a63e309f0626aef4c9909330
+Status: Downloaded newer image for cloudsuite/data-serving:server
+7491a06cc3c9e45c7b1085100ee9ec8077977f92d6ac3ccedcf9176947c21401
+[2026-04-16 12:03:04] Populating database (10000 records, 4 threads) — this takes a while...
+Unable to find image 'cloudsuite/data-serving:client' locally
+client: Pulling from cloudsuite/data-serving
+677076032cca: Already exists
+7ba1a6ecde31: Already exists
+9d767631d90d: Already exists
+0d9a356ad3ca: Already exists
+130c5b98a985: Already exists
+e572755a6afc: Pulling fs layer
+d8dd8687c302: Pulling fs layer
+0ad06a98f72b: Pulling fs layer
+0b9df425f1e3: Pulling fs layer
+4f4fb700ef54: Pulling fs layer
+0b9df425f1e3: Waiting
+4f4fb700ef54: Waiting
+0ad06a98f72b: Download complete
+d8dd8687c302: Verifying Checksum
+d8dd8687c302: Download complete
+4f4fb700ef54: Verifying Checksum
+4f4fb700ef54: Download complete
+0b9df425f1e3: Download complete
+e572755a6afc: Verifying Checksum
+e572755a6afc: Download complete
+e572755a6afc: Pull complete
+d8dd8687c302: Pull complete
+0ad06a98f72b: Pull complete
+0b9df425f1e3: Pull complete
+4f4fb700ef54: Pull complete
+Digest: sha256:8c3445087dbe3cdf57c3191736b3b6c4df079c5c7d64965c3d0783f4cc4ec85e
+Status: Downloaded newer image for cloudsuite/data-serving:client
+docker: Error response from daemon: failed to create task for container: failed to create shim task: OCI runtime create failed: runc create failed: unable to start container process: error during container init: exec: "warmup.sh": executable file not found in $PATH: unknown
+
+Run 'docker run --help' for more information

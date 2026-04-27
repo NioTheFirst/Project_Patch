@@ -1,0 +1,90 @@
+Will run 1 job(s)
+Running "oss_performance_mediawiki_mlp": Tuned +MLP run for oss_performance_mediawiki
+Job execution command: ['./packages/mediawiki/run.sh', '-r/usr/local/hphpi/legacy/bin/hhvm', '-nnginx', '-L', 'wrk', '-s', 'benchmarks/oss_performance_mediawiki/wrk/wrk', '-R0', '-c8', '--', '--mediawiki-mlp', '--client-duration=10m', '--client-timeout=11m', '--run-as-root', '--i-am-not-benchmarking']
+stdout:
+	1
+stderr:
+	
+	**************************
+	** 2026-04-17 07:47:57 EDT
+	** CPU SMT Active: 1
+	WARNING: Running as root. This is dangerous.
+	
+	*********************************************************************
+	** 2026-04-17 07:47:58 EDT
+	** Configuration: MediaWikiMLPTarget on /opt/local/hhvm-3.30/bin/hhvm
+	
+	**************************
+	** 2026-04-17 07:47:58 EDT
+	** Installing framework
+	--------------
+	DROP TABLE IF EXISTS `archive`
+	--------------
+	
+	ERROR 3 (HY000) at line 22: Error writing file './ddl_recovery.log' (Errcode: 28 "No space left on device")
+	
+	gzip: stdout: Broken pipe
+	
+	Fatal error: Uncaught exception 'Exception' with message 'Database installation failed: ' in /proj/microbench25-PG0/ApplePie/homecopy/DCPerf/oss-performance/base/DatabaseInstaller.php:99
+	Stack trace:
+	#0 /proj/microbench25-PG0/ApplePie/homecopy/DCPerf/oss-performance/targets/mediawiki/MediaWikiMLPTarget.php(41): DatabaseInstaller->installDatabase()
+	#1 /proj/microbench25-PG0/ApplePie/homecopy/DCPerf/oss-performance/base/PerfRunner.php(151): MediaWikiMLPTarget->install()
+	#2 /proj/microbench25-PG0/ApplePie/homecopy/DCPerf/oss-performance/base/PerfRunner.php(131): PerfRunner::RunWithOptionsAndEngines()
+	#3 /proj/microbench25-PG0/ApplePie/homecopy/DCPerf/oss-performance/base/PerfRunner.php(21): PerfRunner::RunWithOptions()
+	#4 /proj/microbench25-PG0/ApplePie/homecopy/DCPerf/oss-performance/perf.php(14): PerfRunner::RunWithArgv()
+	#5 /proj/microbench25-PG0/ApplePie/homecopy/DCPerf/oss-performance/perf.php(18): perf_main()
+	#6 {main}
+Failed to parse stdout as JSON: 
+Failed to parse stderr as JSON: 
+Failed to parse results, this might mean the benchmark failed
+stdout:
+1
+
+stderr:
+
+**************************
+** 2026-04-17 07:47:57 EDT
+** CPU SMT Active: 1
+WARNING: Running as root. This is dangerous.
+
+*********************************************************************
+** 2026-04-17 07:47:58 EDT
+** Configuration: MediaWikiMLPTarget on /opt/local/hhvm-3.30/bin/hhvm
+
+**************************
+** 2026-04-17 07:47:58 EDT
+** Installing framework
+--------------
+DROP TABLE IF EXISTS `archive`
+--------------
+
+ERROR 3 (HY000) at line 22: Error writing file './ddl_recovery.log' (Errcode: 28 "No space left on device")
+
+gzip: stdout: Broken pipe
+
+Fatal error: Uncaught exception 'Exception' with message 'Database installation failed: ' in /proj/microbench25-PG0/ApplePie/homecopy/DCPerf/oss-performance/base/DatabaseInstaller.php:99
+Stack trace:
+#0 /proj/microbench25-PG0/ApplePie/homecopy/DCPerf/oss-performance/targets/mediawiki/MediaWikiMLPTarget.php(41): DatabaseInstaller->installDatabase()
+#1 /proj/microbench25-PG0/ApplePie/homecopy/DCPerf/oss-performance/base/PerfRunner.php(151): MediaWikiMLPTarget->install()
+#2 /proj/microbench25-PG0/ApplePie/homecopy/DCPerf/oss-performance/base/PerfRunner.php(131): PerfRunner::RunWithOptionsAndEngines()
+#3 /proj/microbench25-PG0/ApplePie/homecopy/DCPerf/oss-performance/base/PerfRunner.php(21): PerfRunner::RunWithOptions()
+#4 /proj/microbench25-PG0/ApplePie/homecopy/DCPerf/oss-performance/perf.php(14): PerfRunner::RunWithArgv()
+#5 /proj/microbench25-PG0/ApplePie/homecopy/DCPerf/oss-performance/perf.php(18): perf_main()
+#6 {main}
+
+Traceback (most recent call last):
+  File "/proj/microbench25-PG0/ApplePie/homecopy/DCPerf/./benchpress_cli.py", line 23, in <module>
+    invoke_main()  # pragma: no cover
+  File "/proj/microbench25-PG0/ApplePie/homecopy/DCPerf/./benchpress_cli.py", line 19, in invoke_main
+    main()
+  File "/proj/microbench25-PG0/ApplePie/homecopy/DCPerf/benchpress/cli/main.py", line 353, in main
+    args.command.run(args, bp.jobs)
+  File "/proj/microbench25-PG0/ApplePie/homecopy/DCPerf/benchpress/cli/commands/run.py", line 185, in run
+    metrics = job.run(args.role, role_in)
+  File "/proj/microbench25-PG0/ApplePie/homecopy/DCPerf/benchpress/lib/job.py", line 275, in run
+    return self.parser.parse(
+  File "/proj/microbench25-PG0/ApplePie/homecopy/DCPerf/benchpress/plugins/parsers/mediawiki.py", line 18, in parse
+    metrics = super().parse(stdout, stderr, returncode)
+  File "/proj/microbench25-PG0/ApplePie/homecopy/DCPerf/benchpress/plugins/parsers/generic.py", line 52, in parse
+    raise ValueError(msg)
+ValueError: Couldn't not find or parse JSON from either stdout or stderr

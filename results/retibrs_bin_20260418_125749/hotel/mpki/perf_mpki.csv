@@ -1,0 +1,8 @@
+# started on Sat Apr 18 13:25:24 2026
+
+40439877772,,instructions:k,305004272424,100.00,,
+187666905,,branch-misses:k,305004272437,100.00,,
+<not supported>,,stalled-cycles-frontend:k,0,100.00,,
+892024875814,,instructions:u,305004273366,100.00,,
+5182936006,,branch-misses:u,305004273829,100.00,,
+<not supported>,,stalled-cycles-frontend:u,0,100.00,,

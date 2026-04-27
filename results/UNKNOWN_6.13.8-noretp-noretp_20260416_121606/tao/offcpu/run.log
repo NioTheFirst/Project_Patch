@@ -1,0 +1,39 @@
+================ TaoBench config ================
+BENCH_NAME=tao_bench_standalone
+BENCH_INPUT_JSON={"clients_per_thread":10,"warmup_time":30,"test_time":30,"stats-interval":5}}
+
+WARMUP_S=1200
+RUN_S=600
+BUFFER_S=35
+PERF_PAD_S=15
+TOTAL_S=75
+
+PERF_STAT_ENABLE=0
+PERF_INTERVAL_MS=1000
+PERF_CPUS=0-63
+PERF_STAT_OUT=perf_kernel_allcores_tao_mpki_raw.csv
+PERF_TS_FILE=perf_start_ts.txt
+
+PERF_OFFCPU_ENABLE=1
+PERF_OFFCPU_SCOPE=system
+TARGET_PID=
+PERF_OFFCPU_DATA=/proj/microbench25-PG0/ApplePie/homecopy/results/UNKNOWN_6.13.8-noretp-noretp_20260416_121606/tao/offcpu/perf_offcpu.data
+PERF_OFFCPU_REPORT=/proj/microbench25-PG0/ApplePie/homecopy/results/UNKNOWN_6.13.8-noretp-noretp_20260416_121606/tao/offcpu/perf_offcpu.txt
+PERF_REPORT_ERR=perf_tao_report.err
+REPORT_HEADER_OUT=perf_offcpu_tao_header.txt
+
+PROCSTAT_ENABLE=0
+PROCSTAT_CPU=2
+PROCSTAT_INTERVAL_MS=100
+PROCSTAT_OUT=procstat_tao.csv
+
+BENCH_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/UNKNOWN_6.13.8-noretp-noretp_20260416_121606/tao/offcpu/bench.txt
+================================================
+[2026-04-16 12:29:46] Starting system-wide perf off-CPU profiling
+[2026-04-16 12:29:46] perf offcpu PID=19913
+[2026-04-16 12:29:46] Running TaoBench benchmark -> /proj/microbench25-PG0/ApplePie/homecopy/results/UNKNOWN_6.13.8-noretp-noretp_20260416_121606/tao/offcpu/bench.txt
+./benchpress_cli.py run tao_bench_standalone -i '{"clients_per_thread":10,"warmup_time":30,"test_time":30,"stats-interval":5}}'
+Will run 1 job(s)
+role_input must be json dictionary format
+example input format for iperf:
+./benchpress run iperf --role client --role_input='{"server_hostname":"rtptest1234.prn1"}'

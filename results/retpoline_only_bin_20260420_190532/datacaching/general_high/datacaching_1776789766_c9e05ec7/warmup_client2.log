@@ -1,0 +1,1542 @@
+scale and warmup
+stats_time = 1
+Configuration:
+
+nProcessors on system: 64
+nWorkers: 8
+runtime: -1
+Get fraction: 0.900000
+Naggle's algorithm: False
+
+
+host: 127.0.0.1
+address: 127.0.0.1
+Loading key value file...Average Size = 1057.34758
+Keys to Preload = 7488152
+created uniform distribution 1000
+rps -1 cpus 8
+Overridge n_connections_total because < n_workers
+num_worker_connections 1
+Creating worker on tid 2260993600
+starting receive base loop
+num_worker_connections 1
+num_worker_connections 1
+num_worker_connections 1
+num_worker_connections 1
+num_worker_connections 1
+num_worker_connections 1
+num_worker_connections 1
+Created 8 connections total
+Creating worker on tid 2252600896
+starting receive base loop
+Creating worker on tid 2244208192
+starting receive base loop
+Creating worker on tid 2235815488
+starting receive base loop
+Creating worker on tid 2227422784
+starting receive base loop
+Creating worker on tid 2147481152
+starting receive base loop
+Creating worker on tid 2139088448
+starting receive base loop
+Creating worker on tid 2130695744
+starting receive base loop
+Stats:
+-------------------------
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790383, 1776792159.790383,       0.0,      316071,          0,     316071,          0,          0,  10.042722,  33.300000,  61.300000,  64.800000,  18.862153,   0.000000, 104.556002,       -nan
+Outstanding requests per worker:
+983 132 487 113 1328 217 810 126 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790384,   1.000001,  157041.8,      157042,          0,     157042,          0,          0,  27.015239,  64.700000,  66.200000,  92.800000,  25.476064,   0.544000,  96.759997,       -nan
+Outstanding requests per worker:
+983 1253 1358 113 1328 279 810 126 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790385,   1.000001,  157008.8,      157009,          0,     157009,          0,          0,  40.022066,  64.900000,  74.500000,  93.000000,  28.533560,   0.418000, 100.925997,       -nan
+Outstanding requests per worker:
+982 1253 1358 113 1328 279 809 126 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790386,   1.000001,  157185.8,      157186,          0,     157186,          0,          0,  40.145540,  64.900000,  75.900000,  92.900000,  28.404604,   0.380000,  96.625999,       -nan
+Outstanding requests per worker:
+982 1253 1357 113 1328 279 810 126 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790387,   1.000001,  156684.8,      156685,          0,     156685,          0,          0,  39.910910,  64.800000,  71.900000,  92.800000,  28.330036,   0.680000, 112.625003,       -nan
+Outstanding requests per worker:
+983 1252 1358 113 1328 279 810 126 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790388,   1.000001,  156488.8,      156489,          0,     156489,          0,          0,  40.047884,  64.800000,  68.800000,  92.900000,  28.251458,   0.685000,  96.887000,       -nan
+Outstanding requests per worker:
+983 1252 1358 113 1328 278 810 126 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790389,   1.000001,  156942.8,      156943,          0,     156943,          0,          0,  41.799793,  64.900000,  66.500000,  92.900000,  26.320584,   0.592000,  92.882998,       -nan
+Outstanding requests per worker:
+983 1253 1358 112 1328 279 810 552 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790390,   1.000001,  156212.8,      156213,          0,     156213,          0,          0,  42.983840,  64.800000,  68.000000,  92.800000,  25.610611,   0.684000,  93.434997,       -nan
+Outstanding requests per worker:
+983 1253 1357 112 1328 278 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790391,   1.000001,  135615.9,      135616,          0,     135616,          0,          0,  49.205897,  92.500000, 122.300000, 159.300000,  35.656050,   0.511000, 219.457000,       -nan
+Outstanding requests per worker:
+983 1253 1357 112 1328 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790392,   1.000001,  157461.8,      157462,          0,     157462,          0,          0,  42.540033,  64.800000,  64.900000,  92.800000,  25.546556,   0.689000, 108.777002,       -nan
+Outstanding requests per worker:
+983 1253 1358 113 1327 278 810 552 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790393,   1.000001,  157721.8,      157722,          0,     157722,          0,          0,  42.597079,  64.800000,  72.800000,  92.800000,  25.426914,   0.632000, 100.795999,       -nan
+Outstanding requests per worker:
+983 1252 1358 113 1327 279 810 552 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790394,   1.000001,  157316.8,      157317,          0,     157317,          0,          0,  42.669072,  64.700000,  65.300000,  92.800000,  25.488158,   0.684000,  96.748002,       -nan
+Outstanding requests per worker:
+983 1252 1358 113 1327 279 810 552 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790395,   1.000001,  157675.8,      157676,          0,     157676,          0,          0,  42.529898,  64.700000,  67.900000,  92.700000,  25.474435,   0.675000, 108.781002,       -nan
+Outstanding requests per worker:
+983 1252 1358 113 1328 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790396,   1.000001,  155622.8,      155623,          0,     155623,          0,          0,  43.029202,  64.900000,  76.800000,  92.900000,  25.798631,   0.687000, 104.817003,       -nan
+Outstanding requests per worker:
+983 1253 1358 113 1328 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790397,   1.000001,  155160.8,      155161,          0,     155161,          0,          0,  43.070181,  64.900000,  68.900000,  92.900000,  25.819239,   0.685000,  96.942000,       -nan
+Outstanding requests per worker:
+983 1253 1358 113 1328 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790398,   1.000001,  155099.8,      155100,          0,     155100,          0,          0,  43.267688,  64.900000,  68.900000,  92.900000,  25.731689,   0.494000,  96.915998,       -nan
+Outstanding requests per worker:
+983 1253 1358 113 1328 279 810 552 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790399,   1.000001,  196710.8,      196711,          0,     196711,          0,          0,  34.862743,  63.300000,  63.400000,  64.200000,  21.888914,   0.344000,  92.891999,       -nan
+Outstanding requests per worker:
+983 1253 1357 282 1328 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790400,   1.000001,  191211.8,      191212,          0,     191212,          0,          0,  35.964947,  63.300000,  63.500000,  70.700000,  21.810086,   1.228000,  75.436004,       -nan
+Outstanding requests per worker:
+983 1253 1358 282 1328 279 810 552 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790401,   1.000001,  150423.8,      150424,          0,     150424,          0,          0,  45.331405,  71.000000, 105.400000, 191.700000,  35.199885,   1.174000, 218.996003,       -nan
+Outstanding requests per worker:
+983 1253 1358 282 1328 279 809 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790402,   1.000001,  195610.8,      195611,          0,     195611,          0,          0,  35.478369,  63.200000,  63.500000,  78.700000,  22.313640,   0.937000, 140.671998,       -nan
+Outstanding requests per worker:
+983 1252 1357 287 1328 278 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790403,   1.000001,  192748.8,      192749,          0,     192749,          0,          0,  35.761993,  63.200000,  63.300000,  63.600000,  21.550389,   1.242000,  67.309998,       -nan
+Outstanding requests per worker:
+983 1253 1358 303 1327 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790404,   1.000001,  193990.8,      193991,          0,     193991,          0,          0,  35.383631,  63.200000,  63.300000,  78.600000,  21.820670,   1.251000,  83.393000,       -nan
+Outstanding requests per worker:
+983 1252 1358 304 1327 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790405,   1.000001,  192877.8,      192878,          0,     192878,          0,          0,  35.816416,  63.100000,  63.300000,  63.400000,  21.443380,   1.224000,  63.473001,       -nan
+Outstanding requests per worker:
+982 1253 1357 303 1327 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790406,   1.000001,  193329.8,      193330,          0,     193330,          0,          0,  35.699996,  63.100000,  63.200000,  63.400000,  21.638116,   1.187000,  93.484998,       -nan
+Outstanding requests per worker:
+982 1252 1358 303 1328 279 810 552 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790407,   1.000001,  177031.8,      177032,          0,     177032,          0,          0,  38.683744,  64.600000,  64.900000,  92.700000,  22.907234,   1.234000,  96.130997,       -nan
+Outstanding requests per worker:
+983 1253 1358 304 1328 278 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790408,   1.000001,  153475.8,      153476,          0,     153476,          0,          0,  44.994318,  65.100000,  92.800000,  93.100000,  25.079084,   1.764000, 100.245997,       -nan
+Outstanding requests per worker:
+982 1253 1358 304 1328 278 810 552 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790409,   1.000001,  153848.8,      153849,          0,     153849,          0,          0,  44.727847,  65.000000,  92.800000,  93.000000,  24.791435,   1.744000,  93.062997,       -nan
+Outstanding requests per worker:
+983 1252 1358 304 1328 279 809 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790410,   1.000001,  154158.8,      154159,          0,     154159,          0,          0,  44.775778,  65.000000,  92.700000,  93.000000,  24.686981,   1.748000, 100.111999,       -nan
+Outstanding requests per worker:
+982 1253 1358 304 1328 278 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790411,   1.000001,  154424.8,      154425,          0,     154425,          0,          0,  44.509179,  65.000000,  92.200000,  93.000000,  24.885791,   1.743000, 104.183003,       -nan
+Outstanding requests per worker:
+983 1253 1358 304 1328 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790412,   1.000001,  132654.9,      132655,          0,     132655,          0,          0,  52.136622,  93.000000, 120.200000, 160.100000,  35.421730,   1.724000, 220.709994,       -nan
+Outstanding requests per worker:
+983 1253 1358 304 1328 279 810 552 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790413,   1.000001,  154495.8,      154496,          0,     154496,          0,          0,  44.604981,  65.000000,  88.800000,  93.000000,  24.806840,   1.728000, 100.218996,       -nan
+Outstanding requests per worker:
+983 1253 1357 304 1328 278 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790414,   1.000001,  154472.8,      154473,          0,     154473,          0,          0,  44.484020,  65.000000,  88.800000,  93.000000,  24.796661,   1.725000, 116.752997,       -nan
+Outstanding requests per worker:
+982 1253 1357 303 1328 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790415,   1.000001,  155024.8,      155025,          0,     155025,          0,          0,  44.672592,  64.900000,  89.000000,  93.000000,  24.734954,   1.667000, 116.705000,       -nan
+Outstanding requests per worker:
+983 1253 1357 304 1328 278 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790416,   1.000001,  154888.8,      154889,          0,     154889,          0,          0,  44.322984,  65.000000,  80.900000,  93.000000,  24.905992,   1.712000, 108.915001,       -nan
+Outstanding requests per worker:
+983 1253 1357 304 1328 278 809 552 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790417,   1.000001,  154900.8,      154901,          0,     154901,          0,          0,  44.652149,  64.900000,  68.200000,  92.900000,  24.393482,   1.653000,  96.207000,       -nan
+Outstanding requests per worker:
+983 1253 1358 303 1328 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790418,   1.000001,  154901.8,      154902,          0,     154902,          0,          0,  44.575228,  64.900000,  68.100000,  92.900000,  24.472279,   1.670000,  96.064001,       -nan
+Outstanding requests per worker:
+982 1253 1358 304 1328 279 809 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790419,   1.000001,  154973.8,      154974,          0,     154974,          0,          0,  44.349553,  64.900000,  68.100000,  92.900000,  24.462330,   1.577000,  96.121997,       -nan
+Outstanding requests per worker:
+982 1253 1358 303 1328 279 809 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790420,   1.000001,  155033.8,      155034,          0,     155034,          0,          0,  44.571138,  64.800000,  68.200000,  92.900000,  24.377275,   1.686000,  96.189998,       -nan
+Outstanding requests per worker:
+983 1253 1358 304 1328 279 809 552 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790421,   1.000001,  155128.8,      155129,          0,     155129,          0,          0,  44.419642,  64.900000,  82.500000,  92.900000,  24.505087,   1.646000, 108.855002,       -nan
+Outstanding requests per worker:
+983 1253 1358 304 1327 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790422,   1.000001,  132088.9,      132089,          0,     132089,          0,          0,  52.005997,  93.000000, 111.800000, 189.200000,  36.495276,   1.512000, 219.679996,       -nan
+Outstanding requests per worker:
+983 1252 1358 304 1328 278 809 552 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790423,   1.000001,  153923.8,      153924,          0,     153924,          0,          0,  44.945321,  65.000000,  92.800000,  93.000000,  24.855418,   1.707000,  96.119002,       -nan
+Outstanding requests per worker:
+983 1252 1357 304 1328 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790424,   1.000001,  153948.8,      153949,          0,     153949,          0,          0,  44.743621,  65.000000,  89.000000,  93.000000,  24.629335,   1.755000, 104.138002,       -nan
+Outstanding requests per worker:
+983 1252 1357 303 1327 278 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790425,   1.000001,  154342.8,      154343,          0,     154343,          0,          0,  44.731055,  68.700000,  88.800000,  97.000000,  24.782456,   1.724000,  97.029999,       -nan
+Outstanding requests per worker:
+983 1253 1358 303 1328 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790426,   1.000001,  154566.8,      154567,          0,     154567,          0,          0,  44.413194,  65.000000,  88.800000,  96.700000,  24.683626,   1.733000,  97.011998,       -nan
+Outstanding requests per worker:
+983 1253 1358 303 1328 279 809 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790427,   1.000001,  154263.8,      154264,          0,     154264,          0,          0,  44.869426,  65.000000,  88.800000,  97.000000,  24.865273,   1.678000, 112.763003,       -nan
+Outstanding requests per worker:
+983 1252 1358 304 1328 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790428,   1.000001,  154460.8,      154461,          0,     154461,          0,          0,  44.649458,  65.000000,  80.900000,  93.000000,  24.537583,   1.662000,  96.936002,       -nan
+Outstanding requests per worker:
+983 1252 1357 303 1328 278 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790429,   1.000001,  154357.8,      154358,          0,     154358,          0,          0,  44.613062,  65.000000,  92.200000,  93.000000,  24.939127,   1.745000, 104.791999,       -nan
+Outstanding requests per worker:
+983 1252 1358 304 1328 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790430,   1.000001,  154983.8,      154984,          0,     154984,          0,          0,  44.426937,  64.900000,  80.900000,  93.000000,  24.664332,   1.724000, 120.122001,       -nan
+Outstanding requests per worker:
+982 1252 1358 303 1328 278 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790431,   1.000001,  155162.8,      155163,          0,     155163,          0,          0,  44.413431,  64.900000,  84.200000,  92.900000,  24.611205,   1.725000, 112.237997,       -nan
+Outstanding requests per worker:
+982 1253 1357 304 1328 279 810 552 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790432,   1.000001,  155198.8,      155199,          0,     155199,          0,          0,  44.402248,  64.900000,  72.700000,  93.000000,  24.432470,   1.710000, 100.666001,       -nan
+Outstanding requests per worker:
+982 1252 1357 304 1328 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790433,   1.000001,  132877.9,      132878,          0,     132878,          0,          0,  52.070267,  93.000000, 128.800000, 187.500000,  36.034871,   1.724000, 221.007004,       -nan
+Outstanding requests per worker:
+983 1253 1358 303 1328 279 809 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790434,   1.000001,  154745.8,      154746,          0,     154746,          0,          0,  44.183184,  64.900000,  68.600000,  92.900000,  24.348898,   1.717000,  96.602000,       -nan
+Outstanding requests per worker:
+983 1253 1358 303 1328 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790435,   1.000001,  155286.8,      155287,          0,     155287,          0,          0,  44.535114,  64.900000,  66.600000,  92.900000,  24.453190,   1.694000,  93.015000,       -nan
+Outstanding requests per worker:
+982 1253 1358 304 1328 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790436,   1.000001,  154058.8,      154059,          0,     154059,          0,          0,  44.557242,  64.900000,  76.800000,  93.000000,  24.652374,   1.743000, 104.829997,       -nan
+Outstanding requests per worker:
+983 1253 1358 304 1328 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790437,   1.000001,  154011.8,      154012,          0,     154012,          0,          0,  44.949850,  65.000000,  92.700000,  93.000000,  24.753291,   1.723000, 104.799002,       -nan
+Outstanding requests per worker:
+982 1253 1358 303 1328 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790438,   1.000001,  153749.8,      153750,          0,     153750,          0,          0,  44.764815,  65.000000,  92.700000,  93.000000,  24.784843,   1.621000,  96.978001,       -nan
+Outstanding requests per worker:
+983 1253 1357 303 1327 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790439,   1.000001,  154545.8,      154546,          0,     154546,          0,          0,  44.448171,  64.900000,  92.100000,  93.000000,  24.757723,   1.618000, 112.957001,       -nan
+Outstanding requests per worker:
+982 1253 1358 304 1328 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790440,   1.000001,  154828.8,      154829,          0,     154829,          0,          0,  44.600576,  64.900000,  85.000000,  93.000000,  24.570213,   1.728000, 112.993002,       -nan
+Outstanding requests per worker:
+983 1252 1358 304 1328 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790441,   1.000001,  154754.8,      154755,          0,     154755,          0,          0,  44.707538,  64.900000,  69.000000,  93.000000,  24.527368,   1.742000,  96.973002,       -nan
+Outstanding requests per worker:
+983 1252 1357 304 1328 279 810 552 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790442,   1.000001,  154993.8,      154994,          0,     154994,          0,          0,  44.368445,  64.900000,  84.700000,  92.900000,  24.693412,   1.738000, 112.683997,       -nan
+Outstanding requests per worker:
+983 1253 1358 304 1328 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790443,   1.000001,  132868.9,      132869,          0,     132869,          0,          0,  52.060205,  92.900000, 125.300000, 165.300000,  35.675996,   1.697000, 220.809996,       -nan
+Outstanding requests per worker:
+983 1253 1358 304 1327 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790444,   1.000001,  154654.8,      154655,          0,     154655,          0,          0,  44.398744,  64.900000,  68.100000,  93.000000,  24.489292,   1.728000,  96.097998,       -nan
+Outstanding requests per worker:
+983 1253 1358 304 1328 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790445,   1.000001,  155247.8,      155248,          0,     155248,          0,          0,  44.384656,  64.900000,  65.000000,  92.900000,  24.392493,   1.726000,  92.946999,       -nan
+Outstanding requests per worker:
+982 1252 1358 304 1328 279 809 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790446,   1.000001,  155030.8,      155031,          0,     155031,          0,          0,  44.565787,  64.900000,  80.700000,  92.900000,  24.462642,   1.690000, 108.726002,       -nan
+Outstanding requests per worker:
+983 1252 1357 304 1328 279 809 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790447,   1.000001,  155535.8,      155536,          0,     155536,          0,          0,  44.404094,  64.900000,  65.000000,  92.900000,  24.500368,   1.623000,  92.968002,       -nan
+Outstanding requests per worker:
+983 1253 1358 304 1328 278 809 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790448,   1.000001,  155404.8,      155405,          0,     155405,          0,          0,  44.386433,  64.800000,  68.000000,  92.900000,  24.192131,   1.668000,  96.046001,       -nan
+Outstanding requests per worker:
+982 1252 1358 304 1328 279 809 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790449,   1.000001,  155933.8,      155934,          0,     155934,          0,          0,  44.136484,  64.800000,  68.700000,  92.900000,  24.458045,   1.660000,  96.730001,       -nan
+Outstanding requests per worker:
+983 1253 1358 304 1328 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790450,   1.000001,  154275.8,      154276,          0,     154276,          0,          0,  44.673169,  65.000000,  68.800000,  93.000000,  24.459516,   1.630000,  96.800998,       -nan
+Outstanding requests per worker:
+983 1253 1358 304 1328 279 809 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790451,   1.000001,  154371.8,      154372,          0,     154372,          0,          0,  44.500137,  65.000000,  84.900000,  93.000000,  24.810866,   1.613000, 100.648999,       -nan
+Outstanding requests per worker:
+983 1253 1358 303 1327 278 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790452,   1.000001,  154533.8,      154534,          0,     154534,          0,          0,  44.649399,  65.000000,  78.500000,  93.000000,  24.598258,   1.717000,  96.793003,       -nan
+Outstanding requests per worker:
+983 1252 1358 304 1328 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790453,   1.000001,  154898.8,      154899,          0,     154899,          0,          0,  44.612255,  64.900000,  68.900000,  93.000000,  24.389847,   1.669000,  96.881002,       -nan
+Outstanding requests per worker:
+983 1253 1358 304 1328 278 810 552 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790454,   1.000001,  133047.9,      133048,          0,     133048,          0,          0,  51.630547,  92.900000, 119.900000, 159.100000,  35.366620,   1.675000, 231.041998,       -nan
+Outstanding requests per worker:
+982 1252 1357 304 1327 278 809 552 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790455,   1.000001,  155065.8,      155066,          0,     155066,          0,          0,  44.395028,  64.900000,  84.900000,  93.000000,  24.814783,   1.718000, 112.958997,       -nan
+Outstanding requests per worker:
+982 1253 1358 304 1328 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790456,   1.000001,  154968.8,      154969,          0,     154969,          0,          0,  44.555308,  64.900000,  76.100000,  92.900000,  24.450175,   1.728000, 100.734003,       -nan
+Outstanding requests per worker:
+983 1253 1357 304 1328 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790457,   1.000001,  154989.8,      154990,          0,     154990,          0,          0,  44.365196,  64.900000,  72.800000,  92.900000,  24.590507,   1.734000, 100.863002,       -nan
+Outstanding requests per worker:
+983 1253 1357 304 1328 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790458,   1.000001,  154984.8,      154985,          0,     154985,          0,          0,  44.491327,  64.900000,  66.400000,  92.900000,  24.433068,   1.728000,  92.970997,       -nan
+Outstanding requests per worker:
+983 1253 1357 304 1328 279 809 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790459,   1.000001,  155190.8,      155191,          0,     155191,          0,          0,  44.397189,  64.900000,  68.900000,  93.000000,  24.455006,   1.726000,  96.926004,       -nan
+Outstanding requests per worker:
+983 1252 1357 304 1327 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790460,   1.000001,  155292.8,      155293,          0,     155293,          0,          0,  44.566789,  64.900000,  68.700000,  92.900000,  24.312540,   1.703000,  96.724004,       -nan
+Outstanding requests per worker:
+983 1252 1358 304 1328 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790461,   1.000001,  155343.8,      155344,          0,     155344,          0,          0,  44.225471,  65.000000,  68.700000,  93.000000,  24.403950,   1.704000,  96.689999,       -nan
+Outstanding requests per worker:
+982 1253 1357 304 1328 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790462,   1.000001,  156216.8,      156217,          0,     156217,          0,          0,  44.210947,  64.900000,  68.400000,  92.900000,  24.442691,   1.694000,  96.511997,       -nan
+Outstanding requests per worker:
+983 1253 1358 304 1328 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790463,   1.000001,  155604.8,      155605,          0,     155605,          0,          0,  44.292990,  64.900000,  80.100000,  92.900000,  24.760030,   1.709000, 108.096004,       -nan
+Outstanding requests per worker:
+983 1253 1358 303 1328 278 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790464,   1.000001,  132747.9,      132748,          0,     132748,          0,          0,  51.813742,  92.900000, 118.600000, 163.500000,  35.135546,   1.668000, 220.248997,       -nan
+Outstanding requests per worker:
+983 1252 1357 304 1328 279 810 552 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790465,   1.000001,  153842.8,      153843,          0,     153843,          0,          0,  44.950451,  65.000000,  92.700000,  93.000000,  24.563675,   1.749000,  93.116000,       -nan
+Outstanding requests per worker:
+983 1253 1357 304 1328 279 809 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790466,   1.000001,  154157.8,      154158,          0,     154158,          0,          0,  44.562741,  64.900000,  68.800000,  93.000000,  24.443668,   1.751000,  96.777998,       -nan
+Outstanding requests per worker:
+983 1252 1358 304 1328 279 809 552 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790467,   1.000001,  154550.8,      154551,          0,     154551,          0,          0,  44.603595,  64.900000,  80.100000,  93.000000,  24.688995,   1.625000,  96.863002,       -nan
+Outstanding requests per worker:
+983 1252 1358 304 1328 278 809 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790468,   1.000001,  154667.8,      154668,          0,     154668,          0,          0,  44.743575,  65.000000,  92.700000,  93.000000,  24.602542,   1.727000,  93.013003,       -nan
+Outstanding requests per worker:
+982 1252 1358 304 1328 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790469,   1.000001,  155761.8,      155762,          0,     155762,          0,          0,  44.110212,  64.900000,  65.000000,  93.000000,  24.584887,   1.720000,  92.992000,       -nan
+Outstanding requests per worker:
+982 1253 1358 304 1328 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790470,   1.000001,  155271.8,      155272,          0,     155272,          0,          0,  44.506283,  64.900000,  91.400000,  93.000000,  24.672129,   1.738000, 100.890003,       -nan
+Outstanding requests per worker:
+983 1253 1357 303 1328 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790471,   1.000001,  154715.8,      154716,          0,     154716,          0,          0,  44.344651,  65.000000,  78.400000,  93.000000,  24.631781,   1.753000,  96.997000,       -nan
+Outstanding requests per worker:
+983 1252 1358 304 1328 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790472,   1.000001,  155723.8,      155724,          0,     155724,          0,          0,  44.409255,  64.900000,  65.100000,  93.000000,  24.358745,   1.731000,  93.038999,       -nan
+Outstanding requests per worker:
+983 1252 1358 304 1328 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790473,   1.000001,  155591.8,      155592,          0,     155592,          0,          0,  44.278477,  64.900000,  70.400000,  92.900000,  24.477229,   1.521000,  92.977002,       -nan
+Outstanding requests per worker:
+983 1253 1358 303 1327 279 810 553 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790474,   1.000001,  146085.9,      146086,          0,     146086,          0,          0,  44.775467,  64.900000,  92.600000,  93.000000,  25.048549,   1.676000, 128.784001,       -nan
+Outstanding requests per worker:
+983 1253 1358 304 1328 279 810 552 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790475,   1.000001,  144458.9,      144459,          0,     144459,          0,          0,  51.588294,  92.600000, 104.900000, 160.700000,  33.774806,   1.593000, 216.536000,       -nan
+Outstanding requests per worker:
+983 1253 1358 304 1328 279 809 1079 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790476,   1.000001,  155374.8,      155375,          0,     155375,          0,          0,  47.494114,  64.900000,  68.900000,  92.900000,  23.867936,   1.700000,  96.882999,       -nan
+Outstanding requests per worker:
+982 1253 1358 304 1328 279 810 1079 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790477,   1.000001,  154544.8,      154545,          0,     154545,          0,          0,  47.708318,  64.900000,  79.100000,  92.900000,  24.428868,   1.634000, 100.771002,       -nan
+Outstanding requests per worker:
+983 1253 1358 303 1328 278 809 1079 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790478,   1.000001,  153341.8,      153342,          0,     153342,          0,          0,  48.282890,  64.900000,  65.400000,  93.000000,  24.125075,   1.684000,  93.124002,       -nan
+Outstanding requests per worker:
+983 1252 1357 303 1328 278 809 1078 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790479,   1.000001,  152797.8,      152798,          0,     152798,          0,          0,  48.408997,  65.000000,  92.800000,  93.100000,  24.487737,   1.747000,  95.126003,       -nan
+Outstanding requests per worker:
+983 1253 1358 303 1328 279 810 1079 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790480,   1.000001,  153700.8,      153701,          0,     153701,          0,          0,  51.939915,  65.000000,  85.500000,  93.000000,  21.335817,   1.743000,  96.037000,       -nan
+Outstanding requests per worker:
+983 1253 1357 969 1328 279 810 1079 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790481,   1.000001,  153205.8,      153206,          0,     153206,          0,          0,  52.510078,  65.000000,  88.300000,  93.000000,  21.194595,   1.741000, 104.149997,       -nan
+Outstanding requests per worker:
+982 1253 1358 969 1328 279 810 1079 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790482,   1.000001,  154405.8,      154406,          0,     154406,          0,          0,  52.455552,  65.000000,  67.300000,  93.000000,  20.975712,   1.732000,  93.004003,       -nan
+Outstanding requests per worker:
+983 1253 1358 968 1327 279 832 1078 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790483,   1.000001,  154816.8,      154817,          0,     154817,          0,          0,  52.374947,  64.900000,  74.400000,  92.900000,  20.568971,   1.732000,  96.654996,       -nan
+Outstanding requests per worker:
+983 1253 1358 969 1328 278 832 1079 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790484,   1.000001,  154203.8,      154204,          0,     154204,          0,          0,  52.459026,  65.000000,  77.000000,  93.000000,  21.189138,   1.746000, 104.946002,       -nan
+Outstanding requests per worker:
+982 1253 1358 969 1328 278 832 1079 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790485,   1.000001,  132961.9,      132962,          0,     132962,          0,          0,  61.158392,  96.200000, 128.200000, 171.700000,  33.439373,   1.663000, 220.255002,       -nan
+Outstanding requests per worker:
+983 1252 1358 969 1328 279 832 1079 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790486,   1.000001,  155320.8,      155321,          0,     155321,          0,          0,  52.108177,  64.900000,  80.100000,  92.900000,  21.091399,   1.725000, 108.142003,       -nan
+Outstanding requests per worker:
+983 1253 1358 969 1327 279 832 1079 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790487,   1.000001,  154017.8,      154018,          0,     154018,          0,          0,  52.830762,  64.900000,  92.600000,  97.100000,  21.336409,   1.680000, 125.128999,       -nan
+Outstanding requests per worker:
+982 1253 1358 969 1328 278 831 1078 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790488,   1.000001,  155402.8,      155403,          0,     155403,          0,          0,  51.990966,  64.800000,  68.900000,  92.900000,  20.824664,   1.683000,  96.882999,       -nan
+Outstanding requests per worker:
+983 1253 1358 969 1328 279 832 1079 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790489,   1.000001,  155094.8,      155095,          0,     155095,          0,          0,  52.481041,  65.000000,  79.100000,  93.000000,  20.886810,   1.692000,  96.965998,       -nan
+Outstanding requests per worker:
+983 1252 1357 969 1328 279 832 1079 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790490,   1.000001,  155524.8,      155525,          0,     155525,          0,          0,  52.141674,  64.900000,  76.900000,  93.000000,  20.961933,   1.700000, 108.592004,       -nan
+Outstanding requests per worker:
+982 1253 1358 969 1328 279 832 1078 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790491,   1.000001,  154957.8,      154958,          0,     154958,          0,          0,  52.216344,  64.900000,  64.900000,  92.900000,  20.737124,   1.763000,  92.927001,       -nan
+Outstanding requests per worker:
+983 1253 1358 969 1328 279 832 1079 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790492,   1.000001,  153546.8,      153547,          0,     153547,          0,          0,  52.931942,  64.900000,  80.600000,  93.000000,  20.654925,   1.754000, 108.848996,       -nan
+Outstanding requests per worker:
+982 1252 1357 968 1327 278 831 1078 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790493,   1.000001,  154064.8,      154065,          0,     154065,          0,          0,  52.626410,  67.200000,  89.000000,  93.000000,  21.634106,   1.577000, 108.764999,       -nan
+Outstanding requests per worker:
+983 1252 1358 968 1328 279 831 1079 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790494,   1.000001,  153991.8,      153992,          0,     153992,          0,          0,  52.583280,  65.000000,  92.700000,  93.000000,  21.101504,   1.693000,  93.059003,       -nan
+Outstanding requests per worker:
+983 1253 1358 969 1328 278 832 1078 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790495,   1.000001,  132660.9,      132661,          0,     132661,          0,          0,  61.134809, 100.200000, 132.100000, 164.200000,  33.747981,   1.735000, 240.231007,       -nan
+Outstanding requests per worker:
+983 1253 1357 969 1327 279 831 1078 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790496,   1.000001,  154577.8,      154578,          0,     154578,          0,          0,  52.556460,  65.000000,  65.000000,  93.000000,  20.916630,   1.656000,  93.000002,       -nan
+Outstanding requests per worker:
+983 1253 1358 969 1327 279 832 1079 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790497,   1.000001,  154241.8,      154242,          0,     154242,          0,          0,  56.018779,  64.900000,  92.200000,  93.000000,  16.803904,   1.673000,  92.983998,       -nan
+Outstanding requests per worker:
+983 1253 1358 969 1327 980 832 1079 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790498,   1.000001,  153860.8,      153861,          0,     153861,          0,          0,  57.301326,  65.000000,  92.700000,  93.000000,  15.317406,  29.369000,  96.758001,       -nan
+Outstanding requests per worker:
+983 1253 1358 969 1328 979 832 1079 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790499,   1.000001,  155042.8,      155043,          0,     155043,          0,          0,  56.850086,  65.000000,  68.800000,  93.000000,  15.361302,  29.317999,  96.767001,       -nan
+Outstanding requests per worker:
+983 1253 1358 968 1328 980 832 1079 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790500,   1.000001,  154591.8,      154592,          0,     154592,          0,          0,  57.074363,  64.900000,  68.700000,  93.000000,  15.198317,  29.292000,  96.706003,       -nan
+Outstanding requests per worker:
+983 1253 1358 969 1328 980 831 1078 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790501,   1.000001,  155759.8,      155760,          0,     155760,          0,          0,  56.623057,  64.900000,  70.400000,  92.900000,  15.339783,   3.238000,  96.647002,       -nan
+Outstanding requests per worker:
+982 1253 1358 969 1328 980 832 1079 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790502,   1.000001,  155045.8,      155046,          0,     155046,          0,          0,  56.760504,  64.900000,  72.700000,  92.900000,  15.194073,  26.304999, 100.725003,       -nan
+Outstanding requests per worker:
+983 1253 1358 969 1328 980 832 1079 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790503,   1.000001,  155198.8,      155199,          0,     155199,          0,          0,  56.867834,  64.900000,  65.000000,  92.900000,  15.043919,  33.291999,  92.982002,       -nan
+Outstanding requests per worker:
+983 1253 1358 969 1328 979 832 1078 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790504,   1.000001,  154985.8,      154986,          0,     154986,          0,          0,  56.856232,  64.900000,  68.600000,  92.900000,  15.021127,  31.005999,  96.689001,       -nan
+Outstanding requests per worker:
+983 1253 1358 969 1327 980 832 1079 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790505,   1.000001,  155508.8,      155509,          0,     155509,          0,          0,  56.675524,  64.800000,  68.000000,  92.800000,  14.816388,  26.302001,  92.937000,       -nan
+Outstanding requests per worker:
+982 1253 1357 969 1328 980 831 1079 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790506,   1.000001,  133326.9,      133327,          0,     133327,          0,          0,  66.080240, 100.800000, 132.600000, 166.400000,  29.834576,   2.889000, 223.342001,       -nan
+Outstanding requests per worker:
+983 1252 1357 969 1327 980 831 1079 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790507,   1.000001,  154351.8,      154352,          0,     154352,          0,          0,  57.196258,  65.000000,  84.800000,  93.000000,  15.351922,  22.483001,  97.002000,       -nan
+Outstanding requests per worker:
+983 1253 1358 969 1328 980 832 1079 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790508,   1.000001,  154446.8,      154447,          0,     154447,          0,          0,  57.331277,  66.300000,  80.800000,  93.100000,  15.686093,   3.085000, 108.805001,       -nan
+Outstanding requests per worker:
+983 1253 1358 968 1328 1111 832 1079 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790509,   1.000001,  153890.8,      153891,          0,     153891,          0,          0,  58.119954,  65.100000,  88.700000,  93.100000,  15.404512,  21.423999, 112.770997,       -nan
+Outstanding requests per worker:
+983 1252 1358 969 1328 1112 832 1079 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790510,   1.000001,  154038.8,      154039,          0,     154039,          0,          0,  58.110519,  67.200000,  73.000000,  93.000000,  14.835364,  30.381000, 101.015002,       -nan
+Outstanding requests per worker:
+983 1253 1358 969 1328 1112 832 1079 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790511,   1.000001,  154060.8,      154061,          0,     154061,          0,          0,  58.144460,  67.100000,  92.700000,  93.000000,  14.789498,  26.346000,  96.036002,       -nan
+Outstanding requests per worker:
+983 1253 1358 969 1327 1111 832 1079 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790512,   1.000001,  154903.8,      154904,          0,     154904,          0,          0,  57.702831,  67.300000,  74.500000,  93.000000,  15.088571,   3.299000, 100.047000,       -nan
+Outstanding requests per worker:
+983 1253 1358 968 1328 1111 832 1079 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790513,   1.000001,  154461.8,      154462,          0,     154462,          0,          0,  57.916221,  64.800000,  71.100000,  92.900000,  14.550186,  27.931999,  92.899002,       -nan
+Outstanding requests per worker:
+982 1253 1358 969 1328 1112 832 1078 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790514,   1.000001,  154808.8,      154809,          0,     154809,          0,          0,  57.867404,  64.900000,  65.000000,  93.000000,  14.815635,   3.568000,  92.996001,       -nan
+Outstanding requests per worker:
+983 1252 1358 969 1327 1112 832 1079 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790515,   1.000001,  155012.8,      155013,          0,     155013,          0,          0,  57.652289,  64.900000,  70.400000,  93.000000,  14.752720,  27.934000,  92.983000,       -nan
+Outstanding requests per worker:
+983 1253 1358 968 1328 1112 832 1078 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790516,   1.000001,  133813.9,      133814,          0,     133814,          0,          0,  66.856024, 100.800000, 131.900000, 167.100000,  29.516097,   5.100000, 220.845997,       -nan
+Outstanding requests per worker:
+983 1253 1358 969 1328 1112 832 1079 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790517,   1.000001,  154813.8,      154814,          0,     154814,          0,          0,  57.901976,  65.000000,  80.800000,  93.000000,  15.090589,  18.224999, 108.778000,       -nan
+Outstanding requests per worker:
+982 1252 1358 969 1328 1111 832 1079 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790518,   1.000001,  155487.8,      155488,          0,     155488,          0,          0,  57.503033,  64.900000,  76.800000,  92.900000,  14.824887,  18.300001, 104.877003,       -nan
+Outstanding requests per worker:
+982 1252 1358 968 1328 1112 831 1079 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790519,   1.000001,  157360.8,      157361,          0,     157361,          0,          0,  57.134181,  64.800000,  66.600000,  92.800000,  14.907464,   3.104000, 108.869001,       -nan
+Outstanding requests per worker:
+983 1252 1358 969 1328 1112 832 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790520,   1.000001,  154910.8,      154911,          0,     154911,          0,          0,  58.288713,  64.800000,  66.500000,  92.800000,  14.082611,  30.335000,  92.897996,       -nan
+Outstanding requests per worker:
+982 1253 1358 969 1328 1112 832 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790521,   1.000001,  154701.8,      154702,          0,     154702,          0,          0,  58.367683,  66.400000,  75.900000,  93.000000,  14.653396,  26.286000,  92.963003,       -nan
+Outstanding requests per worker:
+983 1253 1358 968 1328 1112 831 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790522,   1.000001,  153194.8,      153195,          0,     153195,          0,          0,  58.631317,  65.000000,  65.100000,  93.000000,  14.384814,  33.319000,  93.055002,       -nan
+Outstanding requests per worker:
+982 1253 1357 968 1327 1111 831 1156 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790523,   1.000001,  153953.8,      153954,          0,     153954,          0,          0,  58.610889,  65.000000,  80.800000,  93.000000,  14.502849,  30.275000,  96.951999,       -nan
+Outstanding requests per worker:
+983 1253 1358 969 1328 1112 832 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790524,   1.000001,  154222.8,      154223,          0,     154223,          0,          0,  58.582733,  65.000000,  80.000000,  93.000000,  14.734929,  21.337001,  96.959002,       -nan
+Outstanding requests per worker:
+983 1253 1358 969 1327 1111 832 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790525,   1.000001,  155821.8,      155822,          0,     155822,          0,          0,  58.705555,  65.000000,  72.900000,  93.000000,  14.391654,   2.926000, 100.928999,       -nan
+Outstanding requests per worker:
+982 1253 1358 1232 1327 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790526,   1.000001,  148923.9,      148924,          0,     148924,          0,          0,  62.911193,  65.000000,  92.200000,  93.000000,  10.762657,  34.357999,  93.015000,       -nan
+Outstanding requests per worker:
+983 1253 1358 1231 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790527,   1.000001,  137860.9,      137861,          0,     137861,          0,          0,  72.637400, 115.700000, 140.200000, 171.700000,  28.180760,   2.615000, 220.106006,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1111 1228 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790528,   1.000001,  153856.8,      153857,          0,     153857,          0,          0,  64.931119,  68.700000,  92.700000,  93.100000,   9.850054,  27.160000,  96.819997,       -nan
+Outstanding requests per worker:
+1317 1253 1357 1232 1328 1112 1228 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790529,   1.000001,  153778.8,      153779,          0,     153779,          0,          0,  64.925900,  68.700000,  92.600000,  93.000000,   9.549827,  27.617000, 100.672998,       -nan
+Outstanding requests per worker:
+1317 1253 1357 1231 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790530,   1.000001,  153740.8,      153741,          0,     153741,          0,          0,  64.921908,  65.100000,  92.700000,  93.000000,   9.803127,  31.153001, 112.765998,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790531,   1.000001,  153988.8,      153989,          0,     153989,          0,          0,  64.860758,  68.100000,  92.700000,  93.000000,   9.965601,  27.132001, 104.699999,       -nan
+Outstanding requests per worker:
+1316 1253 1358 1232 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790532,   1.000001,  154920.8,      154921,          0,     154921,          0,          0,  64.494059,  68.200000,  92.600000,  92.900000,  10.160971,  31.280998, 112.071000,       -nan
+Outstanding requests per worker:
+1316 1253 1357 1232 1328 1112 1228 1156 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790533,   1.000001,  153862.8,      153863,          0,     153863,          0,          0,  64.859067,  68.700000,  92.700000,  93.000000,  10.196531,  31.280998, 104.902998,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1229 1156 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790534,   1.000001,  153199.8,      153200,          0,     153200,          0,          0,  65.185162,  68.200000,  92.700000,  92.900000,   9.909432,  31.284999, 100.175999,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1229 1156 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790535,   1.000001,  152254.8,      152255,          0,     152255,          0,          0,  65.585214,  72.100000,  92.800000,  93.100000,  10.281349,  27.689001, 112.845004,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790536,   1.000001,  152591.8,      152592,          0,     152592,          0,          0,  65.467605,  72.700000,  92.800000,  96.700000,  10.283033,  19.254999, 101.089999,       -nan
+Outstanding requests per worker:
+1316 1253 1358 1232 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790537,   1.000001,  131824.9,      131825,          0,     131825,          0,          0,  75.746439, 117.700000, 148.200000, 168.700000,  28.788877,  31.212000, 252.254993,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790538,   1.000001,  153452.8,      153453,          0,     153453,          0,          0,  65.066728,  68.000000,  92.800000,  93.000000,  10.372202,  27.317001, 108.938001,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790539,   1.000001,  153582.8,      153583,          0,     153583,          0,          0,  65.027621,  65.000000,  92.800000,  93.000000,   9.881693,  31.684998,  96.965998,       -nan
+Outstanding requests per worker:
+1316 1253 1358 1232 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790540,   1.000001,  154126.8,      154127,          0,     154127,          0,          0,  65.014418,  67.900000,  92.800000,  93.000000,   9.821186,  31.718001,  96.093997,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790541,   1.000001,  154582.8,      154583,          0,     154583,          0,          0,  64.846682,  68.100000,  92.700000,  93.000000,   9.927993,  27.666001,  96.096002,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790542,   1.000001,  154710.8,      154711,          0,     154711,          0,          0,  64.812091,  65.000000,  92.700000,  93.000000,   9.920283,  35.119001,  93.009003,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1231 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790543,   1.000001,  154234.8,      154235,          0,     154235,          0,          0,  64.976288,  67.700000,  92.700000,  93.000000,   9.872271,  35.154998, 104.737997,       -nan
+Outstanding requests per worker:
+1316 1252 1357 1232 1328 1112 1229 1156 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790544,   1.000001,  154735.8,      154736,          0,     154736,          0,          0,  64.799071,  67.800000,  92.700000,  93.000000,   9.936196,  23.626000,  96.784003,       -nan
+Outstanding requests per worker:
+1317 1253 1357 1232 1328 1111 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790545,   1.000001,  155042.8,      155043,          0,     155043,          0,          0,  64.634096,  68.100000,  92.700000,  92.900000,   9.946377,  27.675999, 100.744002,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790546,   1.000001,  155239.8,      155240,          0,     155240,          0,          0,  64.611194,  65.000000,  92.700000,  93.000000,  10.077547,  19.793000, 100.695997,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1231 1327 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790547,   1.000001,  145543.9,      145544,          0,     145544,          0,          0,  65.112640,  68.600000,  92.700000,  98.400000,  10.428621,  31.734001, 128.558993,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1231 1328 1111 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790548,   1.000001,  142874.9,      142875,          0,     142875,          0,          0,  73.899559, 108.500000, 144.000000, 196.000000,  28.658972,  31.079000, 240.094006,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1111 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790549,   1.000001,  153095.8,      153096,          0,     153096,          0,          0,  65.222169,  68.700000,  92.800000,  93.100000,  10.087565,  27.589001, 104.760997,       -nan
+Outstanding requests per worker:
+1316 1253 1357 1232 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790550,   1.000001,  152743.8,      152744,          0,     152744,          0,          0,  65.356478,  69.000000,  92.800000,  93.000000,  10.092167,  31.305999, 100.791000,       -nan
+Outstanding requests per worker:
+1316 1253 1358 1232 1327 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790551,   1.000001,  152550.8,      152551,          0,     152551,          0,          0,  65.452615,  71.200000,  92.800000,  92.900000,  10.010617,  27.682001, 104.837999,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1111 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790552,   1.000001,  153056.8,      153057,          0,     153057,          0,          0,  65.268935,  65.000000,  92.800000,  93.000000,   9.757725,  35.165999,  96.074000,       -nan
+Outstanding requests per worker:
+1317 1253 1357 1232 1328 1112 1228 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790553,   1.000001,  152834.8,      152835,          0,     152835,          0,          0,  65.328805,  65.000000,  92.800000,  93.000000,   9.684880,  35.216998,  97.024001,       -nan
+Outstanding requests per worker:
+1317 1253 1357 1231 1327 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790554,   1.000001,  153063.8,      153064,          0,     153064,          0,          0,  65.218518,  67.800000,  92.800000,  93.000000,  10.301345,  19.758999, 108.808003,       -nan
+Outstanding requests per worker:
+1317 1252 1357 1232 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790555,   1.000001,  153477.8,      153478,          0,     153478,          0,          0,  65.098058,  65.700000,  92.800000,  93.000000,  10.218419,  27.244000,  96.988998,       -nan
+Outstanding requests per worker:
+1316 1253 1357 1231 1328 1112 1228 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790556,   1.000001,  153933.8,      153934,          0,     153934,          0,          0,  65.113826,  65.000000,  92.700000,  93.000000,   9.713513,  27.210001, 104.217000,       -nan
+Outstanding requests per worker:
+1316 1252 1358 1231 1327 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790557,   1.000001,  154623.8,      154624,          0,     154624,          0,          0,  64.812292,  67.300000,  92.700000,  93.000000,  10.012644,  19.812999, 108.124003,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1327 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790558,   1.000001,  133822.9,      133823,          0,     133823,          0,          0,  74.942895, 111.900000, 154.200000, 191.000000,  28.648153,  31.897001, 220.633000,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790559,   1.000001,  154869.8,      154870,          0,     154870,          0,          0,  64.729072,  64.900000,  92.700000,  92.900000,   9.698099,  35.126999,  92.958003,       -nan
+Outstanding requests per worker:
+1316 1253 1358 1232 1328 1112 1228 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790560,   1.000001,  154991.8,      154992,          0,     154992,          0,          0,  64.660655,  64.900000,  92.700000,  93.000000,   9.808041,  35.101000,  93.000002,       -nan
+Outstanding requests per worker:
+1317 1252 1358 1232 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790561,   1.000001,  154965.8,      154966,          0,     154966,          0,          0,  64.694423,  67.400000,  92.700000,  92.900000,   9.815310,  31.225000,  96.754000,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1228 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790562,   1.000001,  154263.8,      154264,          0,     154264,          0,          0,  64.926254,  68.600000,  92.700000,  93.000000,   9.900401,  31.277999,  96.823998,       -nan
+Outstanding requests per worker:
+1316 1253 1357 1231 1327 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790563,   1.000001,  153344.8,      153345,          0,     153345,          0,          0,  65.372082,  67.800000,  92.800000,  93.100000,  10.402823,  27.532000, 116.913997,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790564,   1.000001,  152870.8,      152871,          0,     152871,          0,          0,  65.576750,  65.100000,  92.800000,  93.100000,  10.059917,  31.215999,  96.887000,       -nan
+Outstanding requests per worker:
+1316 1253 1358 1232 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790565,   1.000001,  153210.8,      153211,          0,     153211,          0,          0,  65.435361,  68.200000,  92.800000,  93.100000,   9.989631,  23.897000, 108.754002,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1229 1156 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790566,   1.000001,  153282.8,      153283,          0,     153283,          0,          0,  65.428630,  65.000000,  92.800000,  93.100000,   9.738216,  35.133999, 104.129001,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1229 1156 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790567,   1.000001,  153797.8,      153798,          0,     153798,          0,          0,  65.148758,  65.000000,  92.800000,  93.000000,   9.909351,  23.963001, 104.121998,       -nan
+Outstanding requests per worker:
+1316 1252 1358 1232 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790568,   1.000001,  133062.9,      133063,          0,     133063,          0,          0,  75.352069, 112.000000, 151.200000, 172.700000,  27.495103,  31.115999, 219.301999,       -nan
+Outstanding requests per worker:
+1317 1253 1357 1232 1328 1112 1228 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790569,   1.000001,  153336.8,      153337,          0,     153337,          0,          0,  65.102679,  68.900000,  92.200000,  96.900000,  10.051294,  31.854998, 100.722998,       -nan
+Outstanding requests per worker:
+1317 1252 1358 1232 1328 1112 1229 1156 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790570,   1.000001,  153845.8,      153846,          0,     153846,          0,          0,  65.155250,  68.800000,  92.800000,  96.800000,  10.015264,  35.172999, 101.039000,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1229 1156 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790571,   1.000001,  154033.8,      154034,          0,     154034,          0,          0,  65.099624,  68.800000,  92.800000,  96.800000,  10.070531,  35.082001, 100.795999,       -nan
+Outstanding requests per worker:
+1316 1253 1358 1232 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790572,   1.000001,  154200.8,      154201,          0,     154201,          0,          0,  64.995911,  68.900000,  92.700000,  96.700000,  10.119482,  27.107000,  96.979998,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790573,   1.000001,  155032.8,      155033,          0,     155033,          0,          0,  64.657064,  65.000000,  92.800000,  93.000000,  10.089186,   3.947000,  96.862003,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1111 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790574,   1.000001,  154999.8,      155000,          0,     155000,          0,          0,  64.662636,  68.000000,  92.600000,  93.000000,  10.465503,  19.846000, 112.916000,       -nan
+Outstanding requests per worker:
+1317 1252 1358 1232 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790575,   1.000001,  155067.8,      155068,          0,     155068,          0,          0,  64.655660,  64.900000,  92.700000,  92.900000,   9.532564,  27.786000,  96.739002,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1231 1328 1112 1229 1156 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790576,   1.000001,  154582.8,      154583,          0,     154583,          0,          0,  64.840899,  64.900000,  92.700000,  92.900000,   9.414717,  35.149001,  92.924997,       -nan
+Outstanding requests per worker:
+1317 1253 1357 1232 1328 1112 1228 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790577,   1.000001,  154032.8,      154033,          0,     154033,          0,          0,  65.063822,  65.000000,  92.800000,  93.000000,  10.168951,  32.667000,  93.029000,       -nan
+Outstanding requests per worker:
+1316 1253 1358 1232 1327 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790578,   1.000001,  153492.8,      153493,          0,     153493,          0,          0,  65.279437,  65.100000,  92.800000,  93.000000,  10.051847,  27.683999, 108.243003,       -nan
+Outstanding requests per worker:
+1316 1252 1358 1232 1328 1112 1228 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790579,   1.000001,  132644.9,      132645,          0,     132645,          0,          0,  75.685763, 112.800000, 143.600000, 171.600000,  27.786152,  27.682999, 239.572003,       -nan
+Outstanding requests per worker:
+1316 1253 1358 1232 1328 1111 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790580,   1.000001,  153355.8,      153356,          0,     153356,          0,          0,  65.191106,  75.600000,  92.800000,  93.000000,  10.374968,  15.335000,  96.832000,       -nan
+Outstanding requests per worker:
+1317 1252 1357 1231 1328 1112 1228 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790581,   1.000001,  153358.8,      153359,          0,     153359,          0,          0,  65.481660,  76.800000,  92.800000,  93.100000,  11.146881,  27.280999, 121.050999,       -nan
+Outstanding requests per worker:
+1317 1253 1357 1232 1327 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790582,   1.000001,  153840.8,      153841,          0,     153841,          0,          0,  65.136048,  67.700000,  92.800000,  93.000000,  10.069779,  19.768000, 108.120002,       -nan
+Outstanding requests per worker:
+1317 1252 1358 1231 1328 1111 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790583,   1.000001,  154133.8,      154134,          0,     154134,          0,          0,  65.035902,  65.000000,  92.800000,  93.000000,   9.950447,  35.172001,  93.021996,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1111 1228 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790584,   1.000001,  155029.8,      155030,          0,     155030,          0,          0,  64.668036,  67.300000,  92.800000,  92.900000,  10.261264,  27.253000, 108.158000,       -nan
+Outstanding requests per worker:
+1317 1253 1357 1232 1327 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790585,   1.000001,  154328.8,      154329,          0,     154329,          0,          0,  64.967317,  68.700000,  92.700000,  93.000000,   9.818931,  27.094999, 100.907996,       -nan
+Outstanding requests per worker:
+1316 1253 1358 1231 1327 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790586,   1.000001,  154629.8,      154630,          0,     154630,          0,          0,  64.822257,  68.900000,  92.700000,  96.800000,  10.416973,  23.971001, 100.854002,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790587,   1.000001,  154748.8,      154749,          0,     154749,          0,          0,  64.803790,  64.900000,  92.700000,  92.900000,   9.769785,  31.925999,  96.747003,       -nan
+Outstanding requests per worker:
+1317 1252 1358 1232 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790588,   1.000001,  155192.8,      155193,          0,     155193,          0,          0,  64.564374,  68.700000,  92.700000,  93.000000,  10.485444,  19.210000, 112.742998,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1327 1112 1228 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790589,   1.000001,  134518.9,      134519,          0,     134519,          0,          0,  74.553161, 111.900000, 142.700000, 171.700000,  27.688348,  34.959000, 223.334000,       -nan
+Outstanding requests per worker:
+1317 1253 1357 1232 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790590,   1.000001,  155675.8,      155676,          0,     155676,          0,          0,  64.343295,  68.100000,  92.100000,  92.900000,  10.391830,  19.946000, 116.079003,       -nan
+Outstanding requests per worker:
+1317 1252 1358 1231 1328 1111 1229 1156 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790591,   1.000001,  153955.8,      153956,          0,     153956,          0,          0,  65.103736,  65.100000,  92.700000,  93.000000,   9.710830,  31.796001,  96.262001,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790592,   1.000001,  153764.8,      153765,          0,     153765,          0,          0,  65.322376,  76.200000,  92.800000,  93.100000,  10.924024,  15.508000, 112.859003,       -nan
+Outstanding requests per worker:
+1317 1252 1358 1232 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790593,   1.000001,  153283.8,      153284,          0,     153284,          0,          0,  65.263287,  68.100000,  92.800000,  93.100000,   9.973787,  31.670999,  96.812002,       -nan
+Outstanding requests per worker:
+1316 1252 1358 1231 1328 1111 1228 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790594,   1.000001,  153602.8,      153603,          0,     153603,          0,          0,  65.292762,  65.000000,  92.800000,  93.000000,   9.958334,  35.183001,  93.019001,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790595,   1.000001,  153938.8,      153939,          0,     153939,          0,          0,  65.089495,  67.800000,  92.800000,  93.000000,  10.333274,  19.254001, 108.773999,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1111 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790596,   1.000001,  154329.8,      154330,          0,     154330,          0,          0,  64.965333,  68.100000,  92.700000,  93.000000,  10.093398,  19.706000,  96.848004,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1228 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790597,   1.000001,  154660.8,      154661,          0,     154661,          0,          0,  64.823383,  64.900000,  92.700000,  92.900000,   9.721658,  31.168999,  96.717998,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1229 1156 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790598,   1.000001,  154365.8,      154366,          0,     154366,          0,          0,  64.944830,  67.400000,  92.800000,  92.900000,   9.789094,  31.207999,  96.793003,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1228 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790599,   1.000001,  150090.8,      150091,          0,     150091,          0,          0,  64.898489,  67.800000,  92.700000,  93.000000,  10.323125,  27.681001, 108.769998,       -nan
+Outstanding requests per worker:
+1317 1252 1358 1232 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790600,   1.000001,  138593.9,      138594,          0,     138594,          0,          0,  74.526853, 112.300000, 146.200000, 190.400000,  28.310480,  31.342998, 218.507007,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1327 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790601,   1.000001,  153980.8,      153981,          0,     153981,          0,          0,  64.841673,  68.600000,  92.700000,  93.000000,  10.182784,  27.215000, 120.062001,       -nan
+Outstanding requests per worker:
+1316 1253 1358 1231 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790602,   1.000001,  154653.8,      154654,          0,     154654,          0,          0,  64.572505,  67.800000,  92.600000,  92.900000,   9.961496,  27.767001, 108.655997,       -nan
+Outstanding requests per worker:
+1316 1253 1358 1231 1328 1111 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790603,   1.000001,  154950.8,      154951,          0,     154951,          0,          0,  64.463033,  68.800000,  92.600000,  92.900000,  10.358073,  27.190000, 108.914003,       -nan
+Outstanding requests per worker:
+1317 1252 1357 1232 1328 1112 1228 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790604,   1.000001,  155135.8,      155136,          0,     155136,          0,          0,  64.357047,  64.900000,  92.200000,  92.800000,   9.844615,  19.536000, 100.835003,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1231 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790605,   1.000001,  153987.8,      153988,          0,     153988,          0,          0,  64.863132,  72.500000,  92.800000,  93.100000,  10.836170,  19.241000, 108.894996,       -nan
+Outstanding requests per worker:
+1317 1252 1358 1231 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790606,   1.000001,  154490.8,      154491,          0,     154491,          0,          0,  64.607496,  67.900000,  92.700000,  93.000000,  10.292109,  27.938999,  96.894003,       -nan
+Outstanding requests per worker:
+1316 1253 1358 1232 1328 1112 1228 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790607,   1.000001,  153359.8,      153360,          0,     153360,          0,          0,  65.116765,  68.800000,  92.800000,  93.000000,  10.339866,  31.138999, 108.066998,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1111 1228 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790608,   1.000001,  153665.8,      153666,          0,     153666,          0,          0,  64.943373,  65.000000,  92.800000,  93.000000,  10.095376,  31.161999,  96.146002,       -nan
+Outstanding requests per worker:
+1316 1253 1357 1232 1327 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790609,   1.000001,  153437.8,      153438,          0,     153438,          0,          0,  65.118752,  68.900000,  92.800000,  93.000000,  10.346354,  23.638999, 108.746000,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1111 1228 1156 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790610,   1.000001,  133789.9,      133790,          0,     133790,          0,          0,  74.633045, 108.800000, 135.300000, 174.600000,  28.004216,  30.636000, 216.844007,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1327 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790611,   1.000001,  154008.8,      154009,          0,     154009,          0,          0,  64.869640,  68.500000,  92.800000,  93.000000,  10.231106,  23.181999, 104.665004,       -nan
+Outstanding requests per worker:
+1317 1252 1358 1232 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790612,   1.000001,  154471.8,      154472,          0,     154472,          0,          0,  64.601216,  68.000000,  92.700000,  93.000000,  10.549819,  23.700001, 120.798998,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1229 1156 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790613,   1.000001,  154698.8,      154699,          0,     154699,          0,          0,  64.838303,  67.300000,  92.700000,  92.900000,   9.662375,  31.305000, 100.729004,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1231 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790614,   1.000001,  154625.8,      154626,          0,     154626,          0,          0,  64.827834,  64.900000,  92.700000,  92.900000,   9.820264,  27.691999,  96.173003,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790615,   1.000001,  155264.8,      155265,          0,     155265,          0,          0,  64.515463,  68.600000,  92.700000,  93.000000,  10.250864,  27.605999, 104.654998,       -nan
+Outstanding requests per worker:
+1317 1253 1357 1232 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790616,   1.000001,  155827.8,      155828,          0,     155828,          0,          0,  64.357680,  65.000000,  92.600000,  93.000000,  10.282941,   3.750000, 104.712002,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1228 1156 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790617,   1.000001,  156229.8,      156230,          0,     156230,          0,          0,  64.085042,  64.900000,  92.400000,  92.900000,   9.826543,  19.243000, 108.611003,       -nan
+Outstanding requests per worker:
+1316 1252 1357 1232 1327 1111 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790618,   1.000001,  155566.8,      155567,          0,     155567,          0,          0,  64.535307,  64.800000,  92.600000,  92.800000,   9.445173,  19.246999, 104.661003,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1228 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790619,   1.000001,  155340.8,      155341,          0,     155341,          0,          0,  64.497834,  64.800000,  92.600000,  92.800000,  10.037766,  32.083001,  96.914001,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790620,   1.000001,  144550.9,      144551,          0,     144551,          0,          0,  65.515624,  69.000000,  92.800000,  98.000000,  10.745785,  35.163000, 125.967994,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1327 1112 1228 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790621,   1.000001,  141222.9,      141223,          0,     141223,          0,          0,  74.830058, 116.700000, 147.900000, 172.100000,  28.006701,  31.223999, 241.317004,       -nan
+Outstanding requests per worker:
+1316 1252 1358 1232 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790622,   1.000001,  154133.8,      154134,          0,     154134,          0,          0,  64.788730,  67.800000,  92.700000,  92.900000,   9.927027,  31.713001,  96.956000,       -nan
+Outstanding requests per worker:
+1316 1253 1357 1232 1327 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790623,   1.000001,  154753.8,      154754,          0,     154754,          0,          0,  64.523032,  68.800000,  92.700000,  93.100000,  10.837923,   3.592000, 108.717002,       -nan
+Outstanding requests per worker:
+1317 1253 1357 1231 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790624,   1.000001,  154151.8,      154152,          0,     154152,          0,          0,  64.798251,  72.700000,  92.700000,  93.000000,  10.431579,  27.166000, 108.071998,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790625,   1.000001,  154711.8,      154712,          0,     154712,          0,          0,  64.524203,  68.800000,  92.700000,  93.000000,  10.621824,   3.809000,  96.902996,       -nan
+Outstanding requests per worker:
+1316 1252 1358 1232 1328 1111 1228 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790626,   1.000001,  154624.8,      154625,          0,     154625,          0,          0,  64.584027,  65.000000,  92.700000,  93.000000,   9.812119,  31.369001,  96.620001,       -nan
+Outstanding requests per worker:
+1316 1253 1358 1232 1328 1112 1228 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790627,   1.000001,  154464.8,      154465,          0,     154465,          0,          0,  64.671676,  64.900000,  92.700000,  92.900000,   9.939379,  31.656999, 100.827999,       -nan
+Outstanding requests per worker:
+1317 1253 1357 1232 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790628,   1.000001,  154740.8,      154741,          0,     154741,          0,          0,  64.513787,  79.700000,  92.700000,  96.900000,  11.643677,  19.369001, 120.746002,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1228 1156 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790629,   1.000001,  155573.8,      155574,          0,     155574,          0,          0,  64.433821,  68.700000,  92.800000,  93.000000,  10.881607,   3.506000, 116.688997,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1327 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790630,   1.000001,  155836.8,      155837,          0,     155837,          0,          0,  64.329655,  64.900000,  92.700000,  93.000000,  10.054464,  35.080999,  96.754000,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1111 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790631,   1.000001,  133779.9,      133780,          0,     133780,          0,          0,  74.946511, 115.700000, 151.400000, 174.600000,  28.799549,  31.171000, 223.376006,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1231 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790632,   1.000001,  156490.8,      156491,          0,     156491,          0,          0,  64.034894,  64.900000,  92.700000,  92.900000,  10.170894,  32.469001,  92.928998,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1327 1112 1228 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790633,   1.000001,  155567.8,      155568,          0,     155568,          0,          0,  64.427584,  71.500000,  92.600000,  92.900000,  10.650323,  23.755999, 112.283997,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1228 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790634,   1.000001,  154286.8,      154287,          0,     154287,          0,          0,  64.971698,  65.100000,  92.800000,  93.000000,  10.569845,  34.880999,  96.858002,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1327 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790635,   1.000001,  154326.8,      154327,          0,     154327,          0,          0,  64.969682,  67.300000,  92.800000,  93.100000,  10.596485,  27.503001, 112.222001,       -nan
+Outstanding requests per worker:
+1316 1253 1358 1232 1327 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790636,   1.000001,  155062.8,      155063,          0,     155063,          0,          0,  64.639486,  68.600000,  92.800000,  93.000000,  10.637865,  27.523000, 100.782000,       -nan
+Outstanding requests per worker:
+1317 1253 1357 1231 1328 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790637,   1.000001,  153997.8,      153998,          0,     153998,          0,          0,  65.103414,  65.800000,  92.800000,  93.000000,  10.008760,  35.193000, 100.091003,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1231 1327 1112 1229 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790638,   1.000001,  155428.8,      155429,          0,     155429,          0,          0,  64.504467,  67.700000,  92.700000,  93.000000,  10.439615,  27.291000, 104.930997,       -nan
+Outstanding requests per worker:
+1317 1252 1358 1232 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790639,   1.000001,  154737.8,      154738,          0,     154738,          0,          0,  66.623671,  92.800000,  93.900000,  94.000000,  11.987296,  31.184999,  96.946001,       -nan
+Outstanding requests per worker:
+1316 1253 1358 1231 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790640,   1.000001,  154297.8,      154298,          0,     154298,          0,          0,  66.812097,  92.700000,  93.900000,  96.900000,  12.151612,  23.613000,  97.915001,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1231 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790641,   1.000001,  140291.9,      140292,          0,     140292,          0,          0,  69.652330,  93.900000,  94.000000, 156.400000,  18.519518,  35.170000, 184.488997,       -nan
+Outstanding requests per worker:
+1316 1253 1358 1232 1328 1111 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790642,   1.000001,  148695.9,      148696,          0,     148696,          0,          0,  72.906824,  93.900000, 126.200000, 172.700000,  25.502591,  31.534001, 241.669998,       -nan
+Outstanding requests per worker:
+1317 1252 1357 1232 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790643,   1.000001,  154656.8,      154657,          0,     154657,          0,          0,  66.623030,  92.800000,  93.900000,  94.100000,  12.306228,  31.177999,  97.995996,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790644,   1.000001,  155292.8,      155293,          0,     155293,          0,          0,  66.304817,  92.700000,  93.800000,  98.000000,  12.422231,  27.155999, 101.922996,       -nan
+Outstanding requests per worker:
+1316 1252 1357 1231 1327 1111 1508 1156 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790645,   1.000001,  155962.8,      155963,          0,     155963,          0,          0,  66.107496,  92.600000,  93.500000,  93.800000,  12.176632,  19.535000, 112.764001,       -nan
+Outstanding requests per worker:
+1317 1252 1358 1232 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790646,   1.000001,  155596.8,      155597,          0,     155597,          0,          0,  66.207935,  92.600000,  93.600000,  94.000000,  12.019516,  23.637000, 108.689003,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790647,   1.000001,  154844.8,      154845,          0,     154845,          0,          0,  66.545410,  92.700000,  94.000000,  94.100000,  12.240973,  19.587001, 108.818002,       -nan
+Outstanding requests per worker:
+1316 1253 1357 1232 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790648,   1.000001,  154337.8,      154338,          0,     154338,          0,          0,  66.784095,  92.800000,  93.900000,  94.100000,  12.661293,  27.550999, 105.998002,       -nan
+Outstanding requests per worker:
+1316 1253 1358 1232 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790649,   1.000001,  154177.8,      154178,          0,     154178,          0,          0,  66.837836,  92.800000,  93.800000,  94.100000,  12.114069,  31.482000,  96.147999,       -nan
+Outstanding requests per worker:
+1316 1252 1358 1232 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790650,   1.000001,  154705.8,      154706,          0,     154706,          0,          0,  66.602247,  92.800000,  93.700000,  94.000000,  11.981584,  31.389002,  96.950002,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1327 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790651,   1.000001,  154255.8,      154256,          0,     154256,          0,          0,  66.805070,  92.800000,  93.900000,  96.200000,  12.657193,  23.638999, 120.979004,       -nan
+Outstanding requests per worker:
+1316 1253 1358 1231 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790652,   1.000001,  132698.9,      132699,          0,     132699,          0,          0,  77.693076, 120.700000, 155.300000, 176.900000,  30.084916,  31.060999, 244.633004,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1231 1327 1112 1508 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790653,   1.000001,  154703.8,      154704,          0,     154704,          0,          0,  66.600020,  92.800000,  93.900000,  94.000000,  12.159040,  27.201001, 100.703999,       -nan
+Outstanding requests per worker:
+1317 1252 1357 1232 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790654,   1.000001,  154407.8,      154408,          0,     154408,          0,          0,  66.723534,  92.800000,  94.000000,  94.100000,  12.237260,  31.514000, 105.942003,       -nan
+Outstanding requests per worker:
+1317 1253 1357 1231 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790655,   1.000001,  154530.8,      154531,          0,     154531,          0,          0,  66.719013,  92.700000,  93.800000,  97.000000,  12.528747,  27.272999, 113.937996,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1111 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790656,   1.000001,  154925.8,      154926,          0,     154926,          0,          0,  66.473553,  92.700000,  93.700000,  94.000000,  12.132737,  27.511001, 104.776002,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1508 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790657,   1.000001,  154766.8,      154767,          0,     154767,          0,          0,  66.648968,  92.700000,  93.900000,  97.900000,  12.315062,  31.684998,  97.997002,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790658,   1.000001,  155769.8,      155770,          0,     155770,          0,          0,  66.124607,  90.000000,  93.800000,  97.900000,  12.552762,  19.350000, 108.745001,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1508 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790659,   1.000001,  155801.8,      155802,          0,     155802,          0,          0,  66.171890,  92.700000,  93.800000,  93.900000,  11.657518,  35.009000,  93.961999,       -nan
+Outstanding requests per worker:
+1316 1252 1358 1232 1327 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790660,   1.000001,  155643.8,      155644,          0,     155644,          0,          0,  66.171460,  92.600000,  93.800000,  94.000000,  11.555006,  35.174999,  94.058998,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1231 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790661,   1.000001,  155130.8,      155131,          0,     155131,          0,          0,  66.436120,  92.700000,  93.800000,  94.000000,  11.605747,  31.555001,  94.085999,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790663,   2.000002,   67487.4,      134975,          0,     134975,          0,          0,  74.292038, 108.700000, 130.400000, 171.300000,  26.887776,  19.278999, 222.478002,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790664,   1.000001,  153056.8,      153057,          0,     153057,          0,          0,  69.540535,  94.000000,  94.100000, 140.800000,  17.280306,  23.256000, 168.797001,       -nan
+Outstanding requests per worker:
+1317 1252 1358 1232 1328 1112 1508 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790665,   1.000001,  152820.8,      152821,          0,     152821,          0,          0,  67.149342,  92.800000,  93.800000,  94.000000,  12.323493,  19.741001, 112.241998,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790666,   1.000001,  153454.8,      153455,          0,     153455,          0,          0,  66.981237,  92.700000,  93.900000,  98.000000,  12.639880,  27.221000, 112.791002,       -nan
+Outstanding requests per worker:
+1317 1252 1357 1231 1328 1112 1508 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790667,   1.000001,  152917.8,      152918,          0,     152918,          0,          0,  67.098630,  92.800000,  94.000000,  94.200000,  12.047354,  27.267000, 104.590997,       -nan
+Outstanding requests per worker:
+1316 1253 1358 1231 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790668,   1.000001,  153098.8,      153099,          0,     153099,          0,          0,  67.030280,  92.800000,  93.800000,  94.000000,  11.922450,  27.770000, 104.693003,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1231 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790669,   1.000001,  153892.8,      153893,          0,     153893,          0,          0,  66.709381,  92.700000,  93.900000,  94.100000,  12.080714,  31.243000, 104.171000,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1231 1327 1111 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790670,   1.000001,  153922.8,      153923,          0,     153923,          0,          0,  66.713589,  92.700000,  93.000000,  97.000000,  12.531997,  11.539000, 116.800003,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1327 1112 1508 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790671,   1.000001,  154549.8,      154550,          0,     154550,          0,          0,  66.410326,  92.700000,  93.900000,  94.000000,  11.926512,  31.578001, 108.135000,       -nan
+Outstanding requests per worker:
+1316 1252 1358 1232 1328 1112 1508 1156 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790672,   1.000001,  155299.8,      155300,          0,     155300,          0,          0,  66.132975,  92.700000,  93.800000,  96.700000,  12.739673,  19.572999, 110.036999,       -nan
+Outstanding requests per worker:
+1316 1253 1357 1232 1328 1112 1508 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790673,   1.000001,  155527.8,      155528,          0,     155528,          0,          0,  66.008956,  92.700000,  93.700000,  93.900000,  12.136504,  27.866000, 100.628003,       -nan
+Outstanding requests per worker:
+1316 1252 1358 1232 1327 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790674,   1.000001,  133435.9,      133436,          0,     133436,          0,          0,  76.915017, 119.400000, 151.800000, 195.600000,  30.148643,  27.710000, 223.615006,       -nan
+Outstanding requests per worker:
+1317 1252 1357 1231 1327 1111 1508 1156 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790675,   1.000001,  155336.8,      155337,          0,     155337,          0,          0,  66.392991,  92.700000,  93.900000,  94.100000,  12.323702,  19.684000, 108.942002,       -nan
+Outstanding requests per worker:
+1317 1253 1357 1232 1327 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790676,   1.000001,  155731.8,      155732,          0,     155732,          0,          0,  66.070971,  92.600000,  93.900000,  94.000000,  11.763022,  23.558000,  94.056003,       -nan
+Outstanding requests per worker:
+1317 1252 1357 1232 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790677,   1.000001,  154033.8,      154034,          0,     154034,          0,          0,  66.915791,  92.800000,  94.000000,  94.000000,  12.189538,  31.734999,  94.029002,       -nan
+Outstanding requests per worker:
+1316 1252 1358 1231 1327 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790678,   1.000001,  154191.8,      154192,          0,     154192,          0,          0,  66.867487,  92.900000,  94.000000,  94.000000,  12.396030,  31.507999,  96.778996,       -nan
+Outstanding requests per worker:
+1316 1253 1358 1231 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790679,   1.000001,  154684.8,      154685,          0,     154685,          0,          0,  66.582091,  92.700000,  93.900000,  94.000000,  12.322589,  27.162001, 113.003999,       -nan
+Outstanding requests per worker:
+1317 1252 1357 1231 1328 1111 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790680,   1.000001,  153605.8,      153606,          0,     153606,          0,          0,  67.103133,  92.800000,  93.900000,  94.000000,  12.008662,  35.138000, 113.008000,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790681,   1.000001,  153508.8,      153509,          0,     153509,          0,          0,  67.122505,  92.800000,  94.000000, 101.000000,  12.413034,  27.678000, 106.095999,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790682,   1.000001,  153701.8,      153702,          0,     153702,          0,          0,  67.061581,  92.800000,  94.000000,  98.000000,  12.457615,  27.752999, 109.031998,       -nan
+Outstanding requests per worker:
+1316 1253 1357 1232 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790683,   1.000001,  153442.8,      153443,          0,     153443,          0,          0,  67.161615,  92.800000,  93.000000,  98.000000,  11.983987,  35.202999,  98.128997,       -nan
+Outstanding requests per worker:
+1317 1252 1358 1231 1328 1111 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790684,   1.000001,  132859.9,      132860,          0,     132860,          0,          0,  77.412433, 115.300000, 152.000000, 175.600000,  29.292193,  35.027999, 224.723995,       -nan
+Outstanding requests per worker:
+1317 1252 1358 1232 1328 1112 1509 1156 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790685,   1.000001,  154341.8,      154342,          0,     154342,          0,          0,  66.950357,  92.800000,  93.800000, 108.700000,  12.653508,  31.826001, 140.834004,       -nan
+Outstanding requests per worker:
+1317 1252 1358 1232 1327 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790686,   1.000001,  154185.8,      154186,          0,     154186,          0,          0,  66.775141,  92.700000,  93.900000,  96.700000,  12.013541,  31.629998, 104.172997,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1231 1327 1111 1508 1156 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790687,   1.000001,  153968.8,      153969,          0,     153969,          0,          0,  66.911687,  92.700000,  93.900000,  94.100000,  11.800209,  23.886999, 100.739002,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790688,   1.000001,  153967.8,      153968,          0,     153968,          0,          0,  66.950217,  92.800000,  93.900000,  94.000000,  11.795147,  35.053998, 105.920002,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790689,   1.000001,  155289.8,      155290,          0,     155290,          0,          0,  66.419957,  92.700000,  93.000000,  93.800000,  11.601032,  31.649001,  96.680000,       -nan
+Outstanding requests per worker:
+1316 1252 1358 1232 1328 1111 1508 1156 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790690,   1.000001,  155027.8,      155028,          0,     155028,          0,          0,  66.437405,  92.600000,  94.000000,  94.100000,  11.987547,  31.273998, 108.713001,       -nan
+Outstanding requests per worker:
+1316 1253 1358 1231 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790691,   1.000001,  154064.8,      154065,          0,     154065,          0,          0,  66.911225,  92.800000,  94.000000,  94.100000,  11.910265,  35.138000,  94.120003,       -nan
+Outstanding requests per worker:
+1317 1252 1358 1232 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790692,   1.000001,  154680.8,      154681,          0,     154681,          0,          0,  66.597357,  92.800000,  94.000000,  94.100000,  12.494049,  19.269999, 108.993001,       -nan
+Outstanding requests per worker:
+1317 1252 1358 1231 1327 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790693,   1.000001,  153737.8,      153738,          0,     153738,          0,          0,  66.984615,  92.800000,  94.000000,  94.000000,  12.083412,  35.149001, 109.044999,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1111 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790694,   1.000001,  153694.8,      153695,          0,     153695,          0,          0,  67.090455,  92.800000,  93.800000,  98.000000,  12.933546,  15.234000, 124.843001,       -nan
+Outstanding requests per worker:
+1317 1253 1357 1232 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790695,   1.000001,  132609.9,      132610,          0,     132610,          0,          0,  77.719973, 127.800000, 155.900000, 186.200000,  30.825751,  19.462001, 240.982994,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790696,   1.000001,  154058.8,      154059,          0,     154059,          0,          0,  66.867339,  92.800000,  94.000000,  94.100000,  11.970172,  35.195000,  94.095998,       -nan
+Outstanding requests per worker:
+1317 1252 1358 1231 1328 1112 1509 1156 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790697,   1.000001,  153749.8,      153750,          0,     153750,          0,          0,  67.019685,  92.800000,  94.000000,  94.100000,  12.029014,  35.225000,  94.145998,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1231 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790698,   1.000001,  154340.8,      154341,          0,     154341,          0,          0,  66.799971,  92.800000,  94.000000,  94.000000,  12.009152,  33.817999,  94.044998,       -nan
+Outstanding requests per worker:
+1317 1252 1358 1232 1327 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790699,   1.000001,  154465.8,      154466,          0,     154466,          0,          0,  66.737120,  92.800000,  93.900000,  94.000000,  11.972700,  35.098001,  94.015002,       -nan
+Outstanding requests per worker:
+1316 1252 1357 1231 1327 1111 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790700,   1.000001,  154509.8,      154510,          0,     154510,          0,          0,  66.642215,  92.800000,  93.600000,  93.900000,  11.910807,  27.651001, 108.162001,       -nan
+Outstanding requests per worker:
+1316 1253 1358 1232 1327 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790701,   1.000001,  155079.8,      155080,          0,     155080,          0,          0,  66.388546,  92.800000,  93.800000,  94.000000,  12.393776,   3.868000, 105.884999,       -nan
+Outstanding requests per worker:
+1317 1252 1357 1232 1327 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790702,   1.000001,  154722.8,      154723,          0,     154723,          0,          0,  66.734705,  92.700000,  93.900000,  97.100000,  12.232326,  34.823999, 128.148004,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790703,   1.000001,  154568.8,      154569,          0,     154569,          0,          0,  66.640314,  92.700000,  93.800000,  94.000000,  11.721606,  31.252999, 108.810998,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1231 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790704,   1.000001,  154417.8,      154418,          0,     154418,          0,          0,  66.696380,  92.700000,  94.100000,  94.200000,  12.160459,  31.502001,  97.048998,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790705,   1.000001,  132803.9,      132804,          0,     132804,          0,          0,  77.652169, 116.200000, 156.700000, 197.100000,  31.350598,  33.805002, 248.769000,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1111 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790706,   1.000001,  164341.8,      164342,          0,     164342,          0,          0,  62.664458,  66.000000,  93.000000,  94.000000,  13.830343,  31.661998, 101.074003,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790707,   1.000001,  178862.8,      178863,          0,     178863,          0,          0,  57.713621,  64.800000,  75.500000,  94.100000,  14.397259,  21.895999,  94.075002,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1231 1327 1111 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790708,   1.000001,  178818.8,      178819,          0,     178819,          0,          0,  57.842959,  65.000000,  67.500000,  93.800000,  14.065763,  21.818999,  93.923002,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1327 1111 1508 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790709,   1.000001,  187013.8,      187014,          0,     187014,          0,          0,  54.948175,  64.100000,  64.200000,  66.500000,  13.144135,  30.374000,  92.428997,       -nan
+Outstanding requests per worker:
+1317 1252 1358 1232 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790710,   1.000001,  153495.8,      153496,          0,     153496,          0,          0,  66.962003,  92.800000,  93.900000,  94.100000,  11.740200,  23.683000, 104.249999,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790711,   1.000001,  153928.8,      153929,          0,     153929,          0,          0,  66.986400,  92.800000,  94.000000,  94.100000,  11.981218,  23.608999,  96.998997,       -nan
+Outstanding requests per worker:
+1317 1253 1357 1231 1327 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790712,   1.000001,  153628.8,      153629,          0,     153629,          0,          0,  67.093534,  92.800000,  93.800000,  93.900000,  11.547881,  35.177998,  93.971997,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1231 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790713,   1.000001,  182160.8,      182161,          0,     182161,          0,          0,  56.895124,  64.700000,  68.900000,  93.900000,  14.349082,  22.012001,  96.942000,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1509 1156 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790714,   1.000001,  190818.8,      190819,          0,     190819,          0,          0,  53.973332,  64.000000,  64.200000,  69.900000,  13.538165,  22.382000,  92.431001,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1231 1327 1111 1508 1156 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790715,   1.000001,  167323.8,      167324,          0,     167324,          0,          0,  58.336949,  64.200000,  98.000000, 158.800000,  23.098706,  29.599000, 203.180000,       -nan
+Outstanding requests per worker:
+1317 1252 1358 1231 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790716,   1.000001,  188120.8,      188121,          0,     188121,          0,          0,  57.676088,  64.100000,  76.200000, 169.400000,  22.721865,  30.819001, 224.278003,       -nan
+Outstanding requests per worker:
+1317 1252 1357 1232 1328 1111 1508 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790717,   1.000001,  191129.8,      191130,          0,     191130,          0,          0,  53.898987,  64.200000,  64.300000,  64.500000,  13.772968,  33.491001,  92.487000,       -nan
+Outstanding requests per worker:
+1317 1252 1358 1232 1328 1112 1509 1156 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790718,   1.000001,  173416.8,      173417,          0,     173417,          0,          0,  59.088081,  66.000000,  86.000000,  94.000000,  14.432818,  23.551000, 112.856999,       -nan
+Outstanding requests per worker:
+1317 1253 1357 1232 1327 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790719,   1.000001,  153284.8,      153285,          0,     153285,          0,          0,  67.240216,  92.800000,  93.900000,  94.100000,  12.342076,  23.205999, 120.791003,       -nan
+Outstanding requests per worker:
+1316 1252 1358 1232 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790720,   1.000001,  152302.8,      152303,          0,     152303,          0,          0,  67.623847,  92.900000,  94.000000,  94.100000,  11.826959,  31.824000,  96.818998,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1508 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790721,   1.000001,  153162.8,      153163,          0,     153163,          0,          0,  67.294437,  92.800000,  94.000000,  94.100000,  11.772278,  31.746000, 108.074002,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1327 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790722,   1.000001,  154081.8,      154082,          0,     154082,          0,          0,  66.923512,  92.800000,  94.000000,  94.000000,  12.175357,  27.757000, 108.746998,       -nan
+Outstanding requests per worker:
+1317 1253 1357 1232 1328 1111 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790723,   1.000001,  153449.8,      153450,          0,     153450,          0,          0,  67.124304,  92.800000,  94.000000,  94.000000,  11.720796,  31.583000,  96.970998,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1112 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790724,   1.000001,  154485.8,      154486,          0,     154486,          0,          0,  66.779925,  92.800000,  94.000000,  94.100000,  12.249454,  27.198000, 104.203001,       -nan
+Outstanding requests per worker:
+1317 1252 1358 1232 1328 1350 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790725,   1.000001,  153943.8,      153944,          0,     153944,          0,          0,  68.546514,  92.900000,  93.900000,  94.000000,  11.424377,  31.668998, 108.764000,       -nan
+Outstanding requests per worker:
+1317 1252 1358 1232 1328 1350 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790726,   1.000001,  132993.9,      132994,          0,     132994,          0,          0,  79.202421, 125.900000, 155.300000, 174.000000,  29.146058,  35.557002, 224.592000,       -nan
+Outstanding requests per worker:
+1316 1252 1358 1232 1328 1350 1508 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790727,   1.000001,  153710.8,      153711,          0,     153711,          0,          0,  68.663963,  92.800000,  94.000000,  94.100000,  11.136820,  35.518002,  97.937003,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1350 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790728,   1.000001,  153893.8,      153894,          0,     153894,          0,          0,  68.489364,  92.900000,  93.800000, 104.800000,  12.345206,  19.913999, 121.908002,       -nan
+Outstanding requests per worker:
+1317 1253 1357 1232 1328 1350 1508 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790729,   1.000001,  154028.8,      154029,          0,     154029,          0,          0,  68.459802,  92.900000,  93.700000,  93.900000,  11.208644,  31.950999, 108.580001,       -nan
+Outstanding requests per worker:
+1316 1252 1358 1232 1328 1350 1508 1156 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790730,   1.000001,  153982.8,      153983,          0,     153983,          0,          0,  68.448165,  92.800000,  93.800000,  96.800000,  11.731889,  31.934999, 112.029001,       -nan
+Outstanding requests per worker:
+1317 1252 1357 1232 1328 1350 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790731,   1.000001,  154245.8,      154246,          0,     154246,          0,          0,  68.373405,  92.800000,  94.000000,  96.700000,  11.546202,  19.602001, 112.538002,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1350 1508 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790732,   1.000001,  152822.8,      152823,          0,     152823,          0,          0,  68.958659,  92.900000,  93.800000,  94.000000,  11.497605,  23.970000, 101.980999,       -nan
+Outstanding requests per worker:
+1317 1253 1357 1232 1327 1350 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790733,   1.000001,  152755.8,      152756,          0,     152756,          0,          0,  69.071908,  93.000000,  94.000000,  97.100000,  11.985333,  19.965000, 112.314001,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1350 1509 1156 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790734,   1.000001,  153031.8,      153032,          0,     153032,          0,          0,  68.863898,  92.800000,  93.900000,  96.700000,  11.841315,  19.864000, 109.885000,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1350 1509 1156 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790735,   1.000001,  152948.8,      152949,          0,     152949,          0,          0,  68.913723,  92.900000,  93.800000, 100.800000,  11.484328,  27.724000, 109.911002,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1231 1328 1350 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790736,   1.000001,  131712.9,      131713,          0,     131713,          0,          0,  80.143031, 124.100000, 158.500000, 196.700000,  30.956369,  31.826999, 236.625999,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1327 1350 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790737,   1.000001,  153594.8,      153595,          0,     153595,          0,          0,  68.599236,  92.900000,  94.000000,  98.000000,  11.620937,  34.008000, 108.852997,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1350 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790738,   1.000001,  153071.8,      153072,          0,     153072,          0,          0,  68.913321,  92.900000,  93.900000,  98.000000,  11.972940,  31.835999, 112.985998,       -nan
+Outstanding requests per worker:
+1316 1253 1358 1232 1328 1350 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790739,   1.000001,  153309.8,      153310,          0,     153310,          0,          0,  68.784968,  92.900000,  93.800000,  94.000000,  11.166123,  31.927999,  96.790999,       -nan
+Outstanding requests per worker:
+1316 1252 1358 1232 1328 1350 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790740,   1.000001,  153230.8,      153231,          0,     153231,          0,          0,  68.789167,  92.900000,  93.800000,  94.100000,  11.196157,  35.603002, 108.673997,       -nan
+Outstanding requests per worker:
+1317 1253 1357 1232 1328 1350 1508 1156 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790741,   1.000001,  153065.8,      153066,          0,     153066,          0,          0,  68.933119,  92.900000,  93.900000,  94.100000,  11.521683,  35.585001, 110.041998,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1350 1509 1156 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790742,   1.000001,  153830.8,      153831,          0,     153831,          0,          0,  68.488571,  92.900000,  93.900000,  94.000000,  11.196789,  31.799000,  96.919000,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1350 1508 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790743,   1.000001,  153634.8,      153635,          0,     153635,          0,          0,  68.643407,  92.900000,  93.900000,  94.000000,  11.033623,  35.544001,  96.868001,       -nan
+Outstanding requests per worker:
+1317 1252 1358 1231 1327 1350 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790744,   1.000001,  153876.8,      153877,          0,     153877,          0,          0,  68.543501,  92.900000,  93.900000,  96.900000,  11.548328,  31.541999, 108.893998,       -nan
+Outstanding requests per worker:
+1316 1252 1358 1232 1328 1349 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790745,   1.000001,  153239.8,      153240,          0,     153240,          0,          0,  68.778233,  92.900000,  94.000000,  94.100000,  11.278160,  35.473999,  94.103001,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1231 1328 1350 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790746,   1.000001,  143395.9,      143396,          0,     143396,          0,          0,  69.870589,  93.100000,  94.100000, 106.100000,  12.765181,  27.569000, 128.796995,       -nan
+Outstanding requests per worker:
+1317 1252 1358 1232 1328 1350 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790747,   1.000001,  140564.9,      140565,          0,     140565,          0,          0,  78.918749, 113.800000, 159.500000, 187.600000,  29.232511,  23.530999, 223.405004,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1327 1350 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790748,   1.000001,  151777.8,      151778,          0,     151778,          0,          0,  69.276806,  92.900000,  94.100000,  97.000000,  11.587528,  31.514999, 104.840003,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1350 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790749,   1.000001,  152346.8,      152347,          0,     152347,          0,          0,  68.936153,  92.900000,  93.900000,  94.000000,  11.228593,  31.725001,  96.755996,       -nan
+Outstanding requests per worker:
+1317 1252 1358 1231 1328 1350 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790750,   1.000001,  152043.8,      152044,          0,     152044,          0,          0,  69.091730,  93.000000,  94.000000,  94.400000,  11.431042,  35.636999, 108.759999,       -nan
+Outstanding requests per worker:
+1316 1253 1357 1232 1328 1349 1508 1156 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790751,   1.000001,  152786.8,      152787,          0,     152787,          0,          0,  68.726568,  92.800000,  93.900000,  98.000000,  11.943038,  19.485001, 112.164997,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1349 1508 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790752,   1.000001,  152738.8,      152739,          0,     152739,          0,          0,  68.775096,  92.900000,  94.000000,  97.800000,  11.458332,  35.546999, 104.750000,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1350 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790753,   1.000001,  152685.8,      152686,          0,     152686,          0,          0,  68.805621,  93.000000,  93.900000,  97.000000,  11.400887,  27.946999, 108.979002,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1231 1328 1350 1509 1156 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790754,   1.000001,  153606.8,      153607,          0,     153607,          0,          0,  68.654389,  92.900000,  94.000000,  97.000000,  11.454478,  19.892000, 108.791001,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1350 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790755,   1.000001,  153847.8,      153848,          0,     153848,          0,          0,  68.563547,  92.900000,  93.900000,  94.100000,  11.183721,  31.621002,  98.029003,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1350 1509 1157 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790756,   1.000001,  153720.8,      153721,          0,     153721,          0,          0,  68.576061,  92.800000,  93.000000,  94.000000,  11.058278,  31.626001,  97.948000,       -nan
+Outstanding requests per worker:
+1317 1252 1358 1232 1328 1349 1509 1156 
+   unix_ts,  timeDiff,     rps,        requests,     gets,       sets,      hits,       misses,   avg_lat,      90th,      95th,        99th,       std,       min,        max,    avgGetSize
+1776790757,   1.000001,  132877.9,      132878,          0,     132878,          0,          0,  79.314988, 127.700000, 155.000000, 171.600000,  29.077284,  31.640999, 242.647007,       -nan
+Outstanding requests per worker:
+1317 1253 1358 1232 1328 1350 1509 1157 
+You are warmed up, sir

@@ -1,0 +1,36 @@
+================ MediaWiki config ================
+BENCH_NAME=oss_performance_mediawiki_mlp
+TOTAL_S=690
+
+PERF_STAT_ENABLE=1
+PERF_INTERVAL_MS=1000
+PERF_CPUS=0-63
+PERF_STAT_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260416_134437/wiki/mpki/perf_mpki.csv
+PERF_TS_FILE=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260416_134437/wiki/mpki/ts.txt
+
+PERF_OFFCPU_ENABLE=0
+PERF_OFFCPU_SCOPE=system
+TARGET_PID=
+PERF_OFFCPU_DATA=perf_offcpu_mediawiki.data
+PERF_OFFCPU_REPORT=perf_offcpu_mediawiki.txt
+PERF_REPORT_ERR=perf_mediawiki_report.err
+REPORT_HEADER_OUT=perf_offcpu_mediawiki_header.txt
+
+PROCSTAT_ENABLE=0
+PROCSTAT_CPU=2
+PROCSTAT_INTERVAL_MS=100
+PROCSTAT_OUT=procstat_mediawiki.csv
+
+BENCH_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260416_134437/wiki/mpki/bench.txt
+=================================================
+DCPerf MediaWiki: PERF_START_TS 1776374876.825744559
+[2026-04-16 17:27:56] Starting perf stat on CPUs 0-63 for 690s
+[2026-04-16 17:27:56] perf stat PID=569910
+[2026-04-16 17:27:56] Running MediaWiki benchmark -> /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260416_134437/wiki/mpki/bench.txt
+usage: benchpress_cli.py [-h] [-b BENCHMARKS] [-j JOBS_FILE]
+                         [--toolchain-config TOOLCHAIN_FILE] [-u UUID]
+                         [-t TIMESTAMP] [-s HOOK_PATH] [-d HOOK_BG_DURATION]
+                         [-i ITERATION_NUM] [-o OVERRIDE_JOB_ARGS]
+                         [-r results dir] [--verbose] [--version]
+                         {list,report,run,install,clean,info,system_check} ...
+benchpress_cli.py: error: unrecognized arguments: -o client_threads=16

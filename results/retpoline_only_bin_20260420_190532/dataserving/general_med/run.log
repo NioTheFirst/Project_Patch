@@ -1,0 +1,218 @@
+[2026-04-21 13:57:14] Data Serving MPKI: SERVER_IP=130.127.133.235
+[2026-04-21 13:57:14] RECORD_COUNT=10000000, TARGET_RPS=20000, RUN_SECS=60, OP_COUNT=1200000
+[2026-04-21 13:57:16] Starting Cassandra server...
+97f6941af4c17e8c7c86d1d770dfe7f3b987192306a321aba9136fcd4828fcca
+[2026-04-21 13:57:18] Populating database (10000000 records, 4 threads) — this takes a while...
+======================================================
+server IP: 130.127.133.235
+Fill the database with 10000000 records
+Load generator threads count: 4
+======================================================
+======================================================
+Creating a usertable for the seed server
+======================================================
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+
+Warnings :
+Your replication factor 3 for keyspace ycsb is higher than the number of nodes 1
+
+======================================================
+Populate the database
+======================================================
+/usr/bin/java  -classpath /ycsb/conf:/ycsb/lib/HdrHistogram-2.1.4.jar:/ycsb/lib/core-0.17.0.jar:/ycsb/lib/htrace-core4-4.1.0-incubating.jar:/ycsb/lib/jackson-core-asl-1.9.4.jar:/ycsb/lib/jackson-mapper-asl-1.9.4.jar:/ycsb/cassandra-binding/lib/cassandra-binding-0.17.0.jar:/ycsb/cassandra-binding/lib/cassandra-driver-core-3.0.0.jar:/ycsb/cassandra-binding/lib/guava-16.0.1.jar:/ycsb/cassandra-binding/lib/metrics-core-3.1.2.jar:/ycsb/cassandra-binding/lib/netty-buffer-4.0.33.Final.jar:/ycsb/cassandra-binding/lib/netty-codec-4.0.33.Final.jar:/ycsb/cassandra-binding/lib/netty-common-4.0.33.Final.jar:/ycsb/cassandra-binding/lib/netty-handler-4.0.33.Final.jar:/ycsb/cassandra-binding/lib/netty-transport-4.0.33.Final.jar:/ycsb/cassandra-binding/lib/slf4j-api-1.7.25.jar site.ycsb.Client -load -db site.ycsb.db.CassandraCQLClient -p hosts=130.127.133.235 -P /ycsb/workloads/workloada -p recordcount=10000000 -s -threads 4
+Command line: -load -db site.ycsb.db.CassandraCQLClient -p hosts=130.127.133.235 -P /ycsb/workloads/workloada -p recordcount=10000000 -s -threads 4
+YCSB Client 0.17.0
+
+Loading workload...
+Starting test.
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+2026-04-21 17:58:38:849 0 sec: 0 operations; est completion in 0 second 
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by io.netty.util.internal.PlatformDependent0 (file:/ycsb/cassandra-binding/lib/netty-common-4.0.33.Final.jar) to field java.nio.Buffer.address
+WARNING: Please consider reporting this to the maintainers of io.netty.util.internal.PlatformDependent0
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+Apr 21, 2026 5:58:38 PM io.netty.util.internal.PlatformDependent <clinit>
+INFO: Your platform does not provide complete low-level API for accessing direct buffers reliably. Unless explicitly requested, heap buffer will always be preferred to avoid potential system unstability.
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+2026-04-21 17:58:48:823 10 sec: 99772 operations; 9975.2 current ops/sec; est completion in 16 minutes [INSERT: Count=99799, Max=222079, Min=136, Avg=367.74, 90=430, 99=978, 99.9=3967, 99.99=25775] 
+2026-04-21 17:58:58:822 20 sec: 220302 operations; 12055.41 current ops/sec; est completion in 14 minutes [INSERT: Count=120513, Max=362751, Min=152, Avg=327.71, 90=370, 99=500, 99.9=1362, 99.99=15431] 
+2026-04-21 17:59:08:823 30 sec: 359729 operations; 13941.31 current ops/sec; est completion in 13 minutes [INSERT: Count=139440, Max=162431, Min=89, Avg=283.27, 90=335, 99=453, 99.9=919, 99.99=8815] 
+2026-04-21 17:59:18:822 40 sec: 491717 operations; 13198.8 current ops/sec; est completion in 12 minutes [INSERT: Count=131979, Max=163327, Min=97, Avg=299.59, 90=356, 99=487, 99.9=908, 99.99=13271] 
+2026-04-21 17:59:28:822 50 sec: 629191 operations; 13748.77 current ops/sec; est completion in 12 minutes [INSERT: Count=137472, Max=116607, Min=97, Avg=287.63, 90=340, 99=462, 99.9=1033, 99.99=13991] 
+2026-04-21 17:59:38:824 60 sec: 779903 operations; 15069.69 current ops/sec; est completion in 11 minutes [INSERT: Count=150728, Max=117183, Min=83, Avg=262.1, 90=313, 99=420, 99.9=687, 99.99=3809] 
+2026-04-21 17:59:48:822 70 sec: 922310 operations; 14242.12 current ops/sec; est completion in 11 minutes [INSERT: Count=142390, Max=124607, Min=102, Avg=277.77, 90=331, 99=495, 99.9=786, 99.99=7243] 
+2026-04-21 17:59:58:822 80 sec: 1063451 operations; 14112.69 current ops/sec; est completion in 11 minutes [INSERT: Count=141149, Max=143487, Min=95, Avg=279.61, 90=333, 99=496, 99.9=819, 99.99=11583] 
+2026-04-21 18:00:08:822 90 sec: 1204632 operations; 14119.51 current ops/sec; est completion in 10 minutes [INSERT: Count=141171, Max=92095, Min=94, Avg=280.12, 90=334, 99=479, 99.9=861, 99.99=4045] 
+2026-04-21 18:00:18:822 100 sec: 1353698 operations; 14906.6 current ops/sec; est completion in 10 minutes [INSERT: Count=149068, Max=99327, Min=104, Avg=265.31, 90=315, 99=491, 99.9=735, 99.99=2533] 
+2026-04-21 18:00:28:822 110 sec: 1499714 operations; 14601.6 current ops/sec; est completion in 10 minutes [INSERT: Count=146019, Max=54463, Min=120, Avg=270.88, 90=319, 99=443, 99.9=706, 99.99=44095] 
+2026-04-21 18:00:38:822 120 sec: 1648996 operations; 14926.71 current ops/sec; est completion in 10 minutes [INSERT: Count=149285, Max=55967, Min=86, Avg=264.45, 90=320, 99=465, 99.9=767, 99.99=11887] 
+2026-04-21 18:00:48:822 130 sec: 1794537 operations; 14554.1 current ops/sec; est completion in 9 minutes [INSERT: Count=145541, Max=103423, Min=77, Avg=271.28, 90=329, 99=502, 99.9=847, 99.99=7083] 
+2026-04-21 18:00:58:822 140 sec: 1936767 operations; 14223 current ops/sec; est completion in 9 minutes [INSERT: Count=142231, Max=86591, Min=81, Avg=277.27, 90=332, 99=476, 99.9=801, 99.99=7607] 
+2026-04-21 18:01:08:822 150 sec: 2081655 operations; 14490.25 current ops/sec; est completion in 9 minutes [INSERT: Count=144880, Max=83519, Min=105, Avg=272.66, 90=322, 99=476, 99.9=735, 99.99=10015] 
+2026-04-21 18:01:18:822 160 sec: 2229281 operations; 14762.6 current ops/sec; est completion in 9 minutes [INSERT: Count=147628, Max=142847, Min=81, Avg=267.88, 90=315, 99=486, 99.9=771, 99.99=3815] 
+2026-04-21 18:01:28:822 170 sec: 2376190 operations; 14690.9 current ops/sec; est completion in 9 minutes [INSERT: Count=146912, Max=121727, Min=103, Avg=269.14, 90=317, 99=451, 99.9=711, 99.99=4483] 
+2026-04-21 18:01:38:822 180 sec: 2524178 operations; 14798.8 current ops/sec; est completion in 8 minutes [INSERT: Count=147986, Max=88575, Min=90, Avg=266.69, 90=317, 99=467, 99.9=719, 99.99=7755] 
+2026-04-21 18:01:48:822 190 sec: 2669165 operations; 14498.7 current ops/sec; est completion in 8 minutes [INSERT: Count=144991, Max=35807, Min=120, Avg=272.62, 90=323, 99=458, 99.9=706, 99.99=6627] 
+2026-04-21 18:01:58:822 200 sec: 2817359 operations; 14819.4 current ops/sec; est completion in 8 minutes [INSERT: Count=148188, Max=43615, Min=118, Avg=266.82, 90=316, 99=425, 99.9=710, 99.99=5331] 
+2026-04-21 18:02:08:822 210 sec: 2958398 operations; 14103.9 current ops/sec; est completion in 8 minutes [INSERT: Count=141040, Max=40447, Min=137, Avg=280.13, 90=331, 99=506, 99.9=722, 99.99=6835] 
+2026-04-21 18:02:18:822 220 sec: 3102994 operations; 14458.15 current ops/sec; est completion in 8 minutes [INSERT: Count=144601, Max=83967, Min=104, Avg=273.31, 90=323, 99=477, 99.9=747, 99.99=7459] 
+2026-04-21 18:02:28:822 230 sec: 3242986 operations; 14000.6 current ops/sec; est completion in 8 minutes [INSERT: Count=139993, Max=131199, Min=99, Avg=281.98, 90=331, 99=478, 99.9=730, 99.99=7559] 
+2026-04-21 18:02:38:822 240 sec: 3393870 operations; 15088.4 current ops/sec; est completion in 7 minutes [INSERT: Count=150880, Max=102591, Min=95, Avg=262.04, 90=309, 99=446, 99.9=673, 99.99=6291] 
+2026-04-21 18:02:48:822 250 sec: 3544228 operations; 15035.8 current ops/sec; est completion in 7 minutes [INSERT: Count=150356, Max=107711, Min=104, Avg=262.78, 90=314, 99=495, 99.9=691, 99.99=6791] 
+2026-04-21 18:02:58:822 260 sec: 3694114 operations; 14988.6 current ops/sec; est completion in 7 minutes [INSERT: Count=149891, Max=89407, Min=99, Avg=263.58, 90=312, 99=468, 99.9=691, 99.99=7327] 
+2026-04-21 18:03:08:822 270 sec: 3837582 operations; 14346.8 current ops/sec; est completion in 7 minutes [INSERT: Count=143461, Max=118015, Min=121, Avg=275.43, 90=325, 99=450, 99.9=683, 99.99=6531] 
+2026-04-21 18:03:18:823 280 sec: 3981942 operations; 14434.56 current ops/sec; est completion in 7 minutes [INSERT: Count=144371, Max=59487, Min=129, Avg=273.69, 90=322, 99=457, 99.9=677, 99.99=8735] 
+Error inserting, not retrying any more. number of attempts: 1Insertion Retry Limit: 0
+Error inserting, not retrying any more. number of attempts: 1Insertion Retry Limit: 0
+Error inserting, not retrying any more. number of attempts: 1Insertion Retry Limit: 0
+Error inserting, not retrying any more. number of attempts: 1Insertion Retry Limit: 0
+2026-04-21 18:03:28:822 290 sec: 4016761 operations; 3482.25 current ops/sec; est completion in 7 minutes [CLEANUP: Count=3, Max=27, Min=2, Avg=10.67, 90=27, 99=27, 99.9=27, 99.99=27] [INSERT: Count=34798, Max=4792319, Min=115, Avg=555.85, 90=337, 99=482, 99.9=697, 99.99=94399] [INSERT-FAILED: Count=4, Max=2010111, Min=2000896, Avg=2005248, 90=2010111, 99=2010111, 99.9=2010111, 99.99=2010111] 
+2026-04-21 18:03:30:806 291 sec: 4016761 operations; 0 current ops/sec; est completion in 7 minutes [CLEANUP: Count=1, Max=2242559, Min=2240512, Avg=2241536, 90=2242559, 99=2242559, 99.9=2242559, 99.99=2242559] [INSERT: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+[OVERALL], RunTime(ms), 291985
+[OVERALL], Throughput(ops/sec), 13756.737503638886
+[TOTAL_GCS_G1_Young_Generation], Count, 48
+[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 218
+[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 0.07466136959090364
+[TOTAL_GCS_G1_Old_Generation], Count, 0
+[TOTAL_GC_TIME_G1_Old_Generation], Time(ms), 0
+[TOTAL_GC_TIME_%_G1_Old_Generation], Time(%), 0.0
+[TOTAL_GCs], Count, 48
+[TOTAL_GC_TIME], Time(ms), 218
+[TOTAL_GC_TIME_%], Time(%), 0.07466136959090364
+[CLEANUP], Operations, 4
+[CLEANUP], AverageLatency(us), 560392.0
+[CLEANUP], MinLatency(us), 2
+[CLEANUP], MaxLatency(us), 2242559
+[CLEANUP], 95thPercentileLatency(us), 2242559
+[CLEANUP], 99thPercentileLatency(us), 2242559
+[INSERT], Operations, 4016761
+[INSERT], AverageLatency(us), 279.5518573298237
+[INSERT], MinLatency(us), 77
+[INSERT], MaxLatency(us), 4792319
+[INSERT], 95thPercentileLatency(us), 358
+[INSERT], 99thPercentileLatency(us), 493
+[INSERT], Return=OK, 4016761
+[INSERT], Return=ERROR, 4
+[INSERT-FAILED], Operations, 4
+[INSERT-FAILED], AverageLatency(us), 2005248.0
+[INSERT-FAILED], MinLatency(us), 2000896
+[INSERT-FAILED], MaxLatency(us), 2010111
+[INSERT-FAILED], 95thPercentileLatency(us), 2010111
+[INSERT-FAILED], 99thPercentileLatency(us), 2010111
+======================================================
+Warm up is done.
+======================================================
+[2026-04-21 14:03:36] Population complete.
+[2026-04-21 14:03:36] PERF_START_TS 1776794616.951547102
+[2026-04-21 14:03:36] Running YCSB workload A: TARGET_RPS=20000, THREADS=8, OP_COUNT=1200000
+======================================================
+server IP: 130.127.133.235
+Database record count: 10000000
+Target load: 20000 rps
+Loader threads count: 8
+Opeartion count: 1200000
+Make sure you have run the warmup.sh before loading the server, and use the same record count here.
+======================================================
+/usr/bin/java  -classpath /ycsb/conf:/ycsb/lib/HdrHistogram-2.1.4.jar:/ycsb/lib/core-0.17.0.jar:/ycsb/lib/htrace-core4-4.1.0-incubating.jar:/ycsb/lib/jackson-core-asl-1.9.4.jar:/ycsb/lib/jackson-mapper-asl-1.9.4.jar:/ycsb/cassandra-binding/lib/cassandra-binding-0.17.0.jar:/ycsb/cassandra-binding/lib/cassandra-driver-core-3.0.0.jar:/ycsb/cassandra-binding/lib/guava-16.0.1.jar:/ycsb/cassandra-binding/lib/metrics-core-3.1.2.jar:/ycsb/cassandra-binding/lib/netty-buffer-4.0.33.Final.jar:/ycsb/cassandra-binding/lib/netty-codec-4.0.33.Final.jar:/ycsb/cassandra-binding/lib/netty-common-4.0.33.Final.jar:/ycsb/cassandra-binding/lib/netty-handler-4.0.33.Final.jar:/ycsb/cassandra-binding/lib/netty-transport-4.0.33.Final.jar:/ycsb/cassandra-binding/lib/slf4j-api-1.7.25.jar site.ycsb.Client -t -db site.ycsb.db.CassandraCQLClient -p hosts=130.127.133.235 -P /ycsb/workloads/workloada -p recordcount=10000000 -p operationcount=1200000 -threads 8 -target 20000 -s
+Command line: -t -db site.ycsb.db.CassandraCQLClient -p hosts=130.127.133.235 -P /ycsb/workloads/workloada -p recordcount=10000000 -p operationcount=1200000 -threads 8 -target 20000 -s
+YCSB Client 0.17.0
+
+Loading workload...
+Starting test.
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+2026-04-21 18:03:39:659 0 sec: 0 operations; est completion in 0 second 
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by io.netty.util.internal.PlatformDependent0 (file:/ycsb/cassandra-binding/lib/netty-common-4.0.33.Final.jar) to field java.nio.Buffer.address
+WARNING: Please consider reporting this to the maintainers of io.netty.util.internal.PlatformDependent0
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+Apr 21, 2026 6:03:39 PM io.netty.util.internal.PlatformDependent <clinit>
+INFO: Your platform does not provide complete low-level API for accessing direct buffers reliably. Unless explicitly requested, heap buffer will always be preferred to avoid potential system unstability.
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+2026-04-21 18:03:49:637 10 sec: 189444 operations; 18942.51 current ops/sec; est completion in 54 seconds [READ: Count=57278, Max=27087, Min=70, Avg=193.93, 90=240, 99=577, 99.9=2002, 99.99=25823] [READ-FAILED: Count=37484, Max=26975, Min=56, Avg=146.97, 90=192, 99=455, 99.9=1646, 99.99=16143] [UPDATE: Count=94827, Max=27119, Min=64, Avg=155.24, 90=200, 99=395, 99.9=1254, 99.99=9487] 
+2026-04-21 18:03:59:636 20 sec: 389427 operations; 20000.3 current ops/sec; est completion in 42 seconds [READ: Count=63967, Max=15023, Min=73, Avg=152.8, 90=188, 99=234, 99.9=374, 99.99=5267] [READ-FAILED: Count=35924, Max=14919, Min=57, Avg=115.55, 90=143, 99=186, 99.9=303, 99.99=5239] [UPDATE: Count=100001, Max=15039, Min=62, Avg=131.72, 90=169, 99=217, 99.9=332, 99.99=5159] 
+2026-04-21 18:04:09:635 30 sec: 589419 operations; 19999.2 current ops/sec; est completion in 32 seconds [READ: Count=65220, Max=14311, Min=80, Avg=159.15, 90=192, 99=233, 99.9=509, 99.99=4595] [READ-FAILED: Count=34467, Max=14135, Min=65, Avg=123.07, 90=149, 99=185, 99.9=491, 99.99=5523] [UPDATE: Count=100280, Max=14303, Min=67, Avg=138.3, 90=174, 99=221, 99.9=506, 99.99=4827] 
+2026-04-21 18:04:19:635 40 sec: 789414 operations; 19999.5 current ops/sec; est completion in 21 seconds [READ: Count=66343, Max=16055, Min=82, Avg=157.5, 90=190, 99=230, 99.9=292, 99.99=2571] [READ-FAILED: Count=33365, Max=10207, Min=64, Avg=121.31, 90=148, 99=182, 99.9=227, 99.99=456] [UPDATE: Count=100283, Max=16079, Min=67, Avg=136.05, 90=171, 99=216, 99.9=289, 99.99=535] 
+2026-04-21 18:04:29:635 50 sec: 989418 operations; 20000.4 current ops/sec; est completion in 11 seconds [READ: Count=67484, Max=19439, Min=81, Avg=156.1, 90=186, 99=222, 99.9=287, 99.99=11159] [READ-FAILED: Count=32667, Max=19343, Min=62, Avg=119.95, 90=146, 99=178, 99.9=215, 99.99=3261] [UPDATE: Count=99857, Max=19359, Min=68, Avg=134.29, 90=168, 99=214, 99.9=282, 99.99=4311] 
+2026-04-21 18:04:39:635 60 sec: 1189413 operations; 19999.5 current ops/sec; est completion in 1 second [READ: Count=68141, Max=16751, Min=81, Avg=153.98, 90=186, 99=222, 99.9=261, 99.99=2479] [READ-FAILED: Count=31798, Max=16735, Min=67, Avg=120.2, 90=145, 99=179, 99.9=215, 99.99=295] [UPDATE: Count=100055, Max=16783, Min=67, Avg=133.66, 90=169, 99=214, 99.9=265, 99.99=429] 
+2026-04-21 18:04:42:391 62 sec: 1200000 operations; 3841.44 current ops/sec; [READ: Count=3572, Max=11487, Min=82, Avg=165.62, 90=186, 99=234, 99.9=399, 99.99=11487] [CLEANUP: Count=8, Max=2226175, Min=0, Avg=278146.38, 90=13, 99=2226175, 99.9=2226175, 99.99=2226175] [READ-FAILED: Count=1669, Max=11271, Min=70, Avg=125.01, 90=145, 99=178, 99.9=198, 99.99=11271] [UPDATE: Count=5318, Max=11591, Min=74, Avg=139.67, 90=170, 99=220, 99.9=317, 99.99=11495] 
+[OVERALL], RunTime(ms), 62756
+[OVERALL], Throughput(ops/sec), 19121.67760851552
+[TOTAL_GCS_G1_Young_Generation], Count, 8
+[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 33
+[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 0.05258461342341768
+[TOTAL_GCS_G1_Old_Generation], Count, 0
+[TOTAL_GC_TIME_G1_Old_Generation], Time(ms), 0
+[TOTAL_GC_TIME_%_G1_Old_Generation], Time(%), 0.0
+[TOTAL_GCs], Count, 8
+[TOTAL_GC_TIME], Time(ms), 33
+[TOTAL_GC_TIME_%], Time(%), 0.05258461342341768
+[READ], Operations, 392005
+[READ], AverageLatency(us), 161.5513960281119
+[READ], MinLatency(us), 70
+[READ], MaxLatency(us), 27087
+[READ], 95thPercentileLatency(us), 209
+[READ], 99thPercentileLatency(us), 316
+[READ], Return=OK, 392005
+[READ], Return=NOT_FOUND, 207374
+[CLEANUP], Operations, 8
+[CLEANUP], AverageLatency(us), 278146.375
+[CLEANUP], MinLatency(us), 0
+[CLEANUP], MaxLatency(us), 2226175
+[CLEANUP], 95thPercentileLatency(us), 2226175
+[CLEANUP], 99thPercentileLatency(us), 2226175
+[READ-FAILED], Operations, 207374
+[READ-FAILED], AverageLatency(us), 124.88859259116379
+[READ-FAILED], MinLatency(us), 56
+[READ-FAILED], MaxLatency(us), 26975
+[READ-FAILED], 95thPercentileLatency(us), 165
+[READ-FAILED], 99thPercentileLatency(us), 269
+[UPDATE], Operations, 600621
+[UPDATE], AverageLatency(us), 138.07465439936334
+[UPDATE], MinLatency(us), 62
+[UPDATE], MaxLatency(us), 27119
+[UPDATE], 95thPercentileLatency(us), 192
+[UPDATE], 99thPercentileLatency(us), 247
+[UPDATE], Return=OK, 600621
+[2026-04-21 14:04:52] PERF_DONE_TS 1776794692.011384192
+[2026-04-21 14:04:52] MPKI CSV: /proj/microbench25-PG0/ApplePie/homecopy/results/retpoline_only_bin_20260420_190532/dataserving/general_med/perf_mpki.csv

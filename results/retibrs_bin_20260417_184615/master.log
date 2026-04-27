@@ -1,0 +1,210 @@
+[2026-04-17 18:46:15] ======================================================
+[2026-04-17 18:46:15] Kernel: 6.13.8-retibrs_bin  tag: retibrs_bin
+[2026-04-17 18:46:15] Results: /proj/microbench25-PG0/ApplePie/homecopy/results/retibrs_bin_20260417_184615
+[2026-04-17 18:46:15] TEST_MODE: 0
+[2026-04-17 18:46:15] ======================================================
+Linux node0.applepie-298064.microbench25-pg0.clemson.cloudlab.us 6.13.8-retibrs_bin #1 SMP PREEMPT_DYNAMIC Fri Apr 17 12:07:53 EDT 2026 x86_64 x86_64 x86_64 GNU/Linux
+pti=off mds=off tsx_async_abort=off mmio_stale_data=off gather_data_sampling=off spec_store_bypass_disable=off l1tf=off itlb_multihit=off retbleed=off spectre_bhi=off spec_rstack_overflow=off spectre_v2=ibrs spectre_v2_user=off console=ttyS0,115200 BOOT_IMAGE=/boot/vmlinuz-6.13.8-retibrs_bin root=UUID=571337a8-0ea6-44bd-9cfc-6cb9719427c1 ro console=ttyS0,115200 emulabcnet=3c:fd:fe:55:e9:e0
+[2026-04-17 18:46:15] Sourcing DCPerf setup.sh
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Hit:1 http://repos.emulab.net/emulab/ubuntu jammy InRelease
+Hit:2 http://repos.emulab.net/grub-backports/ubuntu jammy InRelease
+Hit:3 https://download.docker.com/linux/ubuntu jammy InRelease
+Hit:4 http://us.archive.ubuntu.com/ubuntu jammy InRelease
+Get:5 http://us.archive.ubuntu.com/ubuntu jammy-updates InRelease [128 kB]
+Hit:6 http://us.archive.ubuntu.com/ubuntu jammy-backports InRelease
+Hit:7 http://us.archive.ubuntu.com/ubuntu jammy-security InRelease
+Get:8 http://us.archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages [3,402 kB]
+Get:9 http://us.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 Packages [1,262 kB]
+Fetched 4,792 kB in 2s (2,464 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+237 packages can be upgraded. Run 'apt list --upgradable' to see them.
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Reading package lists...
+Building dependency tree...
+Reading state information...
+numactl is already the newest version (2.0.14-3ubuntu2).
+0 upgraded, 0 newly installed, 0 to remove and 237 not upgraded.
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Reading package lists...
+Building dependency tree...
+Reading state information...
+libgoogle-glog-dev is already the newest version (0.5.0+really0.4.0-2).
+0 upgraded, 0 newly installed, 0 to remove and 237 not upgraded.
+Requirement already satisfied: aiohttp in /usr/local/lib/python3.10/dist-packages (3.13.5)
+Requirement already satisfied: async-timeout<6.0,>=4.0 in /usr/local/lib/python3.10/dist-packages (from aiohttp) (5.0.1)
+Requirement already satisfied: attrs>=17.3.0 in /usr/local/lib/python3.10/dist-packages (from aiohttp) (26.1.0)
+Requirement already satisfied: aiosignal>=1.4.0 in /usr/local/lib/python3.10/dist-packages (from aiohttp) (1.4.0)
+Requirement already satisfied: multidict<7.0,>=4.5 in /usr/local/lib/python3.10/dist-packages (from aiohttp) (6.7.1)
+Requirement already satisfied: frozenlist>=1.1.1 in /usr/local/lib/python3.10/dist-packages (from aiohttp) (1.8.0)
+Requirement already satisfied: aiohappyeyeballs>=2.5.0 in /usr/local/lib/python3.10/dist-packages (from aiohttp) (2.6.1)
+Requirement already satisfied: yarl<2.0,>=1.17.0 in /usr/local/lib/python3.10/dist-packages (from aiohttp) (1.23.0)
+Requirement already satisfied: propcache>=0.2.0 in /usr/local/lib/python3.10/dist-packages (from aiohttp) (0.4.1)
+Requirement already satisfied: typing-extensions>=4.2 in /usr/local/lib/python3.10/dist-packages (from aiosignal>=1.4.0->aiohttp) (4.15.0)
+Requirement already satisfied: idna>=2.0 in /usr/local/lib/python3.10/dist-packages (from yarl<2.0,>=1.17.0->aiohttp) (3.11)
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+[2026-04-17 18:46:24] Docker preflight prune (containers + volumes)
+Deleted Volumes:
+c9664b0c1c9edccfd990a7cd3f3d47956e40b908692394ea7e500b8b07ebe88c
+8b8944a5d2d28dc4abdf4e223c2e3a80b2262d637631a8d37884e14279359340
+42c5537892845c73a18bf17f35cbf721d3f91e446f3f1bcf4d1129f106a73831
+639e95571701d21bb1c5858cd6d1a3b1362f5f14dea89eb20955b8d08661d4da
+0eaf61353a96e27207e6b68d062cf36e68588966dea0ee85c0a7668bf4bad445
+3f8fd5ee7ba76116b378f7f9fc1b2f6a192b094d207ba77253c9a67700a2608b
+728006be7d6620a270646bdb152e0649b771769cbc4503d5664a35d488fc4942
+480d65c4979c3992b2ab29f7f2232c4f3b30541955baefcb91fa94754a5ebf0c
+2c34f0b0cfe3ac2c8a8330ccad428edd53b3265d7ac96ef471a2481f075d2711
+a88365210bf5a061e35cef166c45b216491cfb539aabf3348836e1ea4101b6be
+e8de7d4659def128ea6cc75b7bcce1f9401693053993fce8de0bda6f11a747b3
+306b8729df8509a4bf0cd27eac169108e08314f65fa0b325b46a76e763bb82af
+cde5e9d70623074864c8c0aad40afc8f830de2fd4e8b93a3345a35c88f692d2e
+283c8c59df3ed18c541245c7c9f7ba00758345f5627cbff123dc103439a4f5d2
+3ba60f899a3b98d588dc0c66c2997a9673dfc8b9f4e6f0399429f2825360072c
+94a6243d34fe3823b4aef14469bf111674b2bdc5e0398c965070a68b8f318a41
+5cb7f5041a22c709eae00c8b53935df8359d9630c634aae5fe6f1a61646437ca
+95c3695ae0a16a107def4bed63561a6cb80f76c02473b2b6be115e0207f65023
+45cc0e493bf31df021d406af5f19ff4da1dd540828c9d8317e11b2305e8c7e64
+e4ee8c218ecbae87ce60fc10d8969a12fc5e6a39fea432f1852bddb153c0ae63
+f9e5bebc5b9a6b36adda942d60cc371c72367e56392b6cc15e5ed9ec75f4492b
+44ee19aa379000399ae17836de290006142cd8e4cacb17791e7107385285273f
+3ab94e4e1c14c33581de6bdcff3286621ff36786f3934c4e3be9f29bdf5eded1
+6166213da32395f6f1434ff46c8e17a2786c53e187faa954ae67f3fb55ac69d8
+bb0a8b239ddb3c512efcf2dcc111d4ed3d97888ebe0df6209f2c231074d04d7a
+037fbc23df9970611cd1991ee1c6d2387adfaff24267a9ec3618079eb44c4e39
+
+Total reclaimed space: 1.943GB
+[2026-04-17 18:46:25] === Hotel Reservation ===
+[2026-04-17 18:46:25] docker compose up -d in hotelReservation
+time="2026-04-17T18:46:25-04:00" level=warning msg="/proj/microbench25-PG0/ApplePie/homecopy/DeathStarBench/hotelReservation/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+ Network hotelreservation_default  Creating
+ Network hotelreservation_default  Created
+ Container hotelreservation-jaeger-1  Creating
+ Container hotelreservation-memcached-rate-1  Creating
+ Container hotelreservation-mongodb-recommendation-1  Creating
+ Container hotelreservation-memcached-reserve-1  Creating
+ Container hotelreservation-mongodb-attractions-1  Creating
+ Container hotelreservation-consul-1  Creating
+ Container hotelreservation-mongodb-reservation-1  Creating
+ Container hotel_reserv_review_mmc  Creating
+ Container hotelreservation-mongodb-review-1  Creating
+ Container hotelreservation-mongodb-geo-1  Creating
+ Container hotelreservation-mongodb-user-1  Creating
+ Container hotelreservation-memcached-profile-1  Creating
+ Container hotelreservation-mongodb-profile-1  Creating
+ Container hotelreservation-mongodb-rate-1  Creating
+ Container hotel_reserv_review_mmc  Created
+ Container hotelreservation-memcached-profile-1  Created
+ Container hotelreservation-memcached-reserve-1  Created
+ Container hotelreservation-mongodb-user-1  Created
+ Container hotelreservation-memcached-rate-1  Created
+ Container hotelreservation-mongodb-recommendation-1  Created
+ Container hotelreservation-mongodb-geo-1  Created
+ Container hotelreservation-mongodb-reservation-1  Created
+ Container hotelreservation-mongodb-attractions-1  Created
+ Container hotelreservation-jaeger-1  Created
+ Container hotelreservation-mongodb-review-1  Created
+ Container hotelreservation-consul-1  Created
+ Container hotelreservation-user-1  Creating
+ Container hotel_reserv_attractions  Creating
+ Container hotelreservation-recommendation-1  Creating
+ Container hotelreservation-search-1  Creating
+ Container hotelreservation-geo-1  Creating
+ Container hotelreservation-reservation-1  Creating
+ Container hotelreservation-frontend-1  Creating
+ Container hotel_reserv_review  Creating
+ Container hotelreservation-mongodb-profile-1  Created
+ Container hotelreservation-profile-1  Creating
+ Container hotelreservation-mongodb-rate-1  Created
+ Container hotelreservation-rate-1  Creating
+ Container hotelreservation-rate-1  Created
+ Container hotelreservation-profile-1  Created
+ Container hotelreservation-user-1  Created
+ Container hotel_reserv_review  Created
+ Container hotelreservation-reservation-1  Created
+ Container hotel_reserv_attractions  Created
+ Container hotelreservation-search-1  Created
+ Container hotelreservation-frontend-1  Created
+ Container hotelreservation-recommendation-1  Created
+ Container hotelreservation-geo-1  Created
+ Container hotelreservation-mongodb-attractions-1  Starting
+ Container hotelreservation-memcached-profile-1  Starting
+ Container hotelreservation-mongodb-profile-1  Starting
+ Container hotelreservation-mongodb-reservation-1  Starting
+ Container hotel_reserv_review_mmc  Starting
+ Container hotelreservation-memcached-rate-1  Starting
+ Container hotelreservation-mongodb-recommendation-1  Starting
+ Container hotelreservation-mongodb-geo-1  Starting
+ Container hotelreservation-memcached-reserve-1  Starting
+ Container hotelreservation-mongodb-rate-1  Starting
+ Container hotelreservation-mongodb-user-1  Starting
+ Container hotelreservation-jaeger-1  Starting
+ Container hotelreservation-consul-1  Starting
+ Container hotelreservation-mongodb-review-1  Starting
+ Container hotelreservation-memcached-profile-1  Started
+ Container hotelreservation-mongodb-recommendation-1  Started
+ Container hotel_reserv_review_mmc  Started
+ Container hotelreservation-mongodb-attractions-1  Started
+ Container hotelreservation-mongodb-reservation-1  Started
+ Container hotelreservation-mongodb-review-1  Started
+ Container hotelreservation-mongodb-profile-1  Started
+ Container hotelreservation-memcached-rate-1  Started
+ Container hotelreservation-mongodb-geo-1  Started
+ Container hotelreservation-mongodb-rate-1  Started
+ Container hotelreservation-jaeger-1  Started
+ Container hotelreservation-consul-1  Started
+ Container hotelreservation-mongodb-user-1  Started
+ Container hotelreservation-memcached-reserve-1  Started
+ Container hotelreservation-profile-1  Starting
+ Container hotelreservation-recommendation-1  Starting
+ Container hotelreservation-reservation-1  Starting
+ Container hotelreservation-search-1  Starting
+ Container hotelreservation-geo-1  Starting
+ Container hotel_reserv_review  Starting
+ Container hotelreservation-rate-1  Starting
+ Container hotelreservation-frontend-1  Starting
+ Container hotelreservation-user-1  Starting
+ Container hotel_reserv_attractions  Starting
+ Container hotelreservation-reservation-1  Started
+ Container hotelreservation-profile-1  Started
+ Container hotelreservation-recommendation-1  Started
+ Container hotelreservation-rate-1  Started
+ Container hotel_reserv_attractions  Started
+ Container hotel_reserv_review  Started
+ Container hotelreservation-user-1  Started
+ Container hotelreservation-frontend-1  Started
+ Container hotelreservation-search-1  Started
+ Container hotelreservation-geo-1  Started
+[2026-04-17 18:47:26]   pinning compose containers to CPU(s) 2
+ab5b95d1b2ffafadab2615f7ec63c66b2a74d829cf5cd342b754aa5d68e9fd25
+1878f90eaba23f3492bd0724b156e81213f8e52969681d0096591e1a1b858fde
+d5f41d195b6755bebd715d301ef5ac6ed97345e16bcbcce38afece97b1aa7e03
+b368a22b483a1b690ec87af4a272aef89891f641a3ed6e2940ddc120fccae9c3
+b2f8b2d5ad3db171e06ef7e0991690bd17a5a84466d25d94a3efb33982e05130
+bc8154f85393cc8fe216ea6df30ceed58cf34d347ede22e0f40e08259a2eb6e8
+b815eea4989babf1cea872bf8480c39087e61c90856c259db44abe98006d121b
+71fbbeda6ec9163b59cfcbbb41f1043e2e4973f6f63b987c81a97943c3a6cf9d
+be55de86563bfbabde0192d3e5590bb56127cd2bdf72f25fb63a67dab27974ce
+fe65d01e2792933feab25b609ee9c8144b3562726806cb6d82f80186963760d6
+54fba80b419238b78eef0b5d3e896358541f06403aa66d4c234309441130e16f
+cea3ccac9f3b222c081286327b91217da89da834053a34e00c279e35ce9c25ef
+64c84aab5046502384ab6a8e90d127868c9b92b2fb97127e24369a5a4070df3c
+88475f18ed29d0bc07ffdade5b986d9faee0a62adf946197baa69d346b97d830
+b72cbfef71c58fdf5c3eb043704e229ac3bcd5ebd8535c820688e9cc11741c96
+a6c25dd47172da49d8fb854a64213f93108b6c4723245bf59e7097df3d0df7c8
+6bf70211e6736aeefd710a1570342399e633646930a104170441d5cd710d4f45
+5410c38f83b35692f380adf3be269652660ea59815d1a83df32cb59efdeab4c5
+a317eb569d0c79580755994b56758504e5cbd775c5295d6954d008f4297ba802
+25862415aa0ea4b480ca9e5945b9daf8d76005d2eaaa70fcd6618d43e1df10e1
+59c43226eae21e1bca9711b4de695ad40fd5542e1fac310b1eb66ee93d1c2198
+bdca38e039dc61e66cdc93377bb9f2600eb475e35e95cb36a85048cafdd30a55
+9b5bdda91389b83910474ebe9cb799f6234210c3986e1bf5b8316747e964bfc0
+7a62a449e2503ed881332abba1d0caaffbae08fe77a9fcc8ecd452e5f858c826
+[2026-04-17 18:47:27] hotel general_low (rate=100)

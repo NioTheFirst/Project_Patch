@@ -1,0 +1,228 @@
+================ experiment config ================
+URL=http://127.0.0.1:8080
+SN_BASE_URL=http://127.0.0.1:8080
+SCRIPT=./wrk2/scripts/social-network/mixed.lua
+THREADS=2
+CONNS=32
+RATE=7000
+
+WARMUP_S=120
+RUN_S=300
+COOLDOWN_S=10
+WARMUP_SEED=1
+RUN_SEED=1
+
+PERF_STAT_ENABLE=0
+PERF_INTERVAL_MS=0
+PERF_CPUS=2
+PERF_STAT_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/social/general_high/perf.csv
+
+PERF_OFFCPU_ENABLE=0
+PERF_OFFCPU_DATA=perf_offcpu_sn.data
+PERF_OFFCPU_REPORT=perf_offcpu_sn.txt
+PERF_OFFCPU_SCOPE=compose
+TARGET_PID=
+PERF_REPORT_ERR=perf_sn_report.err
+REPORT_HEADER_OUT=perf_offcpu_sn_header.txt
+
+PID_COLLECT_SCRIPT=./collect_sn_pids.sh
+PID_SNAPSHOT_CSV=sn_pids.csv
+PID_SNAPSHOT_TXT=sn_pids.txt
+PID_SNAPSHOT_PERF=sn_pids.perf.txt
+PID_VERIFY=1
+
+PROCSTAT_ENABLE=0
+PROCSTAT_CPU=2
+PROCSTAT_INTERVAL_MS=100
+PROCSTAT_OUT=procstat_sn.csv
+
+WRK_CPUS=18
+PIN_DOCKER_CPUSET=2,4,6,8,10,12,14,16
+COMPOSE_PROJECT=socialnetwork
+===================================================
+[2026-04-19 13:05:41] Pinning compose project 'socialnetwork' containers to CPUs: 2,4,6,8,10,12,14,16
+[2026-04-19 13:05:41]   docker update --cpuset-cpus=2,4,6,8,10,12,14,16 socialnetwork-user-timeline-service-1
+[2026-04-19 13:05:41]   docker update --cpuset-cpus=2,4,6,8,10,12,14,16 socialnetwork-social-graph-service-1
+[2026-04-19 13:05:41]   docker update --cpuset-cpus=2,4,6,8,10,12,14,16 socialnetwork-url-shorten-service-1
+[2026-04-19 13:05:41]   docker update --cpuset-cpus=2,4,6,8,10,12,14,16 socialnetwork-post-storage-service-1
+[2026-04-19 13:05:42]   docker update --cpuset-cpus=2,4,6,8,10,12,14,16 socialnetwork-user-service-1
+[2026-04-19 13:05:42]   docker update --cpuset-cpus=2,4,6,8,10,12,14,16 socialnetwork-media-service-1
+[2026-04-19 13:05:42]   docker update --cpuset-cpus=2,4,6,8,10,12,14,16 socialnetwork-nginx-thrift-1
+[2026-04-19 13:05:42]   docker update --cpuset-cpus=2,4,6,8,10,12,14,16 socialnetwork-media-frontend-1
+[2026-04-19 13:05:42]   docker update --cpuset-cpus=2,4,6,8,10,12,14,16 socialnetwork-user-mention-service-1
+[2026-04-19 13:05:42]   docker update --cpuset-cpus=2,4,6,8,10,12,14,16 socialnetwork-unique-id-service-1
+[2026-04-19 13:05:42]   docker update --cpuset-cpus=2,4,6,8,10,12,14,16 socialnetwork-home-timeline-service-1
+[2026-04-19 13:05:42]   docker update --cpuset-cpus=2,4,6,8,10,12,14,16 socialnetwork-text-service-1
+[2026-04-19 13:05:42]   docker update --cpuset-cpus=2,4,6,8,10,12,14,16 socialnetwork-compose-post-service-1
+[2026-04-19 13:05:42]   docker update --cpuset-cpus=2,4,6,8,10,12,14,16 socialnetwork-url-shorten-mongodb-1
+[2026-04-19 13:05:42]   docker update --cpuset-cpus=2,4,6,8,10,12,14,16 socialnetwork-media-mongodb-1
+[2026-04-19 13:05:42]   docker update --cpuset-cpus=2,4,6,8,10,12,14,16 socialnetwork-user-mongodb-1
+[2026-04-19 13:05:42]   docker update --cpuset-cpus=2,4,6,8,10,12,14,16 socialnetwork-social-graph-mongodb-1
+[2026-04-19 13:05:42]   docker update --cpuset-cpus=2,4,6,8,10,12,14,16 socialnetwork-media-memcached-1
+[2026-04-19 13:05:43]   docker update --cpuset-cpus=2,4,6,8,10,12,14,16 socialnetwork-post-storage-memcached-1
+[2026-04-19 13:05:43]   docker update --cpuset-cpus=2,4,6,8,10,12,14,16 socialnetwork-home-timeline-redis-1
+[2026-04-19 13:05:43]   docker update --cpuset-cpus=2,4,6,8,10,12,14,16 socialnetwork-post-storage-mongodb-1
+[2026-04-19 13:05:43]   docker update --cpuset-cpus=2,4,6,8,10,12,14,16 socialnetwork-user-timeline-mongodb-1
+[2026-04-19 13:05:43]   docker update --cpuset-cpus=2,4,6,8,10,12,14,16 socialnetwork-jaeger-agent-1
+[2026-04-19 13:05:43]   docker update --cpuset-cpus=2,4,6,8,10,12,14,16 socialnetwork-social-graph-redis-1
+[2026-04-19 13:05:43]   docker update --cpuset-cpus=2,4,6,8,10,12,14,16 socialnetwork-url-shorten-memcached-1
+[2026-04-19 13:05:43]   docker update --cpuset-cpus=2,4,6,8,10,12,14,16 socialnetwork-user-memcached-1
+[2026-04-19 13:05:43]   docker update --cpuset-cpus=2,4,6,8,10,12,14,16 socialnetwork-user-timeline-redis-1
+[2026-04-19 13:05:43] Verifying Docker cpusets for compose project 'socialnetwork'
+  socialnetwork-user-timeline-service-1: HostConfig.CpusetCpus=2,4,6,8,10,12,14,16  kernel_allowed=2,4,6,8,10,12,14,16  pid=14895
+  socialnetwork-social-graph-service-1: HostConfig.CpusetCpus=2,4,6,8,10,12,14,16  kernel_allowed=2,4,6,8,10,12,14,16  pid=14469
+  socialnetwork-url-shorten-service-1: HostConfig.CpusetCpus=2,4,6,8,10,12,14,16  kernel_allowed=2,4,6,8,10,12,14,16  pid=14659
+  socialnetwork-post-storage-service-1: HostConfig.CpusetCpus=2,4,6,8,10,12,14,16  kernel_allowed=2,4,6,8,10,12,14,16  pid=14781
+  socialnetwork-user-service-1: HostConfig.CpusetCpus=2,4,6,8,10,12,14,16  kernel_allowed=2,4,6,8,10,12,14,16  pid=14429
+  socialnetwork-media-service-1: HostConfig.CpusetCpus=2,4,6,8,10,12,14,16  kernel_allowed=2,4,6,8,10,12,14,16  pid=14795
+  socialnetwork-nginx-thrift-1: HostConfig.CpusetCpus=2,4,6,8,10,12,14,16  kernel_allowed=2,4,6,8,10,12,14,16  pid=14932
+  socialnetwork-media-frontend-1: HostConfig.CpusetCpus=2,4,6,8,10,12,14,16  kernel_allowed=2,4,6,8,10,12,14,16  pid=14387
+  socialnetwork-user-mention-service-1: HostConfig.CpusetCpus=2,4,6,8,10,12,14,16  kernel_allowed=2,4,6,8,10,12,14,16  pid=14972
+  socialnetwork-unique-id-service-1: HostConfig.CpusetCpus=2,4,6,8,10,12,14,16  kernel_allowed=2,4,6,8,10,12,14,16  pid=14710
+  socialnetwork-home-timeline-service-1: HostConfig.CpusetCpus=2,4,6,8,10,12,14,16  kernel_allowed=2,4,6,8,10,12,14,16  pid=14590
+  socialnetwork-text-service-1: HostConfig.CpusetCpus=2,4,6,8,10,12,14,16  kernel_allowed=2,4,6,8,10,12,14,16  pid=14841
+  socialnetwork-compose-post-service-1: HostConfig.CpusetCpus=2,4,6,8,10,12,14,16  kernel_allowed=2,4,6,8,10,12,14,16  pid=14548
+  socialnetwork-url-shorten-mongodb-1: HostConfig.CpusetCpus=2,4,6,8,10,12,14,16  kernel_allowed=2,4,6,8,10,12,14,16  pid=13472
+  socialnetwork-media-mongodb-1: HostConfig.CpusetCpus=2,4,6,8,10,12,14,16  kernel_allowed=2,4,6,8,10,12,14,16  pid=13401
+  socialnetwork-user-mongodb-1: HostConfig.CpusetCpus=2,4,6,8,10,12,14,16  kernel_allowed=2,4,6,8,10,12,14,16  pid=13581
+  socialnetwork-social-graph-mongodb-1: HostConfig.CpusetCpus=2,4,6,8,10,12,14,16  kernel_allowed=2,4,6,8,10,12,14,16  pid=13770
+  socialnetwork-media-memcached-1: HostConfig.CpusetCpus=2,4,6,8,10,12,14,16  kernel_allowed=2,4,6,8,10,12,14,16  pid=13629
+  socialnetwork-post-storage-memcached-1: HostConfig.CpusetCpus=2,4,6,8,10,12,14,16  kernel_allowed=2,4,6,8,10,12,14,16  pid=13206
+  socialnetwork-home-timeline-redis-1: HostConfig.CpusetCpus=2,4,6,8,10,12,14,16  kernel_allowed=2,4,6,8,10,12,14,16  pid=13676
+  socialnetwork-post-storage-mongodb-1: HostConfig.CpusetCpus=2,4,6,8,10,12,14,16  kernel_allowed=2,4,6,8,10,12,14,16  pid=13168
+  socialnetwork-user-timeline-mongodb-1: HostConfig.CpusetCpus=2,4,6,8,10,12,14,16  kernel_allowed=2,4,6,8,10,12,14,16  pid=13714
+  socialnetwork-jaeger-agent-1: HostConfig.CpusetCpus=2,4,6,8,10,12,14,16  kernel_allowed=2,4,6,8,10,12,14,16  pid=13922
+  socialnetwork-social-graph-redis-1: HostConfig.CpusetCpus=2,4,6,8,10,12,14,16  kernel_allowed=2,4,6,8,10,12,14,16  pid=13807
+  socialnetwork-url-shorten-memcached-1: HostConfig.CpusetCpus=2,4,6,8,10,12,14,16  kernel_allowed=2,4,6,8,10,12,14,16  pid=13846
+  socialnetwork-user-memcached-1: HostConfig.CpusetCpus=2,4,6,8,10,12,14,16  kernel_allowed=2,4,6,8,10,12,14,16  pid=13884
+  socialnetwork-user-timeline-redis-1: HostConfig.CpusetCpus=2,4,6,8,10,12,14,16  kernel_allowed=2,4,6,8,10,12,14,16  pid=13521
+[2026-04-19 13:05:45] == WARMUP: duration=120s seed=1 warmup=1 threads=2 conns=32 rate=7000 wrk_cpus='18' -> wrk_WARMUP.txt ==
+[2026-04-19 13:07:45] == cooldown: 10s ==
+[2026-04-19 13:07:55] == RUN: duration=300s seed=1 warmup=0 threads=2 conns=32 rate=7000 wrk_cpus='18' -> wrk_RUN.txt ==
+Running 5m test @ http://127.0.0.1:8080
+  2 threads and 32 connections
+
+  Thread calibration: mean lat.: 2394.435ms, rate sampling interval: 8445ms
+  Thread calibration: mean lat.: 2333.496ms, rate sampling interval: 8314ms
+
+-----------------------------------------------------------------------
+Test Results @ http://127.0.0.1:8080 
+  Thread Stats   Avg      Stdev     99%   +/- Stdev
+    Latency     1.23m    40.85s    2.61m    58.52%
+    Req/Sec     1.81k    43.76     1.88k    57.35%
+  Latency Distribution (HdrHistogram - Recorded Latency)
+ 50.000%    1.22m 
+ 75.000%    1.80m 
+ 90.000%    2.15m 
+ 99.000%    2.61m 
+ 99.900%    2.74m 
+ 99.990%    2.76m 
+ 99.999%    2.77m 
+100.000%    2.77m 
+
+  Detailed Percentile spectrum:
+       Value   Percentile   TotalCount 1/(1-Percentile)
+
+    4222.975     0.000000            3         1.00
+   17973.247     0.100000       104945         1.11
+   31375.359     0.200000       209753         1.25
+   45187.071     0.300000       314610         1.43
+   59080.703     0.400000       419602         1.67
+   73138.175     0.500000       524545         2.00
+   80216.063     0.550000       577009         2.22
+   87097.343     0.600000       629568         2.50
+   94109.695     0.650000       681871         2.86
+  101056.511     0.700000       734536         3.33
+  108003.327     0.750000       786497         4.00
+  111476.735     0.775000       812669         4.44
+  115146.751     0.800000       838903         5.00
+  118685.695     0.825000       865253         5.71
+  122159.103     0.850000       891440         6.67
+  125698.047     0.875000       917510         8.00
+  127467.519     0.887500       930756         8.89
+  129171.455     0.900000       943836        10.00
+  130875.391     0.912500       957025        11.43
+  132710.399     0.925000       970245        13.33
+  134479.871     0.937500       983422        16.00
+  135397.375     0.943750       989986        17.78
+  136314.879     0.950000       996746        20.00
+  137232.383     0.956250      1003262        22.86
+  138280.959     0.962500      1009710        26.67
+  140902.399     0.968750      1015832        32.00
+  143392.767     0.971875      1019289        35.56
+  145752.063     0.975000      1022491        40.00
+  147980.287     0.978125      1025831        45.71
+  150339.583     0.981250      1029014        53.33
+  152698.879     0.984375      1032227        64.00
+  153878.527     0.985938      1033925        71.11
+  155058.175     0.987500      1035564        80.00
+  156237.823     0.989062      1037210        91.43
+  157417.471     0.990625      1038841       106.67
+  158597.119     0.992188      1040546       128.00
+  159121.407     0.992969      1041235       142.22
+  159776.767     0.993750      1042080       160.00
+  160432.127     0.994531      1042985       182.86
+  160956.415     0.995313      1043687       213.33
+  161611.775     0.996094      1044629       256.00
+  161873.919     0.996484      1044989       284.44
+  162136.063     0.996875      1045381       320.00
+  162398.207     0.997266      1045757       365.71
+  162791.423     0.997656      1046232       426.67
+  163184.639     0.998047      1046617       512.00
+  163315.711     0.998242      1046746       568.89
+  163577.855     0.998437      1046956       640.00
+  163839.999     0.998633      1047259       731.43
+  163971.071     0.998828      1047393       853.33
+  164233.215     0.999023      1047671      1024.00
+  164233.215     0.999121      1047671      1137.78
+  164364.287     0.999219      1047822      1280.00
+  164495.359     0.999316      1047947      1462.86
+  164626.431     0.999414      1048063      1706.67
+  164757.503     0.999512      1048137      2048.00
+  164757.503     0.999561      1048137      2275.56
+  164888.575     0.999609      1048216      2560.00
+  165019.647     0.999658      1048265      2925.71
+  165150.719     0.999707      1048304      3413.33
+  165281.791     0.999756      1048360      4096.00
+  165281.791     0.999780      1048360      4551.11
+  165412.863     0.999805      1048395      5120.00
+  165543.935     0.999829      1048425      5851.43
+  165543.935     0.999854      1048425      6826.67
+  165806.079     0.999878      1048513      8192.00
+  165806.079     0.999890      1048513      9102.22
+  165806.079     0.999902      1048513     10240.00
+  165806.079     0.999915      1048513     11702.86
+  165806.079     0.999927      1048513     13653.33
+  165806.079     0.999939      1048513     16384.00
+  165937.151     0.999945      1048552     18204.44
+  165937.151     0.999951      1048552     20480.00
+  165937.151     0.999957      1048552     23405.71
+  165937.151     0.999963      1048552     27306.67
+  165937.151     0.999969      1048552     32768.00
+  165937.151     0.999973      1048552     36408.89
+  165937.151     0.999976      1048552     40960.00
+  166068.223     0.999979      1048572     46811.43
+  166068.223     0.999982      1048572     54613.33
+  166068.223     0.999985      1048572     65536.00
+  166068.223     0.999986      1048572     72817.78
+  166068.223     0.999988      1048572     81920.00
+  166068.223     0.999989      1048572     93622.86
+  166068.223     0.999991      1048572    109226.67
+  166068.223     0.999992      1048572    131072.00
+  166068.223     0.999993      1048572    145635.56
+  166068.223     0.999994      1048572    163840.00
+  166068.223     0.999995      1048572    187245.71
+  166068.223     0.999995      1048572    218453.33
+  166068.223     0.999996      1048572    262144.00
+  166199.295     0.999997      1048576    291271.11
+  166199.295     1.000000      1048576          inf
+#[Mean    =    73670.870, StdDeviation   =    40849.035]
+#[Max     =   166068.224, Total count    =      1048576]
+#[Buckets =           27, SubBuckets     =         2048]
+-----------------------------------------------------------------------
+  1085930 requests in 5.00m, 3.35GB read
+  Socket errors: connect 0, read 0, write 0, timeout 354
+Requests/sec:   3619.76  
+Transfer/sec:     11.42MB
+[2026-04-19 13:12:55] Done.
+[2026-04-19 13:12:55] wrk measured output: wrk_RUN.txt

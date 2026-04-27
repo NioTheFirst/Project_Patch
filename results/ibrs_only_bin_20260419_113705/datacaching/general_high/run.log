@@ -1,0 +1,37 @@
+[2026-04-20 07:21:30] Run directory: /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_high/datacaching_1776684090_67d0f016
+[2026-04-20 07:21:30] Cleaning up any existing data-caching containers...
+[2026-04-20 07:21:32] Ensuring server config directory at /users/ApplePie/dc_servers...
+[2026-04-20 07:21:32] docker_servers.txt already exists at /users/ApplePie/dc_servers/docker_servers.txt
+[2026-04-20 07:21:32] Starting data-caching server container dc-server on CPUs 0...
+1f307246bd2ba93d8b1fbf5af92762be95dc6aeddb95bb76b45cf148b71be740
+[2026-04-20 07:21:33] Server started:
+dc-server         Up Less than a second   
+[2026-04-20 07:21:33] Starting client container dc-client1 on CPUs 1...
+eb73508e195b3db05d6c9c135d80aadc1ab39249c919dc5fdfaab31162bf6e6c
+[2026-04-20 07:21:35] Starting client container dc-client2 on CPUs 2...
+0b1aedbde1ad7c479b683e61c6cf357586e2f658c9af906376e2f8727a42c7a7
+[2026-04-20 07:21:36] Clients started:
+dc-client2        Up Less than a second
+dc-client1        Up 1 second
+[2026-04-20 07:21:36] Warming server via client1 (S&W mode)...
+[2026-04-20 07:21:36] Params: S=28, D=10240, w=8
+[2026-04-20 07:34:19] Warmup completed. Warmup log: /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_high/datacaching_1776684090_67d0f016/warmup_client1.log
+[2026-04-20 07:34:19] Ensuring dataset + warmup in client2 (S&W mode)...
+[2026-04-20 07:43:06] Client2 warmup completed. Warmup log: /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_high/datacaching_1776684090_67d0f016/warmup_client2.log
+[2026-04-20 07:43:06] CloudSuite Data Caching: PERF_START_TS 1776685386.280747043
+[2026-04-20 07:43:06] Starting perf for server on CPUs 0 → /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_high/datacaching_1776684090_67d0f016/perf_cloudsuite_datacaching_server_cpus_0.csv
+[2026-04-20 07:43:06] Starting perf for client1 on CPUs 1 → /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_high/datacaching_1776684090_67d0f016/perf_cloudsuite_datacaching_client1_cpus_1.csv
+[2026-04-20 07:43:06] Starting perf for client2 on CPUs 2 → /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_high/datacaching_1776684090_67d0f016/perf_cloudsuite_datacaching_client2_cpus_2.csv
+[2026-04-20 07:43:06] Starting RPS workload on both clients for 120s...
+[2026-04-20 07:43:06] Params: S=28, g=0.8, c=200, w=8, r=80000 per client
+[2026-04-20 07:43:06] Waiting for client workloads to finish...
+[2026-04-20 07:45:06] Client workloads done.
+[2026-04-20 07:45:06] Client latency logs:
+[2026-04-20 07:45:06]   client1: /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_high/datacaching_1776684090_67d0f016/client1_rps.log
+[2026-04-20 07:45:06]   client2: /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_high/datacaching_1776684090_67d0f016/client2_rps.log
+[2026-04-20 07:45:06] Waiting for 3 perf instance(s) to finish...
+[2026-04-20 07:45:16] CloudSuite Data Caching: PERF_DONE_TS 1776685516.328930089
+[2026-04-20 07:45:16] Perf CSVs written under: /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_high/datacaching_1776684090_67d0f016
+[2026-04-20 07:45:16] Saving server logs to /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_high/datacaching_1776684090_67d0f016/server_latency.log (Memcached does not expose per-request latency; this is its stdout/stats).
+[2026-04-20 07:45:16] Run config saved to /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_high/datacaching_1776684090_67d0f016/run_config.txt
+[2026-04-20 07:45:16] Done. Per-run artifacts are in: /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_high/datacaching_1776684090_67d0f016

@@ -1,0 +1,591 @@
+== Web Serving experiment ==
+WEB_SERVER_IP=130.127.133.235
+DATABASE_SERVER_IP=127.0.0.1
+MEMCACHED_SERVER_IP=127.0.0.1
+PROTOCOL=http
+LOAD_SCALE=1
+PERF_ENABLE=0 PERF_CPUS=0-63 PERF_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/retpoline_only_bin_20260417_000754/webserving/general_low/perf.csv
+== Stopping host nginx (if any) ==
+== Clearing old containers ==
+== Low disk space (2G free < 20G required). Pruning Docker artifacts ==
+Deleted Containers:
+ee4d5ec3dd38b740fd4f7d35b2d0eeb7b3daf9d54f5e3a8cbd9d6f50d459f83a
+ce3bf742ea36d2a3492778e57645e4fa811dabeb66b0796c433768b38903b632
+422f9f6b1e4461ceddf5c08aa0f723d6bc314c1dc3180998836f8fa18e167bc6
+b4dd9aaacaafb01946e5ce77b39a97633eb1698b4eae7ae0ae2717d71165129b
+
+Total reclaimed space: 2.32GB
+Total reclaimed space: 0B
+Deleted Volumes:
+aa57bfefeecc39689b296dfb69b8f01deae4cb5614ac4def94cd7d650948d270
+d9a379147f9dc67470705b7dd691dc98dd68c1b5d37a8c0ef4ad12e34fd6d559
+fa8702d4639de99072489674957b120226be4859764aad2c37d23998e8bb2f59
+c4c37483a70486f2316bcd38e9937d7cb6050bdf58507d95453d43e7408b9e79
+672cb779eba5b8ffa9a2d63826e1eb337e61e922a07e857afede21bace8b08d9
+2cd32d8b24a1a4b40f8479c0c33716920d7509644b82b0bda3e4a3c6ec97d39f
+6ffa6ef7f342129eeb88d7cdbd8049c2006d1296d94894a89f8b4c228698d1aa
+9b1f4849629369e244f067c119924c1324c7ec27fd6157cb35663f79289c65fe
+b89055d3e7d494d231576e1953e37299cd75a0a0b036f6211fca83cf17340356
+2195a3159684f97b505a3f841b418895c7386b720ad78ccdb2e5ae6ee2f87610
+86bc90c4983a40bc24814ffa7ad407beb2d5057a2d2e4913b33fe8b52f8af2cb
+70c59e98dfa3c5713df4a27a271a21a8ad8d992b6d58aaf2f350518f46035116
+b37619566f5aa653c8d6109704461324f15bf493525e79d77c94ccf11a05bf12
+c8931204dd3f4028d2bf33549e41982a4666c1faf911c3e285ecbfd634f0616d
+e826c03710b4591378e484df1481699c9946265c186823c4143b6211c9fd3a96
+ffa67e17b84a04fc1e06ed225a8727e1732469674a6319c30526a6e294d28fb0
+28eeec262cfe4d5f48e6c6b4d33c8f0e543a68572b6d9d7fa64803f86a64d90e
+6fd669bf940b74926b9eb2f706e73885430533ff61a7a7ee221e9048573c02c7
+8552bb9d5f4be0ad8b68625e176284073b54f110ab218992538700ef65c61073
+a5b06ec65641ac9bc85c9e8872d91c6347b117638c917ca1fc5aff7e445b6067
+ae55c09ae5f8ccdc825281688d43724ea4f97b614a690c6a8f45eb70a42d92e5
+4da0b66585b4ddb2aaed25b1241c54c182bf7867113f12ae19cfa6489df66820
+b4514c64487b8e614adb7ca7bcd1180494fc6ea2b052bbe055465f6d39cf327e
+46d0e6c4a71ac75e240ae850504cc52ef485235ecd0ad6085a15787ce54a3521
+79dc264de1212aabc5c9b46376b3a50b0d096d47d76abfda00e8289962d20313
+b5b543443ce8a3c493ecf1a67bf813b28f4736d42d4f17cf40216ea3d7b7e740
+98a9e847284018c612d294e714360b9bbf6f91ac4355b951e7c0693e14a14061
+09011dcb1825e805356c36701f7c9a56770dab2b6ef5ed95027c211313e03316
+32a121c5b2b415a41ebdd37743ea2dc2ab858f4393c33a83ae1b8ca6a0d84381
+3deb4670e716cc3badec61b633391699219aec81817bcb2fbb515527c11ffc1c
+4a1dffe3889b25d5010512a087b1802be7564c7e830a564b14aa77d97687d4ce
+980a9820a51df4cc8d36ae39fda317fa087d4fbf612f6245acb4e3503dd52ac0
+ca66ffc9f8444f5f4dcdb0b22b4cfc98db1eaa3891a5fabfd007c4a8230dd9c4
+40b80bc7cb4700159dea88caabe00dab0f791c5785d4c5e21ef4f8cadc90d69d
+e2a59d3d251e4f1d3ab565720e123427dcb69bb965bba8d074556afd2a7eedb3
+a5f4ef10cc8d1205ed18f53ac652bae6de59cc31d57823ce8d76f0439bc82d67
+6db73615a602fd0582f9d47a5028f05acb0a353aa50f679fdcb8580b0c4862c0
+858d3e9882e8b253dc2680cbd9a4e27b384690098cc1f158b3597b6c3c13f46f
+5eaf891e86f431af7b093f3c12a628cee9966474d54cd419138d19248d18696d
+a83c6e9fbb4eb3613923e46afd5509985537b98746de6b4594d445df23e10372
+3873c1f02d2c00cabdc8635f9d94b804a36ed4f996d0421bf60449561e2b93c6
+2cb4dde33b7f892c70e1482f774fa0b5d22ecb97060fed0ab4435ec4fdce8454
+560ae38a30070fb2640d30b4d3230a608676bbf230093db40ab05e9bfc38c47b
+90f8230d9c713f1bc92ad53f5fa6984de6de5f643caf408c9dd09468a93eafec
+c88e996eed29bc9a2a55ff6927569de7dff358970a464c196fd5199fd0bec960
+f1005eec6c3246adde9cc99306fe628e9e74751a349960f7b3a379457490e4c9
+3744660fcee321a5295059a5a9340a4303a72283d4d39c91ad052c2dee723e24
+4dd151cae89958a6571d5620365c43dec7fadc668e67100ecf936e96997abaca
+519e87a101c0dc2e126d7eacb7b6a562e24a946713e531d6272465d0c41a7906
+62215da405f2b43a63ffc4a9ca502887b551681c656f9017a514819e6897cfa0
+b6df310f0e45f2549bb56286bc7855de381d4f48b93994b558dcfe31c4ad39fe
+e7b3bea147249356a3e5732695b28e3996671ed2cdea5b51f9613b72265fbb45
+e8d4cb60d1f05b4ff0685c21aa558c4ae805293989fbbc0870e919c5e7605742
+59cc6ec1a379ab0eaf92c0b9b45c5f1ab2f65e0729df5660b86db09831f18af8
+5ad417601f2340fb13d6375feb44bd1683485b309c163e6bbfccaf7a263d7e33
+6099f454ab0ff1554791153e67e3aaa0f7620cbafc03848dd3ff6cf20ec36301
+6d5a1c87a63ac0f6d5feab34225c12a570962138e3526319df010bd8e0132d7c
+de409718e25d7fcced1576eba80ac4bf39e9b9b17c875fa2d78cb599d6369339
+1645a244eb1d525f17a0273634a091fec49558280bd7ee5b3a5458f692ae2f04
+3e67a75dc10ee94c5d9e34e4a30c8ff6305674fdb4d08dec25e88af17797ac06
+a759f287e6eeb8d2ed0d84dfaa56093198e507c38fe5d65e5da6a49a63c15b79
+ade71ea7475ae8d69b3b3eaf9e30a74e69a4ea26b194e5cea81d886e3cc84f1d
+afcbf7dc831fd82786a599be4b090fd7c180d9576d002c2133ce3b53cf15120c
+2ce46f651382cb0a20c055caa0f3a8ce9f1fc2956f283c39a88de760a5cb7695
+7f78e056d46480da75500ed9d41e29569ae8493f937ac388239858cd74b8f740
+a80679aab10a907cc632a990a03e25243ed67773dc01091a48bf39b9ed4d6fc8
+b0a46bda9ac57eafed7ea14421228147ade58394c520d842fde903e4d60154bd
+56e21061e23fa8bd2644209e2125f1000eea9daec6be8a2249f95c3799b7de6e
+4c98db826d9271856a708e9e51fd63ea1458cf07af388f8c33ff8b23c1c5d835
+694aac49a14b52e8c6fa143ebf129644a1d7434d72965f0da0f5237e5de0f406
+7436ad8f2ef67ff0dad76be2cd7280644f05b7d00397834a0de59778decc3700
+ab55dd5fe22b3a8e5b9c55c981aac10c31074ff44279ac03fde46799ea942ada
+62abe169589b832807151aa2de22977d6f8ee4675f82a3b4f18ac930791b0f26
+6ad6696755bc9d182bde69dd2b0a4e956c1a544ba605550e7b05bdabde962c44
+1519aad63bc1b87923ff3721e12d3ed191e082f76a2c2474bdccdd5e45a89e6d
+1ce519221067a1c6e10f757eed8e17aa0e980b37a1d3601b394c7edd3bf90689
+cfc6ed502ab15a0e35a2fa999e967d424c3df116a53a2c28993ce39a181ef17f
+dc1aa2831f351f1d5803d0d3a346a39f60acf1f64214b2fad4d02acc6b5ba72a
+16cefd10db5c2441e11917ff9ee5e7492d2d320dc7dd532d34a0204b212177c4
+0e841a0f91b67bc5d2a503046365f6bb230e563d848b9c6b89a9f2cf56d24800
+1f2f1fe28cf65cf75751bf86af6a59082f76c81d9ce8e66b6d1ec72368b64aba
+dd4ab68170470cf23cc8c8c8721bea5b6681829fc79af78371df8faf263d70e6
+8d7f902a36efc9465d4134ef56850a135a3e4240b3f5fd7e5e26af4f9fffcd2e
+d277cafae049b62dfb779b25ef2b7180e0d23d46daa25e0f674d4b3aa204ccaf
+37ee48512cb3dda75d3b29f48ed6ee255b4a9fa46bd55bf0585f4eff6bc4bf5d
+5b4efc8b3b19c0c9d0868fb48c3f8bb3c3651235bde62e7b4631df6eb26b8555
+c1a5fa900323903df6871a5bd621d91f131daa2bd3792440f70dbd706c47b066
+fb093d1c35270c9226a92e328e275367f33f350e2de38dbaacfa4fc154ab9c14
+0660e71d4e2cc9d03efede94d73b14de8eb78b567a46216b4d8932313f913e8f
+3335e176521154c4ccc0cc9fab216751abcb60c6860c38a5a5ff2d0957ed9f97
+48c910a445c0fffb820ec46176dbff9dfe1aa42e7be57ac3c82a0ee3e25bfeff
+908274f3444d6918627aaf99104f090e413356400bb547f4aab9961ef0b94ab9
+1f36dc4df07b9ab66b05daa0acea0afd669c1d887ef4119a76c39de304d1fbf2
+f317697c96d5d8b7b1ffda3c8c484c3f749e523735d8476b493b23ebf208d0c3
+350c1b8a353c261f4446ca21c18cdb59bd47df73f7ed9799c9b4131f4dbb78e6
+d9f411b6fddfaa118c87024c0937632b1480354c281f968dd2df91288cbe3d30
+5092854906d83a729086050db6be8596918cdc271498be40db1f05575653e574
+73b615b2faeb55e794ff2d806ef26aed3b0d3774672f84c2b1489854f47a153e
+7a4ce7fd94b7973af949a7d0d4ea681ea75bb8e67fc8ffb7706c1ffce159a1f3
+bb9ac48f5326d89a45a5da7c7f874aa26ff472277754b14fdab4672dae5cf210
+f1cd3833921a23fb3cf96b8bf6640ba0948c973c1db84de2a5d5efa87da87cd8
+d6172bf53f29d24d32a57c11eb32f9ed5ff7222a9a459281da41dd645efb8b12
+1a9b1d2d3cb7b841b848c6ca108a15d0a04d7e44991fe4f83f4694ee2b1cc80f
+63cd0353387c59591e3a5f8f27a1c5afcff470fc671057af8c707865e5de429a
+d7bb4a59ca5f37ff0387687dcc0c4f40753a46bc210a365e0ff06dee4bad131e
+118c822b6ccb40ff88f6d05e5bae7b1b920eeb34234ebefc958c0de9d5725ed5
+2af99c4cbd460ea7bc19bd59a67b63e75cd1c4243d4f2e4622092a477536d075
+9fba8466e20236e6c11336b05aa60c133c6acb88338ae5d927f271bbf6fd8414
+4a485657068eb560785c765815392329f9c549f8e024e6897122697ac2b15df4
+08c7389e28e95598508ba36689bc953893fab2258b60cc6f71cc2e2bfaf21001
+67ff7899ca91172da0d47199dabbb3e9eb3b62512e0d5324e9ce46baa57b2054
+ef89b744a79727221649df359b2906d6ffed4718a24e5ab7ad6177873a307ea5
+b10ffc37619463977b5cd777fb0d73d4727b4307053ad8ef5ec95e7d05d329bf
+3b0a4d7598fb78f3e79e6053806c49437879261132701591ea6b95def52bf12d
+0795d3b28840d9d184867b0ec189bc822561ea45d73a67ab8ae84d3b90eccec7
+1b4a997741aec0cb5993e532a5abea4ea828df38c71153c309ff0c08dd7465be
+bb89350b807ee074592f074444ad218be9945df26b3105c99e91bd8c6b84c211
+05c85130afcb1008da209dd497045951dcadf1c6845441c2ca127353c9d41beb
+ccef81b2dab02f12728c814e9e222bd5849a4f261ed020e00e3e7e460bf101f0
+e5a3bbaec24af5bb3c85eb78ec63cbff9eecc2759a8ed0478e23d78c05b42f35
+2951d1c4c07aa5cef3c6aa5765b870fbc403965a44ed5a85c66d1f349708f097
+43891a20a9f615b62345b5f69053705e7520303c332abcbb41c77c89a180528d
+0e0f73c319bafe3b5d38b9e608a06dac33a228348f9080f9c640fd279b296672
+270f7370764e464249444002f7e6d554400e890eba9e4ba88fe8213de09c341c
+85781be85a1bd75cdbfee70a9b0913b8c7e1ae4021f93cd9b6c96a68a4396c7f
+8f3e47500dc6e463bf9487b79e7fbb4cd9b04c148a3797a60cd2d6ffb6958631
+9ce9a7867ac7461f2575ec24896e6eef103163a230e660f709cb3fa7312ec807
+a0214d7aa18f55b554a00861fcd61ac4de8fef9905f1d7d792ec1c3808949e97
+319b543468f7ae82f8b1eedcd8e087cc755b5a29261424bd42fe93bf34697e2e
+ff1bb470401140fbffe74517111e25e2fd59b4da08bc6716f140dc995ad70778
+
+Total reclaimed space: 7.37GB
+ID						RECLAIMABLE	SIZE		LAST ACCESSED
+ooref0svn43lcvmkbwwkbd9vz*              	true 		21.5MB    	5 months ago
+uctpwm6xr64vqcnk1gvfg1v1y*              	true 	376B      	5 months ago
+nc4kakqq5rhilhvnqqzjyhqxo*              	true 	0B        	5 months ago
+Total:	21.5MB
+== Disk space after prune: 10G free ==
+WARN: still only 10G free after prune; database restore may fail
+== Starting database_server ==
+== Waiting for MariaDB in database_server (may take up to 60 min) ==
+  ... db not ready yet (1/720), waiting 5s
+  ... db not ready yet (2/720), waiting 5s
+  ... db not ready yet (3/720), waiting 5s
+  ... db not ready yet (4/720), waiting 5s
+  ... db not ready yet (5/720), waiting 5s
+  ... db not ready yet (6/720), waiting 5s
+  ... db not ready yet (7/720), waiting 5s
+  ... db not ready yet (8/720), waiting 5s
+  ... db not ready yet (9/720), waiting 5s
+  ... db not ready yet (10/720), waiting 5s
+  ... db not ready yet (11/720), waiting 5s
+  ... db not ready yet (12/720), waiting 5s
+  ... db not ready yet (13/720), waiting 5s
+  ... db not ready yet (14/720), waiting 5s
+  ... db not ready yet (15/720), waiting 5s
+  ... db not ready yet (16/720), waiting 5s
+  ... db not ready yet (17/720), waiting 5s
+  ... db not ready yet (18/720), waiting 5s
+  ... db not ready yet (19/720), waiting 5s
+  ... db not ready yet (20/720), waiting 5s
+  ... db not ready yet (21/720), waiting 5s
+  ... db not ready yet (22/720), waiting 5s
+  ... db not ready yet (23/720), waiting 5s
+  ... db not ready yet (24/720), waiting 5s
+  ... db not ready yet (25/720), waiting 5s
+  ... db not ready yet (26/720), waiting 5s
+  ... db not ready yet (27/720), waiting 5s
+  ... db not ready yet (28/720), waiting 5s
+  ... db not ready yet (29/720), waiting 5s
+  ... db not ready yet (30/720), waiting 5s
+  ... db not ready yet (31/720), waiting 5s
+  ... db not ready yet (32/720), waiting 5s
+  ... db not ready yet (33/720), waiting 5s
+  ... db not ready yet (34/720), waiting 5s
+  ... db not ready yet (35/720), waiting 5s
+  ... db not ready yet (36/720), waiting 5s
+  ... db not ready yet (37/720), waiting 5s
+  ... db not ready yet (38/720), waiting 5s
+  ... db not ready yet (39/720), waiting 5s
+  ... db not ready yet (40/720), waiting 5s
+  ... db not ready yet (41/720), waiting 5s
+  ... db not ready yet (42/720), waiting 5s
+  ... db not ready yet (43/720), waiting 5s
+  ... db not ready yet (44/720), waiting 5s
+  ... db not ready yet (45/720), waiting 5s
+  ... db not ready yet (46/720), waiting 5s
+  ... db not ready yet (47/720), waiting 5s
+  ... db not ready yet (48/720), waiting 5s
+  ... db not ready yet (49/720), waiting 5s
+  ... db not ready yet (50/720), waiting 5s
+  ... db not ready yet (51/720), waiting 5s
+  ... db not ready yet (52/720), waiting 5s
+  ... db not ready yet (53/720), waiting 5s
+  ... db not ready yet (54/720), waiting 5s
+  ... db not ready yet (55/720), waiting 5s
+  ... db not ready yet (56/720), waiting 5s
+  ... db not ready yet (57/720), waiting 5s
+  ... db not ready yet (58/720), waiting 5s
+  ... db not ready yet (59/720), waiting 5s
+  ... db not ready yet (60/720), waiting 5s
+  ... db not ready yet (61/720), waiting 5s
+  ... db not ready yet (62/720), waiting 5s
+  ... db not ready yet (63/720), waiting 5s
+  ... db not ready yet (64/720), waiting 5s
+  ... db not ready yet (65/720), waiting 5s
+  ... db not ready yet (66/720), waiting 5s
+  ... db not ready yet (67/720), waiting 5s
+  ... db not ready yet (68/720), waiting 5s
+  ... db not ready yet (69/720), waiting 5s
+  ... db not ready yet (70/720), waiting 5s
+  ... db not ready yet (71/720), waiting 5s
+  ... db not ready yet (72/720), waiting 5s
+  ... db not ready yet (73/720), waiting 5s
+  ... db not ready yet (74/720), waiting 5s
+  ... db not ready yet (75/720), waiting 5s
+  ... db not ready yet (76/720), waiting 5s
+  ... db not ready yet (77/720), waiting 5s
+  ... db not ready yet (78/720), waiting 5s
+  ... db not ready yet (79/720), waiting 5s
+  ... db not ready yet (80/720), waiting 5s
+  ... db not ready yet (81/720), waiting 5s
+  ... db not ready yet (82/720), waiting 5s
+  ... db not ready yet (83/720), waiting 5s
+  ... db not ready yet (84/720), waiting 5s
+  ... db not ready yet (85/720), waiting 5s
+  ... db not ready yet (86/720), waiting 5s
+  ... db not ready yet (87/720), waiting 5s
+  ... db not ready yet (88/720), waiting 5s
+  ... db not ready yet (89/720), waiting 5s
+  ... db not ready yet (90/720), waiting 5s
+  ... db not ready yet (91/720), waiting 5s
+  ... db not ready yet (92/720), waiting 5s
+  ... db not ready yet (93/720), waiting 5s
+  ... db not ready yet (94/720), waiting 5s
+  ... db not ready yet (95/720), waiting 5s
+  ... db not ready yet (96/720), waiting 5s
+  ... db not ready yet (97/720), waiting 5s
+  ... db not ready yet (98/720), waiting 5s
+  ... db not ready yet (99/720), waiting 5s
+  ... db not ready yet (100/720), waiting 5s
+  ... db not ready yet (101/720), waiting 5s
+  ... db not ready yet (102/720), waiting 5s
+  ... db not ready yet (103/720), waiting 5s
+  ... db not ready yet (104/720), waiting 5s
+  ... db not ready yet (105/720), waiting 5s
+  ... db not ready yet (106/720), waiting 5s
+  ... db not ready yet (107/720), waiting 5s
+  ... db not ready yet (108/720), waiting 5s
+  ... db not ready yet (109/720), waiting 5s
+  ... db not ready yet (110/720), waiting 5s
+  ... db not ready yet (111/720), waiting 5s
+  ... db not ready yet (112/720), waiting 5s
+  ... db not ready yet (113/720), waiting 5s
+  ... db not ready yet (114/720), waiting 5s
+  ... db not ready yet (115/720), waiting 5s
+  ... db not ready yet (116/720), waiting 5s
+  ... db not ready yet (117/720), waiting 5s
+  ... db not ready yet (118/720), waiting 5s
+  ... db not ready yet (119/720), waiting 5s
+  ... db not ready yet (120/720), waiting 5s
+  ... db not ready yet (121/720), waiting 5s
+  ... db not ready yet (122/720), waiting 5s
+  ... db not ready yet (123/720), waiting 5s
+  ... db not ready yet (124/720), waiting 5s
+  ... db not ready yet (125/720), waiting 5s
+  ... db not ready yet (126/720), waiting 5s
+  ... db not ready yet (127/720), waiting 5s
+  ... db not ready yet (128/720), waiting 5s
+  ... db not ready yet (129/720), waiting 5s
+  ... db not ready yet (130/720), waiting 5s
+  ... db not ready yet (131/720), waiting 5s
+  ... db not ready yet (132/720), waiting 5s
+  ... db not ready yet (133/720), waiting 5s
+  ... db not ready yet (134/720), waiting 5s
+  ... db not ready yet (135/720), waiting 5s
+  ... db not ready yet (136/720), waiting 5s
+  ... db not ready yet (137/720), waiting 5s
+  ... db not ready yet (138/720), waiting 5s
+  ... db not ready yet (139/720), waiting 5s
+  ... db not ready yet (140/720), waiting 5s
+  ... db not ready yet (141/720), waiting 5s
+  ... db not ready yet (142/720), waiting 5s
+  ... db not ready yet (143/720), waiting 5s
+  ... db not ready yet (144/720), waiting 5s
+  ... db not ready yet (145/720), waiting 5s
+  ... db not ready yet (146/720), waiting 5s
+  ... db not ready yet (147/720), waiting 5s
+  ... db not ready yet (148/720), waiting 5s
+  ... db not ready yet (149/720), waiting 5s
+  ... db not ready yet (150/720), waiting 5s
+  ... db not ready yet (151/720), waiting 5s
+  ... db not ready yet (152/720), waiting 5s
+  ... db not ready yet (153/720), waiting 5s
+  ... db not ready yet (154/720), waiting 5s
+  ... db not ready yet (155/720), waiting 5s
+  ... db not ready yet (156/720), waiting 5s
+  ... db not ready yet (157/720), waiting 5s
+  ... db not ready yet (158/720), waiting 5s
+  ... db not ready yet (159/720), waiting 5s
+  ... db not ready yet (160/720), waiting 5s
+  ... db not ready yet (161/720), waiting 5s
+  ... db not ready yet (162/720), waiting 5s
+  ... db not ready yet (163/720), waiting 5s
+  ... db not ready yet (164/720), waiting 5s
+  ... db not ready yet (165/720), waiting 5s
+  ... db not ready yet (166/720), waiting 5s
+  ... db not ready yet (167/720), waiting 5s
+  ... db not ready yet (168/720), waiting 5s
+  ... db not ready yet (169/720), waiting 5s
+  ... db not ready yet (170/720), waiting 5s
+  ... db not ready yet (171/720), waiting 5s
+  ... db not ready yet (172/720), waiting 5s
+  ... db not ready yet (173/720), waiting 5s
+  ... db not ready yet (174/720), waiting 5s
+  ... db not ready yet (175/720), waiting 5s
+  ... db not ready yet (176/720), waiting 5s
+  ... db not ready yet (177/720), waiting 5s
+  ... db not ready yet (178/720), waiting 5s
+  ... db not ready yet (179/720), waiting 5s
+mysqld is alive
+== MariaDB is ready (attempt 180) ==
+== Starting memcache_server ==
+== Starting web_server (bootstrap) ==
+== Starting nginx ==
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+LISTEN 0      511          0.0.0.0:8080       0.0.0.0:*    users:(("nginx",pid=44,fd=10))
+LISTEN 0      511          0.0.0.0:80         0.0.0.0:*    users:(("nginx",pid=44,fd=8)) 
+LISTEN 0      511             [::]:80            [::]:*    users:(("nginx",pid=44,fd=9)) 
+== Waiting for HTTP 200: http://130.127.133.235:8080/ (tries=240) ==
+curl: (22) The requested URL returned error: 502
+curl: (22) The requested URL returned error: 502
+curl: (22) The requested URL returned error: 502
+curl: (22) The requested URL returned error: 502
+curl: (7) Failed to connect to 130.127.133.235 port 8080 after 0 ms: Connection refused
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+ERROR: server not ready: http://130.127.133.235:8080/

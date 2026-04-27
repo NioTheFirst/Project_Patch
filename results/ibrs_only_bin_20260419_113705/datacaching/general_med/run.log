@@ -1,0 +1,37 @@
+[2026-04-20 06:57:38] Run directory: /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_med/datacaching_1776682658_7628219d
+[2026-04-20 06:57:38] Cleaning up any existing data-caching containers...
+[2026-04-20 06:57:39] Ensuring server config directory at /users/ApplePie/dc_servers...
+[2026-04-20 06:57:39] docker_servers.txt already exists at /users/ApplePie/dc_servers/docker_servers.txt
+[2026-04-20 06:57:40] Starting data-caching server container dc-server on CPUs 0...
+d324f99030963e322fba3e802f062f9d44c791107b49a6d7d2ff94e6070ae7be
+[2026-04-20 06:57:41] Server started:
+dc-server         Up Less than a second   
+[2026-04-20 06:57:41] Starting client container dc-client1 on CPUs 1...
+f8644f41b3f19089450e6995f4f74b26af2c8d5a1fabdb90e5874510f3393c86
+[2026-04-20 06:57:42] Starting client container dc-client2 on CPUs 2...
+654fe478d89fe59aa92e661537844a135c28e14e019290a1a0a10023436fc4e8
+[2026-04-20 06:57:44] Clients started:
+dc-client2        Up Less than a second
+dc-client1        Up 1 second
+[2026-04-20 06:57:44] Warming server via client1 (S&W mode)...
+[2026-04-20 06:57:44] Params: S=28, D=10240, w=8
+[2026-04-20 07:10:30] Warmup completed. Warmup log: /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_med/datacaching_1776682658_7628219d/warmup_client1.log
+[2026-04-20 07:10:30] Ensuring dataset + warmup in client2 (S&W mode)...
+[2026-04-20 07:19:20] Client2 warmup completed. Warmup log: /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_med/datacaching_1776682658_7628219d/warmup_client2.log
+[2026-04-20 07:19:20] CloudSuite Data Caching: PERF_START_TS 1776683960.728195994
+[2026-04-20 07:19:20] Starting perf for server on CPUs 0 → /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_med/datacaching_1776682658_7628219d/perf_cloudsuite_datacaching_server_cpus_0.csv
+[2026-04-20 07:19:20] Starting perf for client1 on CPUs 1 → /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_med/datacaching_1776682658_7628219d/perf_cloudsuite_datacaching_client1_cpus_1.csv
+[2026-04-20 07:19:20] Starting perf for client2 on CPUs 2 → /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_med/datacaching_1776682658_7628219d/perf_cloudsuite_datacaching_client2_cpus_2.csv
+[2026-04-20 07:19:20] Starting RPS workload on both clients for 120s...
+[2026-04-20 07:19:20] Params: S=28, g=0.8, c=200, w=8, r=50000 per client
+[2026-04-20 07:19:20] Waiting for client workloads to finish...
+[2026-04-20 07:21:21] Client workloads done.
+[2026-04-20 07:21:21] Client latency logs:
+[2026-04-20 07:21:21]   client1: /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_med/datacaching_1776682658_7628219d/client1_rps.log
+[2026-04-20 07:21:21]   client2: /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_med/datacaching_1776682658_7628219d/client2_rps.log
+[2026-04-20 07:21:21] Waiting for 3 perf instance(s) to finish...
+[2026-04-20 07:21:30] CloudSuite Data Caching: PERF_DONE_TS 1776684090.773093866
+[2026-04-20 07:21:30] Perf CSVs written under: /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_med/datacaching_1776682658_7628219d
+[2026-04-20 07:21:30] Saving server logs to /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_med/datacaching_1776682658_7628219d/server_latency.log (Memcached does not expose per-request latency; this is its stdout/stats).
+[2026-04-20 07:21:30] Run config saved to /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_med/datacaching_1776682658_7628219d/run_config.txt
+[2026-04-20 07:21:30] Done. Per-run artifacts are in: /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_med/datacaching_1776682658_7628219d

@@ -1,0 +1,447 @@
+== Web Serving experiment ==
+WEB_SERVER_IP=130.127.133.235
+DATABASE_SERVER_IP=127.0.0.1
+MEMCACHED_SERVER_IP=127.0.0.1
+PROTOCOL=http
+LOAD_SCALE=4
+PERF_ENABLE=1 PERF_CPUS=0-63 PERF_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/retpoline_only_bin_20260417_000754/webserving/mpki/perf_mpki.csv
+== Stopping host nginx (if any) ==
+== Clearing old containers ==
+== Low disk space (10G free < 20G required). Pruning Docker artifacts ==
+Total reclaimed space: 0B
+Total reclaimed space: 0B
+Total reclaimed space: 0B
+Total:	0B
+== Disk space after prune: 10G free ==
+WARN: still only 10G free after prune; database restore may fail
+== Starting database_server ==
+== Waiting for MariaDB in database_server (may take up to 60 min) ==
+  ... db not ready yet (1/720), waiting 5s
+  ... db not ready yet (2/720), waiting 5s
+  ... db not ready yet (3/720), waiting 5s
+  ... db not ready yet (4/720), waiting 5s
+  ... db not ready yet (5/720), waiting 5s
+  ... db not ready yet (6/720), waiting 5s
+  ... db not ready yet (7/720), waiting 5s
+  ... db not ready yet (8/720), waiting 5s
+  ... db not ready yet (9/720), waiting 5s
+  ... db not ready yet (10/720), waiting 5s
+  ... db not ready yet (11/720), waiting 5s
+  ... db not ready yet (12/720), waiting 5s
+  ... db not ready yet (13/720), waiting 5s
+  ... db not ready yet (14/720), waiting 5s
+  ... db not ready yet (15/720), waiting 5s
+  ... db not ready yet (16/720), waiting 5s
+  ... db not ready yet (17/720), waiting 5s
+  ... db not ready yet (18/720), waiting 5s
+  ... db not ready yet (19/720), waiting 5s
+  ... db not ready yet (20/720), waiting 5s
+  ... db not ready yet (21/720), waiting 5s
+  ... db not ready yet (22/720), waiting 5s
+  ... db not ready yet (23/720), waiting 5s
+  ... db not ready yet (24/720), waiting 5s
+  ... db not ready yet (25/720), waiting 5s
+  ... db not ready yet (26/720), waiting 5s
+  ... db not ready yet (27/720), waiting 5s
+  ... db not ready yet (28/720), waiting 5s
+  ... db not ready yet (29/720), waiting 5s
+  ... db not ready yet (30/720), waiting 5s
+  ... db not ready yet (31/720), waiting 5s
+  ... db not ready yet (32/720), waiting 5s
+  ... db not ready yet (33/720), waiting 5s
+  ... db not ready yet (34/720), waiting 5s
+  ... db not ready yet (35/720), waiting 5s
+  ... db not ready yet (36/720), waiting 5s
+  ... db not ready yet (37/720), waiting 5s
+  ... db not ready yet (38/720), waiting 5s
+  ... db not ready yet (39/720), waiting 5s
+  ... db not ready yet (40/720), waiting 5s
+  ... db not ready yet (41/720), waiting 5s
+  ... db not ready yet (42/720), waiting 5s
+  ... db not ready yet (43/720), waiting 5s
+  ... db not ready yet (44/720), waiting 5s
+  ... db not ready yet (45/720), waiting 5s
+  ... db not ready yet (46/720), waiting 5s
+  ... db not ready yet (47/720), waiting 5s
+  ... db not ready yet (48/720), waiting 5s
+  ... db not ready yet (49/720), waiting 5s
+  ... db not ready yet (50/720), waiting 5s
+  ... db not ready yet (51/720), waiting 5s
+  ... db not ready yet (52/720), waiting 5s
+  ... db not ready yet (53/720), waiting 5s
+  ... db not ready yet (54/720), waiting 5s
+  ... db not ready yet (55/720), waiting 5s
+  ... db not ready yet (56/720), waiting 5s
+  ... db not ready yet (57/720), waiting 5s
+  ... db not ready yet (58/720), waiting 5s
+  ... db not ready yet (59/720), waiting 5s
+  ... db not ready yet (60/720), waiting 5s
+  ... db not ready yet (61/720), waiting 5s
+  ... db not ready yet (62/720), waiting 5s
+  ... db not ready yet (63/720), waiting 5s
+  ... db not ready yet (64/720), waiting 5s
+  ... db not ready yet (65/720), waiting 5s
+  ... db not ready yet (66/720), waiting 5s
+  ... db not ready yet (67/720), waiting 5s
+  ... db not ready yet (68/720), waiting 5s
+  ... db not ready yet (69/720), waiting 5s
+  ... db not ready yet (70/720), waiting 5s
+  ... db not ready yet (71/720), waiting 5s
+  ... db not ready yet (72/720), waiting 5s
+  ... db not ready yet (73/720), waiting 5s
+  ... db not ready yet (74/720), waiting 5s
+  ... db not ready yet (75/720), waiting 5s
+  ... db not ready yet (76/720), waiting 5s
+  ... db not ready yet (77/720), waiting 5s
+  ... db not ready yet (78/720), waiting 5s
+  ... db not ready yet (79/720), waiting 5s
+  ... db not ready yet (80/720), waiting 5s
+  ... db not ready yet (81/720), waiting 5s
+  ... db not ready yet (82/720), waiting 5s
+  ... db not ready yet (83/720), waiting 5s
+  ... db not ready yet (84/720), waiting 5s
+  ... db not ready yet (85/720), waiting 5s
+  ... db not ready yet (86/720), waiting 5s
+  ... db not ready yet (87/720), waiting 5s
+  ... db not ready yet (88/720), waiting 5s
+  ... db not ready yet (89/720), waiting 5s
+  ... db not ready yet (90/720), waiting 5s
+  ... db not ready yet (91/720), waiting 5s
+  ... db not ready yet (92/720), waiting 5s
+  ... db not ready yet (93/720), waiting 5s
+  ... db not ready yet (94/720), waiting 5s
+  ... db not ready yet (95/720), waiting 5s
+  ... db not ready yet (96/720), waiting 5s
+  ... db not ready yet (97/720), waiting 5s
+  ... db not ready yet (98/720), waiting 5s
+  ... db not ready yet (99/720), waiting 5s
+  ... db not ready yet (100/720), waiting 5s
+  ... db not ready yet (101/720), waiting 5s
+  ... db not ready yet (102/720), waiting 5s
+  ... db not ready yet (103/720), waiting 5s
+  ... db not ready yet (104/720), waiting 5s
+  ... db not ready yet (105/720), waiting 5s
+  ... db not ready yet (106/720), waiting 5s
+  ... db not ready yet (107/720), waiting 5s
+  ... db not ready yet (108/720), waiting 5s
+  ... db not ready yet (109/720), waiting 5s
+  ... db not ready yet (110/720), waiting 5s
+  ... db not ready yet (111/720), waiting 5s
+  ... db not ready yet (112/720), waiting 5s
+  ... db not ready yet (113/720), waiting 5s
+  ... db not ready yet (114/720), waiting 5s
+  ... db not ready yet (115/720), waiting 5s
+  ... db not ready yet (116/720), waiting 5s
+  ... db not ready yet (117/720), waiting 5s
+  ... db not ready yet (118/720), waiting 5s
+  ... db not ready yet (119/720), waiting 5s
+  ... db not ready yet (120/720), waiting 5s
+  ... db not ready yet (121/720), waiting 5s
+  ... db not ready yet (122/720), waiting 5s
+  ... db not ready yet (123/720), waiting 5s
+  ... db not ready yet (124/720), waiting 5s
+  ... db not ready yet (125/720), waiting 5s
+  ... db not ready yet (126/720), waiting 5s
+  ... db not ready yet (127/720), waiting 5s
+  ... db not ready yet (128/720), waiting 5s
+  ... db not ready yet (129/720), waiting 5s
+  ... db not ready yet (130/720), waiting 5s
+  ... db not ready yet (131/720), waiting 5s
+  ... db not ready yet (132/720), waiting 5s
+  ... db not ready yet (133/720), waiting 5s
+  ... db not ready yet (134/720), waiting 5s
+  ... db not ready yet (135/720), waiting 5s
+  ... db not ready yet (136/720), waiting 5s
+  ... db not ready yet (137/720), waiting 5s
+  ... db not ready yet (138/720), waiting 5s
+  ... db not ready yet (139/720), waiting 5s
+  ... db not ready yet (140/720), waiting 5s
+  ... db not ready yet (141/720), waiting 5s
+  ... db not ready yet (142/720), waiting 5s
+  ... db not ready yet (143/720), waiting 5s
+  ... db not ready yet (144/720), waiting 5s
+  ... db not ready yet (145/720), waiting 5s
+  ... db not ready yet (146/720), waiting 5s
+  ... db not ready yet (147/720), waiting 5s
+  ... db not ready yet (148/720), waiting 5s
+  ... db not ready yet (149/720), waiting 5s
+  ... db not ready yet (150/720), waiting 5s
+  ... db not ready yet (151/720), waiting 5s
+  ... db not ready yet (152/720), waiting 5s
+  ... db not ready yet (153/720), waiting 5s
+  ... db not ready yet (154/720), waiting 5s
+  ... db not ready yet (155/720), waiting 5s
+  ... db not ready yet (156/720), waiting 5s
+  ... db not ready yet (157/720), waiting 5s
+  ... db not ready yet (158/720), waiting 5s
+  ... db not ready yet (159/720), waiting 5s
+  ... db not ready yet (160/720), waiting 5s
+  ... db not ready yet (161/720), waiting 5s
+  ... db not ready yet (162/720), waiting 5s
+  ... db not ready yet (163/720), waiting 5s
+  ... db not ready yet (164/720), waiting 5s
+  ... db not ready yet (165/720), waiting 5s
+  ... db not ready yet (166/720), waiting 5s
+  ... db not ready yet (167/720), waiting 5s
+  ... db not ready yet (168/720), waiting 5s
+  ... db not ready yet (169/720), waiting 5s
+  ... db not ready yet (170/720), waiting 5s
+  ... db not ready yet (171/720), waiting 5s
+  ... db not ready yet (172/720), waiting 5s
+  ... db not ready yet (173/720), waiting 5s
+  ... db not ready yet (174/720), waiting 5s
+  ... db not ready yet (175/720), waiting 5s
+  ... db not ready yet (176/720), waiting 5s
+  ... db not ready yet (177/720), waiting 5s
+mysqld is alive
+== MariaDB is ready (attempt 178) ==
+== Starting memcache_server ==
+== Starting web_server (bootstrap) ==
+== Starting nginx ==
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+LISTEN 0      511          0.0.0.0:8080       0.0.0.0:*    users:(("nginx",pid=22,fd=10))
+LISTEN 0      511          0.0.0.0:80         0.0.0.0:*    users:(("nginx",pid=22,fd=8)) 
+LISTEN 0      511             [::]:80            [::]:*    users:(("nginx",pid=22,fd=9)) 
+== Waiting for HTTP 200: http://130.127.133.235:8080/ (tries=240) ==
+curl: (22) The requested URL returned error: 502
+curl: (7) Failed to connect to 130.127.133.235 port 8080 after 0 ms: Connection refused
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+ERROR: server not ready: http://130.127.133.235:8080/

@@ -1,0 +1,902 @@
+[2026-04-19 11:37:05] ======================================================
+[2026-04-19 11:37:05] Kernel: 6.13.8-ibrs_only_bin  tag: ibrs_only_bin
+[2026-04-19 11:37:05] Results: /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705
+[2026-04-19 11:37:05] TEST_MODE: 0
+[2026-04-19 11:37:05] BENCH_CPUSET: 2  SERVICE_CPUSET: 2,4,6,8,10,12,14,16  CLIENT_CPU: 18
+[2026-04-19 11:37:05] ======================================================
+Linux node0.applepie-301007.microbench25-pg0.clemson.cloudlab.us 6.13.8-ibrs_only_bin #1 SMP PREEMPT_DYNAMIC Sun Apr 19 03:32:26 EDT 2026 x86_64 x86_64 x86_64 GNU/Linux
+pti=off mds=off tsx_async_abort=off mmio_stale_data=off gather_data_sampling=off spec_store_bypass_disable=off l1tf=off itlb_multihit=off retbleed=off spectre_bhi=off spec_rstack_overflow=off spectre_v2=ibrs spectre_v2_user=off console=ttyS0,115200 BOOT_IMAGE=/boot/vmlinuz-6.13.8-ibrs_only_bin root=UUID=571337a8-0ea6-44bd-9cfc-6cb9719427c1 ro console=ttyS0,115200 emulabcnet=3c:fd:fe:55:e9:e0
+[2026-04-19 11:37:05] Sourcing DCPerf setup.sh
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Get:1 http://repos.emulab.net/emulab/ubuntu jammy InRelease [6,176 B]
+Hit:2 http://repos.emulab.net/grub-backports/ubuntu jammy InRelease
+Get:3 https://download.docker.com/linux/ubuntu jammy InRelease [48.5 kB]
+Hit:4 http://us.archive.ubuntu.com/ubuntu jammy InRelease
+Get:5 http://repos.emulab.net/emulab/ubuntu jammy/main amd64 Packages [5,466 B]
+Get:6 http://us.archive.ubuntu.com/ubuntu jammy-updates InRelease [128 kB]
+Get:7 http://us.archive.ubuntu.com/ubuntu jammy-backports InRelease [127 kB]
+Get:8 http://us.archive.ubuntu.com/ubuntu jammy-security InRelease [129 kB]
+Get:9 https://download.docker.com/linux/ubuntu jammy/stable amd64 Packages [75.1 kB]
+Get:10 http://us.archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages [3,401 kB]
+Get:11 http://us.archive.ubuntu.com/ubuntu jammy-updates/main Translation-en [517 kB]
+Get:12 http://us.archive.ubuntu.com/ubuntu jammy-updates/main amd64 c-n-f Metadata [19.6 kB]
+Get:13 http://us.archive.ubuntu.com/ubuntu jammy-updates/restricted amd64 Packages [5,693 kB]
+Get:14 http://us.archive.ubuntu.com/ubuntu jammy-updates/restricted Translation-en [1,093 kB]
+Get:15 http://us.archive.ubuntu.com/ubuntu jammy-updates/restricted amd64 c-n-f Metadata [676 B]
+Get:16 http://us.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 Packages [1,262 kB]
+Get:17 http://us.archive.ubuntu.com/ubuntu jammy-updates/universe Translation-en [316 kB]
+Get:18 http://us.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 c-n-f Metadata [30.5 kB]
+Get:19 http://us.archive.ubuntu.com/ubuntu jammy-updates/multiverse amd64 Packages [59.0 kB]
+Get:20 http://us.archive.ubuntu.com/ubuntu jammy-updates/multiverse Translation-en [13.5 kB]
+Get:21 http://us.archive.ubuntu.com/ubuntu jammy-updates/multiverse amd64 c-n-f Metadata [612 B]
+Get:22 http://us.archive.ubuntu.com/ubuntu jammy-backports/main amd64 Packages [69.4 kB]
+Get:23 http://us.archive.ubuntu.com/ubuntu jammy-backports/main amd64 c-n-f Metadata [412 B]
+Get:24 http://us.archive.ubuntu.com/ubuntu jammy-backports/universe amd64 Packages [30.6 kB]
+Get:25 http://us.archive.ubuntu.com/ubuntu jammy-backports/universe Translation-en [16.9 kB]
+Get:26 http://us.archive.ubuntu.com/ubuntu jammy-backports/universe amd64 c-n-f Metadata [676 B]
+Get:27 http://us.archive.ubuntu.com/ubuntu jammy-security/main amd64 Packages [3,137 kB]
+Get:28 http://us.archive.ubuntu.com/ubuntu jammy-security/main Translation-en [446 kB]
+Get:29 http://us.archive.ubuntu.com/ubuntu jammy-security/main amd64 c-n-f Metadata [14.1 kB]
+Get:30 http://us.archive.ubuntu.com/ubuntu jammy-security/restricted amd64 Packages [5,525 kB]
+Get:31 http://us.archive.ubuntu.com/ubuntu jammy-security/restricted Translation-en [1,063 kB]
+Get:32 http://us.archive.ubuntu.com/ubuntu jammy-security/restricted amd64 c-n-f Metadata [680 B]
+Get:33 http://us.archive.ubuntu.com/ubuntu jammy-security/universe amd64 Packages [1,025 kB]
+Get:34 http://us.archive.ubuntu.com/ubuntu jammy-security/universe Translation-en [226 kB]
+Get:35 http://us.archive.ubuntu.com/ubuntu jammy-security/universe amd64 c-n-f Metadata [22.8 kB]
+Get:36 http://us.archive.ubuntu.com/ubuntu jammy-security/multiverse amd64 Packages [51.9 kB]
+Get:37 http://us.archive.ubuntu.com/ubuntu jammy-security/multiverse Translation-en [10.6 kB]
+Get:38 http://us.archive.ubuntu.com/ubuntu jammy-security/multiverse amd64 c-n-f Metadata [388 B]
+Fetched 24.6 MB in 5s (5,110 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+259 packages can be upgraded. Run 'apt list --upgradable' to see them.
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following NEW packages will be installed:
+  numactl
+0 upgraded, 1 newly installed, 0 to remove and 259 not upgraded.
+Need to get 36.8 kB of archives.
+After this operation, 140 kB of additional disk space will be used.
+Get:1 http://us.archive.ubuntu.com/ubuntu jammy/main amd64 numactl amd64 2.0.14-3ubuntu2 [36.8 kB]
+Fetched 36.8 kB in 0s (329 kB/s)
+Selecting previously unselected package numactl.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 111981 files and directories currently installed.)
+Preparing to unpack .../numactl_2.0.14-3ubuntu2_amd64.deb ...
+Unpacking numactl (2.0.14-3ubuntu2) ...
+Setting up numactl (2.0.14-3ubuntu2) ...
+Processing triggers for man-db (2.10.2-1) ...
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  libgoogle-glog0v5
+The following NEW packages will be installed:
+  libgoogle-glog-dev libgoogle-glog0v5
+0 upgraded, 2 newly installed, 0 to remove and 259 not upgraded.
+Need to get 152 kB of archives.
+After this operation, 555 kB of additional disk space will be used.
+Do you want to continue? [Y/n] Get:1 http://us.archive.ubuntu.com/ubuntu jammy/universe amd64 libgoogle-glog0v5 amd64 0.5.0+really0.4.0-2 [60.3 kB]
+Get:2 http://us.archive.ubuntu.com/ubuntu jammy/universe amd64 libgoogle-glog-dev amd64 0.5.0+really0.4.0-2 [91.9 kB]
+Fetched 152 kB in 1s (193 kB/s)
+Selecting previously unselected package libgoogle-glog0v5.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 111995 files and directories currently installed.)
+Preparing to unpack .../libgoogle-glog0v5_0.5.0+really0.4.0-2_amd64.deb ...
+Unpacking libgoogle-glog0v5 (0.5.0+really0.4.0-2) ...
+Selecting previously unselected package libgoogle-glog-dev.
+Preparing to unpack .../libgoogle-glog-dev_0.5.0+really0.4.0-2_amd64.deb ...
+Unpacking libgoogle-glog-dev (0.5.0+really0.4.0-2) ...
+Setting up libgoogle-glog0v5 (0.5.0+really0.4.0-2) ...
+Setting up libgoogle-glog-dev (0.5.0+really0.4.0-2) ...
+Processing triggers for libc-bin (2.35-0ubuntu3.10) ...
+Collecting aiohttp
+  Downloading aiohttp-3.13.5-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (1.7 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.7/1.7 MB 4.4 MB/s eta 0:00:00
+Collecting propcache>=0.2.0
+  Downloading propcache-0.4.1-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (196 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 196.9/196.9 KB 2.8 MB/s eta 0:00:00
+Collecting yarl<2.0,>=1.17.0
+  Downloading yarl-1.23.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (102 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 102.8/102.8 KB 925.1 kB/s eta 0:00:00
+Collecting frozenlist>=1.1.1
+  Downloading frozenlist-1.8.0-cp310-cp310-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (219 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 219.5/219.5 KB 2.7 MB/s eta 0:00:00
+Collecting aiohappyeyeballs>=2.5.0
+  Downloading aiohappyeyeballs-2.6.1-py3-none-any.whl (15 kB)
+Collecting aiosignal>=1.4.0
+  Downloading aiosignal-1.4.0-py3-none-any.whl (7.5 kB)
+Collecting attrs>=17.3.0
+  Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 67.5/67.5 KB 1.3 MB/s eta 0:00:00
+Collecting multidict<7.0,>=4.5
+  Downloading multidict-6.7.1-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (243 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 243.3/243.3 KB 1.7 MB/s eta 0:00:00
+Collecting async-timeout<6.0,>=4.0
+  Downloading async_timeout-5.0.1-py3-none-any.whl (6.2 kB)
+Collecting typing-extensions>=4.2
+  Downloading typing_extensions-4.15.0-py3-none-any.whl (44 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 44.6/44.6 KB 966.5 kB/s eta 0:00:00
+Collecting idna>=2.0
+  Downloading idna-3.11-py3-none-any.whl (71 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 71.0/71.0 KB 1.3 MB/s eta 0:00:00
+Installing collected packages: typing-extensions, propcache, idna, frozenlist, attrs, async-timeout, aiohappyeyeballs, multidict, aiosignal, yarl, aiohttp
+Successfully installed aiohappyeyeballs-2.6.1 aiohttp-3.13.5 aiosignal-1.4.0 async-timeout-5.0.1 attrs-26.1.0 frozenlist-1.8.0 idna-3.11 multidict-6.7.1 propcache-0.4.1 typing-extensions-4.15.0 yarl-1.23.0
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+[2026-04-19 11:59:06] Docker preflight prune (containers + volumes)
+Deleted Containers:
+9aac60839379586ccc704bd3476b29ed57d7470badd569c51824fba838369d0a
+2e0fa7aa143fa1e1ce50be7710c2fac85a828ea1b570d049ffb2fc8c4dca6ebc
+1746b286c55c572cb6a96c84ad823cd780cb32c0f015aab0e59499dd29eb1030
+45060b45e76ff644d0647fbbf7ab6ed218b5dd2fe82411cbdec5f3273955e2bd
+b738de8a642ccf399c99d10e9cbcd991472521b746c0e33898d2e082afa5e767
+255c504f22f32a7f840e3613e6c29fabd13c28293d0880149dbdb8d2cab278f5
+7d60aeaf514fdf3b7ef0355492dbd3960e5daf49490200897fa00c1c1201690a
+054129cd91178eb96b583795e3f91c0271021f366a5a169e36cb8d51378c1061
+
+Deleted build cache objects:
+nc4kakqq5rhilhvnqqzjyhqxo
+uctpwm6xr64vqcnk1gvfg1v1y
+ooref0svn43lcvmkbwwkbd9vz
+
+Total reclaimed space: 21.5MB
+[2026-04-19 11:59:08] === Hotel Reservation ===  SERVICE_CPUSET=2,4,6,8,10,12,14,16  BENCH_CPUSET=2  CLIENT_CPU=18
+[2026-04-19 11:59:08] docker compose up -d in hotelReservation
+time="2026-04-19T11:59:09-04:00" level=warning msg="/proj/microbench25-PG0/ApplePie/homecopy/DeathStarBench/hotelReservation/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+ Container hotelreservation-mongodb-geo-1  Running
+ Container hotel_reserv_review_mmc  Running
+ Container hotelreservation-consul-1  Running
+ Container hotelreservation-mongodb-attractions-1  Running
+ Container hotelreservation-memcached-reserve-1  Running
+ Container hotelreservation-mongodb-user-1  Running
+ Container hotelreservation-memcached-profile-1  Running
+ Container hotelreservation-mongodb-recommendation-1  Running
+ Container hotelreservation-memcached-rate-1  Running
+ Container hotelreservation-mongodb-profile-1  Running
+ Container hotelreservation-jaeger-1  Running
+ Container hotelreservation-mongodb-reservation-1  Running
+ Container hotelreservation-mongodb-review-1  Running
+ Container hotelreservation-reservation-1  Creating
+ Container hotelreservation-geo-1  Creating
+ Container hotel_reserv_review  Running
+ Container hotelreservation-mongodb-rate-1  Running
+ Container hotel_reserv_attractions  Running
+ Container hotelreservation-user-1  Creating
+ Container hotelreservation-recommendation-1  Creating
+ Container hotelreservation-profile-1  Creating
+ Container hotelreservation-frontend-1  Creating
+ Container hotelreservation-search-1  Creating
+ Container hotelreservation-rate-1  Creating
+ Container hotelreservation-search-1  Created
+ Container hotelreservation-frontend-1  Created
+ Container hotelreservation-user-1  Created
+ Container hotelreservation-geo-1  Created
+ Container hotelreservation-rate-1  Created
+ Container hotelreservation-recommendation-1  Created
+ Container hotelreservation-reservation-1  Created
+ Container hotelreservation-profile-1  Created
+ Container hotelreservation-frontend-1  Starting
+ Container hotelreservation-profile-1  Starting
+ Container hotelreservation-recommendation-1  Starting
+ Container hotelreservation-user-1  Starting
+ Container hotelreservation-search-1  Starting
+ Container hotelreservation-geo-1  Starting
+ Container hotelreservation-rate-1  Starting
+ Container hotelreservation-reservation-1  Starting
+ Container hotelreservation-profile-1  Started
+ Container hotelreservation-frontend-1  Started
+ Container hotelreservation-geo-1  Started
+ Container hotelreservation-user-1  Started
+ Container hotelreservation-search-1  Started
+ Container hotelreservation-rate-1  Started
+ Container hotelreservation-reservation-1  Started
+ Container hotelreservation-recommendation-1  Started
+[2026-04-19 11:59:25]   pinning compose containers to CPU(s) 2,4,6,8,10,12,14,16
+afcb10734bdfbd8e6aadcf6fcca3daec373b40ed3113a882c59f5ee5e5d53ab9
+a115ec1525aa6750aa8d7a88d0adfcc5e1b74ede57de26435ce3f3277e3da662
+e8dfa1c658f32acdec812db48eef39923aa802df4b10cfe8d4ac3ee7f48cdbc3
+1b7c23d09d96590d3a3fff756845172d1ee3e180ec6e4c4d5baefcc164ce93e5
+a235f59facd4a83e0a2b36ddd3bdb992154ab39361508ff6479038dc49aced8c
+5d39663472b44299cb0f09e0b031c6fe811a82ffc61cd3f75276daaa1f8332a2
+dab2915bf872ce749fe834b678ca536b0b25c489da1338ee5061edc8efa936e9
+bc95b407bbdb153ecc8b685e81a241d546706ecbc75f8370fdf514954272d48c
+9037e17680900c71ed3de55ef8866b20ca4bfa7500ea48c9a5d9103b9d32de6d
+bd4fb477af4368354b67d2c5c36c7f50bdd256e6d026f1bbaae1917ca766e360
+61fc34f4bccd5d901376bc81a2ea7e5a1c466c2f7e576c87316cfb214d6b780c
+fa21fe689ff1813ac02677d7fa3e4f44c0726db9adecb14052050226e9ab9ab5
+1fa3746eb7280bacfa4d890c523f2a3e928aea9b5e4322bf113a400454b58f85
+3e07b90efdedc17aeafd061fdcb3427add26dc09c54ee38707c0c6f828ffc37d
+2f4c2f8157bcff0a67e6126779e79031318c54601ba48b6bdb16160032a9237b
+e7b581451143bd40541123316e49226d3193ef826b4f9174deb486e97289a866
+91d197ab9304cf5f4a60d713cc1016c15891ab71be35ed5c29245ab166444c8f
+ab3a067c775757b97124442c2ce152600583b47444adc6c78fd57037d82b1a4d
+7a0a276b9b1f150fd984777cf6e4dda60ab9eeddd784475019ef4feec01c7df8
+307227511fa630c7237afb4325074d5ca60e871b7165c4bdf5a9045766f7a644
+00630d825d4e1d0af6adceed7ac55e2b6eedf9b99ec278eff14958956854f1b5
+a2b84ef90e60845c553b7c80bfd003bc236056b733b6a8824fed5a35e605bcb5
+f9860aba38cbb5658428aefe8a8659e39737ec14adf16d064e034457da9c5210
+5c329f9e4957fde1d247cf43b9c49948bced804b34f1fb8ab1368fff30589cfa
+[2026-04-19 11:59:26] hotel general_low (rate=50)
+[2026-04-19 11:59:26]   → run_hotel_wrk_w_perf.sh PERF_ENABLE=0 RATE=50 WARMUP_S=120 RUN_S=300 COOLDOWN_S=10 THREADS=1 CONNS=16 WRK_CPUS=18 URL=http://127.0.0.1:5000 SCRIPT=./wrk2/scripts/hotel-reservation/mixed-workload_type_1.lua PERF_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/hotel/general_low/perf.csv PERF_TS_FILE=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/hotel/general_low/ts.txt 
+[2026-04-19 12:06:37] hotel general_med (rate=175)
+[2026-04-19 12:06:37]   → run_hotel_wrk_w_perf.sh PERF_ENABLE=0 RATE=175 WARMUP_S=120 RUN_S=300 COOLDOWN_S=10 THREADS=1 CONNS=16 WRK_CPUS=18 URL=http://127.0.0.1:5000 SCRIPT=./wrk2/scripts/hotel-reservation/mixed-workload_type_1.lua PERF_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/hotel/general_med/perf.csv PERF_TS_FILE=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/hotel/general_med/ts.txt 
+[2026-04-19 12:13:47] hotel general_high (rate=375)
+[2026-04-19 12:13:47]   → run_hotel_wrk_w_perf.sh PERF_ENABLE=0 RATE=375 WARMUP_S=120 RUN_S=300 COOLDOWN_S=10 THREADS=1 CONNS=16 WRK_CPUS=18 URL=http://127.0.0.1:5000 SCRIPT=./wrk2/scripts/hotel-reservation/mixed-workload_type_1.lua PERF_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/hotel/general_high/perf.csv PERF_TS_FILE=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/hotel/general_high/ts.txt 
+[2026-04-19 12:20:57]   re-pinning compose containers to CPU(s) 2
+afcb10734bdfbd8e6aadcf6fcca3daec373b40ed3113a882c59f5ee5e5d53ab9
+a115ec1525aa6750aa8d7a88d0adfcc5e1b74ede57de26435ce3f3277e3da662
+e8dfa1c658f32acdec812db48eef39923aa802df4b10cfe8d4ac3ee7f48cdbc3
+1b7c23d09d96590d3a3fff756845172d1ee3e180ec6e4c4d5baefcc164ce93e5
+a235f59facd4a83e0a2b36ddd3bdb992154ab39361508ff6479038dc49aced8c
+5d39663472b44299cb0f09e0b031c6fe811a82ffc61cd3f75276daaa1f8332a2
+dab2915bf872ce749fe834b678ca536b0b25c489da1338ee5061edc8efa936e9
+bc95b407bbdb153ecc8b685e81a241d546706ecbc75f8370fdf514954272d48c
+9037e17680900c71ed3de55ef8866b20ca4bfa7500ea48c9a5d9103b9d32de6d
+bd4fb477af4368354b67d2c5c36c7f50bdd256e6d026f1bbaae1917ca766e360
+61fc34f4bccd5d901376bc81a2ea7e5a1c466c2f7e576c87316cfb214d6b780c
+fa21fe689ff1813ac02677d7fa3e4f44c0726db9adecb14052050226e9ab9ab5
+1fa3746eb7280bacfa4d890c523f2a3e928aea9b5e4322bf113a400454b58f85
+3e07b90efdedc17aeafd061fdcb3427add26dc09c54ee38707c0c6f828ffc37d
+2f4c2f8157bcff0a67e6126779e79031318c54601ba48b6bdb16160032a9237b
+e7b581451143bd40541123316e49226d3193ef826b4f9174deb486e97289a866
+91d197ab9304cf5f4a60d713cc1016c15891ab71be35ed5c29245ab166444c8f
+ab3a067c775757b97124442c2ce152600583b47444adc6c78fd57037d82b1a4d
+7a0a276b9b1f150fd984777cf6e4dda60ab9eeddd784475019ef4feec01c7df8
+307227511fa630c7237afb4325074d5ca60e871b7165c4bdf5a9045766f7a644
+00630d825d4e1d0af6adceed7ac55e2b6eedf9b99ec278eff14958956854f1b5
+a2b84ef90e60845c553b7c80bfd003bc236056b733b6a8824fed5a35e605bcb5
+f9860aba38cbb5658428aefe8a8659e39737ec14adf16d064e034457da9c5210
+5c329f9e4957fde1d247cf43b9c49948bced804b34f1fb8ab1368fff30589cfa
+[2026-04-19 12:20:58] hotel mpki
+[2026-04-19 12:20:58]   → run_hotel_wrk_w_perf.sh PERF_ENABLE=1 RATE=175 WARMUP_S=120 RUN_S=300 COOLDOWN_S=10 THREADS=1 CONNS=16 PERF_CPUS=2 WRK_CPUS=18 URL=http://127.0.0.1:5000 SCRIPT=./wrk2/scripts/hotel-reservation/mixed-workload_type_1.lua PERF_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/hotel/mpki/perf_mpki.csv PERF_TS_FILE=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/hotel/mpki/ts.txt 
+[2026-04-19 12:33:13] hotel uksplit
+[2026-04-19 12:33:13]   → run_hotel_wrk_uksplit.sh RATE=175 WARMUP_S=120 RUN_S=300 COOLDOWN_S=10 THREADS=1 CONNS=16 CORES=2 WRK_CPUS=18 URL=http://127.0.0.1:5000 SCRIPT=./wrk2/scripts/hotel-reservation/mixed-workload_type_1.lua PERF_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/hotel/uksplit/perf_uksplit.csv 
+[2026-04-19 12:40:29] hotel offcpu
+[2026-04-19 12:40:29]   [off-cpu] perf record for 300s → perf_offcpu.data
+[2026-04-19 12:50:02] docker compose down in hotelReservation
+time="2026-04-19T12:50:03-04:00" level=warning msg="/proj/microbench25-PG0/ApplePie/homecopy/DeathStarBench/hotelReservation/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+ Container hotelreservation-reservation-1  Stopping
+ Container hotelreservation-rate-1  Stopping
+ Container hotelreservation-jaeger-1  Stopping
+ Container hotelreservation-profile-1  Stopping
+ Container hotelreservation-user-1  Stopping
+ Container hotelreservation-search-1  Stopping
+ Container hotelreservation-geo-1  Stopping
+ Container hotel_reserv_review  Stopping
+ Container hotelreservation-recommendation-1  Stopping
+ Container hotelreservation-frontend-1  Stopping
+ Container hotel_reserv_attractions  Stopping
+ Container hotel_reserv_attractions  Stopped
+ Container hotel_reserv_attractions  Removing
+ Container hotelreservation-profile-1  Stopped
+ Container hotelreservation-profile-1  Removing
+ Container hotelreservation-reservation-1  Stopped
+ Container hotelreservation-reservation-1  Removing
+ Container hotelreservation-profile-1  Removed
+ Container hotelreservation-memcached-profile-1  Stopping
+ Container hotelreservation-mongodb-profile-1  Stopping
+ Container hotelreservation-reservation-1  Removed
+ Container hotelreservation-memcached-reserve-1  Stopping
+ Container hotelreservation-mongodb-reservation-1  Stopping
+ Container hotel_reserv_attractions  Removed
+ Container hotelreservation-mongodb-attractions-1  Stopping
+ Container hotel_reserv_review  Stopped
+ Container hotel_reserv_review  Removing
+ Container hotel_reserv_review  Removed
+ Container hotel_reserv_review_mmc  Stopping
+ Container hotelreservation-mongodb-review-1  Stopping
+ Container hotelreservation-user-1  Stopped
+ Container hotelreservation-user-1  Removing
+ Container hotelreservation-user-1  Removed
+ Container hotelreservation-mongodb-user-1  Stopping
+ Container hotelreservation-recommendation-1  Stopped
+ Container hotelreservation-recommendation-1  Removing
+ Container hotelreservation-recommendation-1  Removed
+ Container hotelreservation-mongodb-recommendation-1  Stopping
+ Container hotelreservation-geo-1  Stopped
+ Container hotelreservation-geo-1  Removing
+ Container hotelreservation-geo-1  Removed
+ Container hotelreservation-mongodb-geo-1  Stopping
+ Container hotelreservation-search-1  Stopped
+ Container hotelreservation-search-1  Removing
+ Container hotelreservation-rate-1  Stopped
+ Container hotelreservation-rate-1  Removing
+ Container hotelreservation-search-1  Removed
+ Container hotelreservation-rate-1  Removed
+ Container hotelreservation-memcached-rate-1  Stopping
+ Container hotelreservation-mongodb-rate-1  Stopping
+ Container hotelreservation-frontend-1  Stopped
+ Container hotelreservation-frontend-1  Removing
+ Container hotelreservation-frontend-1  Removed
+ Container hotelreservation-consul-1  Stopping
+ Container hotelreservation-jaeger-1  Stopped
+ Container hotelreservation-jaeger-1  Removing
+ Container hotelreservation-memcached-reserve-1  Stopped
+ Container hotelreservation-memcached-reserve-1  Removing
+ Container hotelreservation-memcached-profile-1  Stopped
+ Container hotelreservation-memcached-profile-1  Removing
+ Container hotelreservation-jaeger-1  Removed
+ Container hotelreservation-memcached-reserve-1  Removed
+ Container hotelreservation-memcached-profile-1  Removed
+ Container hotelreservation-mongodb-reservation-1  Stopped
+ Container hotelreservation-mongodb-reservation-1  Removing
+ Container hotelreservation-mongodb-reservation-1  Removed
+ Container hotel_reserv_review_mmc  Stopped
+ Container hotel_reserv_review_mmc  Removing
+ Container hotelreservation-mongodb-profile-1  Stopped
+ Container hotelreservation-mongodb-profile-1  Removing
+ Container hotelreservation-mongodb-attractions-1  Stopped
+ Container hotelreservation-mongodb-attractions-1  Removing
+ Container hotel_reserv_review_mmc  Removed
+ Container hotelreservation-mongodb-profile-1  Removed
+ Container hotelreservation-mongodb-review-1  Stopped
+ Container hotelreservation-mongodb-review-1  Removing
+ Container hotelreservation-mongodb-attractions-1  Removed
+ Container hotelreservation-mongodb-user-1  Stopped
+ Container hotelreservation-mongodb-user-1  Removing
+ Container hotelreservation-mongodb-review-1  Removed
+ Container hotelreservation-mongodb-user-1  Removed
+ Container hotelreservation-mongodb-recommendation-1  Stopped
+ Container hotelreservation-mongodb-recommendation-1  Removing
+ Container hotelreservation-mongodb-recommendation-1  Removed
+ Container hotelreservation-mongodb-rate-1  Stopped
+ Container hotelreservation-mongodb-rate-1  Removing
+ Container hotelreservation-mongodb-geo-1  Stopped
+ Container hotelreservation-mongodb-geo-1  Removing
+ Container hotelreservation-memcached-rate-1  Stopped
+ Container hotelreservation-memcached-rate-1  Removing
+ Container hotelreservation-consul-1  Stopped
+ Container hotelreservation-consul-1  Removing
+ Container hotelreservation-mongodb-geo-1  Removed
+ Container hotelreservation-memcached-rate-1  Removed
+ Container hotelreservation-mongodb-rate-1  Removed
+ Container hotelreservation-consul-1  Removed
+ Network hotelreservation_default  Removing
+ Network hotelreservation_default  Removed
+[2026-04-19 12:50:19] === Social Network ===  SERVICE_CPUSET=2,4,6,8,10,12,14,16  BENCH_CPUSET=2  CLIENT_CPU=18
+[2026-04-19 12:50:19] docker compose up -d in socialNetwork
+time="2026-04-19T12:50:20-04:00" level=warning msg="/proj/microbench25-PG0/ApplePie/homecopy/DeathStarBench/socialNetwork/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+ Network socialnetwork_default  Creating
+ Network socialnetwork_default  Created
+ Container socialnetwork-home-timeline-redis-1  Creating
+ Container socialnetwork-post-storage-mongodb-1  Creating
+ Container socialnetwork-user-memcached-1  Creating
+ Container socialnetwork-jaeger-agent-1  Creating
+ Container socialnetwork-user-timeline-redis-1  Creating
+ Container socialnetwork-social-graph-mongodb-1  Creating
+ Container socialnetwork-social-graph-redis-1  Creating
+ Container socialnetwork-user-timeline-mongodb-1  Creating
+ Container socialnetwork-user-mongodb-1  Creating
+ Container socialnetwork-url-shorten-mongodb-1  Creating
+ Container socialnetwork-media-memcached-1  Creating
+ Container socialnetwork-url-shorten-memcached-1  Creating
+ Container socialnetwork-media-mongodb-1  Creating
+ Container socialnetwork-post-storage-memcached-1  Creating
+ Container socialnetwork-media-memcached-1  Created
+ Container socialnetwork-user-memcached-1  Created
+ Container socialnetwork-jaeger-agent-1  Created
+ Container socialnetwork-post-storage-memcached-1  Created
+ Container socialnetwork-url-shorten-memcached-1  Created
+ Container socialnetwork-compose-post-service-1  Creating
+ Container socialnetwork-nginx-thrift-1  Creating
+ Container socialnetwork-user-mention-service-1  Creating
+ Container socialnetwork-home-timeline-service-1  Creating
+ Container socialnetwork-text-service-1  Creating
+ Container socialnetwork-unique-id-service-1  Creating
+ Container socialnetwork-media-frontend-1  Creating
+ Container socialnetwork-home-timeline-redis-1  Created
+ Container socialnetwork-social-graph-redis-1  Created
+ Container socialnetwork-user-timeline-redis-1  Created
+ Container socialnetwork-media-mongodb-1  Created
+ Container socialnetwork-user-mongodb-1  Created
+ Container socialnetwork-post-storage-mongodb-1  Created
+ Container socialnetwork-media-service-1  Creating
+ Container socialnetwork-user-service-1  Creating
+ Container socialnetwork-post-storage-service-1  Creating
+ Container socialnetwork-url-shorten-mongodb-1  Created
+ Container socialnetwork-url-shorten-service-1  Creating
+ Container socialnetwork-user-timeline-mongodb-1  Created
+ Container socialnetwork-social-graph-mongodb-1  Created
+ Container socialnetwork-user-timeline-service-1  Creating
+ Container socialnetwork-social-graph-service-1  Creating
+ Container socialnetwork-home-timeline-service-1  Created
+ Container socialnetwork-text-service-1  Created
+ Container socialnetwork-user-mention-service-1  Created
+ Container socialnetwork-unique-id-service-1  Created
+ Container socialnetwork-nginx-thrift-1  Created
+ Container socialnetwork-media-frontend-1  Created
+ Container socialnetwork-compose-post-service-1  Created
+ Container socialnetwork-user-timeline-service-1  Created
+ Container socialnetwork-user-service-1  Created
+ Container socialnetwork-post-storage-service-1  Created
+ Container socialnetwork-url-shorten-service-1  Created
+ Container socialnetwork-social-graph-service-1  Created
+ Container socialnetwork-media-service-1  Created
+ Container socialnetwork-post-storage-memcached-1  Starting
+ Container socialnetwork-post-storage-mongodb-1  Starting
+ Container socialnetwork-url-shorten-memcached-1  Starting
+ Container socialnetwork-social-graph-redis-1  Starting
+ Container socialnetwork-user-mongodb-1  Starting
+ Container socialnetwork-media-memcached-1  Starting
+ Container socialnetwork-url-shorten-mongodb-1  Starting
+ Container socialnetwork-user-memcached-1  Starting
+ Container socialnetwork-media-mongodb-1  Starting
+ Container socialnetwork-social-graph-mongodb-1  Starting
+ Container socialnetwork-home-timeline-redis-1  Starting
+ Container socialnetwork-user-timeline-redis-1  Starting
+ Container socialnetwork-user-timeline-mongodb-1  Starting
+ Container socialnetwork-jaeger-agent-1  Starting
+ Container socialnetwork-post-storage-memcached-1  Started
+ Container socialnetwork-post-storage-mongodb-1  Started
+ Container socialnetwork-media-mongodb-1  Started
+ Container socialnetwork-url-shorten-mongodb-1  Started
+ Container socialnetwork-user-timeline-redis-1  Started
+ Container socialnetwork-user-mongodb-1  Started
+ Container socialnetwork-social-graph-redis-1  Started
+ Container socialnetwork-home-timeline-redis-1  Started
+ Container socialnetwork-media-memcached-1  Started
+ Container socialnetwork-url-shorten-memcached-1  Started
+ Container socialnetwork-social-graph-mongodb-1  Started
+ Container socialnetwork-user-timeline-mongodb-1  Started
+ Container socialnetwork-user-memcached-1  Started
+ Container socialnetwork-jaeger-agent-1  Started
+ Container socialnetwork-media-service-1  Starting
+ Container socialnetwork-user-mention-service-1  Starting
+ Container socialnetwork-media-frontend-1  Starting
+ Container socialnetwork-user-service-1  Starting
+ Container socialnetwork-url-shorten-service-1  Starting
+ Container socialnetwork-social-graph-service-1  Starting
+ Container socialnetwork-post-storage-service-1  Starting
+ Container socialnetwork-nginx-thrift-1  Starting
+ Container socialnetwork-text-service-1  Starting
+ Container socialnetwork-home-timeline-service-1  Starting
+ Container socialnetwork-user-timeline-service-1  Starting
+ Container socialnetwork-unique-id-service-1  Starting
+ Container socialnetwork-compose-post-service-1  Starting
+ Container socialnetwork-media-frontend-1  Started
+ Container socialnetwork-social-graph-service-1  Started
+ Container socialnetwork-user-service-1  Started
+ Container socialnetwork-compose-post-service-1  Started
+ Container socialnetwork-home-timeline-service-1  Started
+ Container socialnetwork-url-shorten-service-1  Started
+ Container socialnetwork-unique-id-service-1  Started
+ Container socialnetwork-post-storage-service-1  Started
+ Container socialnetwork-text-service-1  Started
+ Container socialnetwork-user-timeline-service-1  Started
+ Container socialnetwork-user-mention-service-1  Started
+ Container socialnetwork-media-service-1  Started
+ Container socialnetwork-nginx-thrift-1  Started
+[2026-04-19 12:50:54]   pinning compose containers to CPU(s) 2,4,6,8,10,12,14,16
+9f8d4c111e1cafdbb89ea903c01c3b5d749295d439eab6f75e5006df127bd071
+7713fcf914f39b3a1f892d279adfa95b7683e61b47b80d06a7cb19b2a9579ba7
+a966d33eebb47dd1471d0b666df9dfd67779d08da820af72b5fd00ad04d6ad75
+6828196bb6991a4c11563e2cac24a122a3a5b81f2b44af823b3b0c372b4d5392
+f8223db3f4513ecb76adc3d405a0914d60b65d42939aac7aa40d7e0cb539f09a
+965dc93785b445a3802b1f79dd16433546bfc2b0dbe0d82e83976d9ea9fde90d
+ff807454b3b1e4c1d627457ed0ddc8a3fb76f45fe293d005ac0b4ae42e478a7a
+6259359838b0d21fb59ed279713c9b644535117a9a0556ea9c7ca181582eeced
+9da78990abcb6ad7c27652ca5e93fe3c3c805cff009beaf907a4f7c2b9c51d3c
+0b9a50a473984ec74b350e41d86468a15852af20cac0f08de78373f13cb1ef3b
+72533a530afb38362b6f92ed4c96b852b4f9988cabcfdc8e2b200b137d021d36
+01956e57b2ba30e5fdfdc437f229826ac82d2135d0d082a07254a3f7764fa458
+46953f0964454fab28256a5ed14363a73adec704349b7c59d08d06b9c541cb75
+c9594499c5d0cfe64d98165c29781bc0d119a7ee5e3883597595f93ffb240d44
+f65ce3ab7b519ede6ffa92841df9d1dc167907e982ae61260d9d745965e85c43
+4bab91c83a6c7765db020ac458de8c0342bccc06d954c9d58500c88a9e6d8e48
+ad6f37e2504a62f051ff8a2493dafebec8e1239d2e80701cce09f4ce1c1f9bd8
+85f666e2253bb874c4d8c02c73e5ededfaeea679686aecd6a4f634dbccda40e6
+fe79da425abc9b90dfea7eec5ed488840b849bb414cb5ef7ebbce44e024a4931
+9d2f4dbc8ac94d577138c20fa288232fb2d41d64acd27ff3403a948987d895ce
+7dcdc63751c130d29ba59a0d580ecf8f0bb74082cbd44835850859e43cd5c42b
+578b030eec850aaf69e13933cd0edde339da2971c02535e39ee6876b5c90fea7
+b40ae2a5eace53d7d49f611713abadbd36fb298bbeb87b3efc02c30cb242eea6
+085f255ee37d43f0ab3fa54fb44214efbd574074fd5ba9028cb762c38bb89145
+6b7d1652b2922122dcb252d94da70e834d93db47ff287533bf7343fcfd9b2d9d
+2091b2cc266736bb5438f79ad7801254ee4e11ebed2e9d9c3b784fd6f2eba2ab
+c83c9d9d3dd550d7a2dc8b37582774bbb336619dd8e716bcb97d6e3a928cd5d4
+[2026-04-19 12:51:14] social general_low (rate=1500)
+[2026-04-19 12:51:14]   → run_sn_wrk_offcpu_and_stat.sh PERF_STAT_ENABLE=0 PERF_OFFCPU_ENABLE=0 RATE=1500 WARMUP_S=120 RUN_S=300 COOLDOWN_S=10 THREADS=2 CONNS=32 URL=http://127.0.0.1:8080 SN_BASE_URL=http://127.0.0.1:8080 PERF_CPUS=2 WRK_CPUS=18 PIN_DOCKER_CPUSET=2,4,6,8,10,12,14,16 PERF_STAT_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/social/general_low/perf.csv 
+[2026-04-19 12:58:28] social general_med (rate=4000)
+[2026-04-19 12:58:28]   → run_sn_wrk_offcpu_and_stat.sh PERF_STAT_ENABLE=0 PERF_OFFCPU_ENABLE=0 RATE=4000 WARMUP_S=120 RUN_S=300 COOLDOWN_S=10 THREADS=2 CONNS=32 URL=http://127.0.0.1:8080 SN_BASE_URL=http://127.0.0.1:8080 PERF_CPUS=2 WRK_CPUS=18 PIN_DOCKER_CPUSET=2,4,6,8,10,12,14,16 PERF_STAT_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/social/general_med/perf.csv 
+[2026-04-19 13:05:41] social general_high (rate=7000)
+[2026-04-19 13:05:41]   → run_sn_wrk_offcpu_and_stat.sh PERF_STAT_ENABLE=0 PERF_OFFCPU_ENABLE=0 RATE=7000 WARMUP_S=120 RUN_S=300 COOLDOWN_S=10 THREADS=2 CONNS=32 URL=http://127.0.0.1:8080 SN_BASE_URL=http://127.0.0.1:8080 PERF_CPUS=2 WRK_CPUS=18 PIN_DOCKER_CPUSET=2,4,6,8,10,12,14,16 PERF_STAT_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/social/general_high/perf.csv 
+[2026-04-19 13:12:55] social mpki
+[2026-04-19 13:12:55]   → run_sn_wrk_offcpu_and_stat.sh PERF_STAT_ENABLE=1 PERF_OFFCPU_ENABLE=0 RATE=4000 WARMUP_S=120 RUN_S=300 COOLDOWN_S=10 THREADS=2 CONNS=32 URL=http://127.0.0.1:8080 SN_BASE_URL=http://127.0.0.1:8080 PERF_CPUS=2 WRK_CPUS=18 PIN_DOCKER_CPUSET=2 PERF_STAT_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/social/mpki/perf_mpki.csv PERF_TS_FILE=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/social/mpki/ts.txt 
+[2026-04-19 13:22:35] social uksplit
+[2026-04-19 13:22:35]   → run_social_uksplit.sh RATE=4000 WARMUP_S=120 RUN_S=300 COOLDOWN_S=10 THREADS=2 CONNS=32 CORES=2 WRK_CPUS=18 PIN_DOCKER_CPUSET=2 SN_BASE_URL=http://127.0.0.1:8080 PERF_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/social/uksplit/perf_uksplit.csv 
+[2026-04-19 13:29:50] social offcpu
+[2026-04-19 13:29:50]   → run_sn_wrk_offcpu_and_stat.sh PERF_STAT_ENABLE=0 PERF_OFFCPU_ENABLE=1 PERF_OFFCPU_SCOPE=compose RATE=4000 WARMUP_S=120 RUN_S=300 COOLDOWN_S=10 THREADS=2 CONNS=32 URL=http://127.0.0.1:8080 SN_BASE_URL=http://127.0.0.1:8080 WRK_CPUS=18 PIN_DOCKER_CPUSET=2 PERF_OFFCPU_DATA=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/social/offcpu/perf_offcpu.data PERF_OFFCPU_REPORT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/social/offcpu/perf_offcpu.txt 
+[2026-04-19 13:37:20] docker compose down in socialNetwork
+time="2026-04-19T13:37:20-04:00" level=warning msg="/proj/microbench25-PG0/ApplePie/homecopy/DeathStarBench/socialNetwork/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+ Container socialnetwork-media-service-1  Stopping
+ Container socialnetwork-media-memcached-1  Stopping
+ Container socialnetwork-unique-id-service-1  Stopping
+ Container socialnetwork-user-memcached-1  Stopping
+ Container socialnetwork-home-timeline-redis-1  Stopping
+ Container socialnetwork-compose-post-service-1  Stopping
+ Container socialnetwork-url-shorten-memcached-1  Stopping
+ Container socialnetwork-user-mention-service-1  Stopping
+ Container socialnetwork-user-timeline-redis-1  Stopping
+ Container socialnetwork-url-shorten-service-1  Stopping
+ Container socialnetwork-media-frontend-1  Stopping
+ Container socialnetwork-post-storage-service-1  Stopping
+ Container socialnetwork-home-timeline-service-1  Stopping
+ Container socialnetwork-text-service-1  Stopping
+ Container socialnetwork-user-service-1  Stopping
+ Container socialnetwork-nginx-thrift-1  Stopping
+ Container socialnetwork-social-graph-service-1  Stopping
+ Container socialnetwork-social-graph-redis-1  Stopping
+ Container socialnetwork-user-timeline-service-1  Stopping
+ Container socialnetwork-post-storage-memcached-1  Stopping
+ Container socialnetwork-post-storage-memcached-1  Stopped
+ Container socialnetwork-post-storage-memcached-1  Removing
+ Container socialnetwork-url-shorten-memcached-1  Stopped
+ Container socialnetwork-url-shorten-memcached-1  Removing
+ Container socialnetwork-media-frontend-1  Stopped
+ Container socialnetwork-media-frontend-1  Removing
+ Container socialnetwork-url-shorten-memcached-1  Removed
+ Container socialnetwork-post-storage-memcached-1  Removed
+ Container socialnetwork-media-frontend-1  Removed
+ Container socialnetwork-social-graph-redis-1  Stopped
+ Container socialnetwork-social-graph-redis-1  Removing
+ Container socialnetwork-social-graph-redis-1  Removed
+ Container socialnetwork-home-timeline-redis-1  Stopped
+ Container socialnetwork-home-timeline-redis-1  Removing
+ Container socialnetwork-user-memcached-1  Stopped
+ Container socialnetwork-user-memcached-1  Removing
+ Container socialnetwork-media-memcached-1  Stopped
+ Container socialnetwork-media-memcached-1  Removing
+ Container socialnetwork-user-timeline-redis-1  Stopped
+ Container socialnetwork-user-timeline-redis-1  Removing
+ Container socialnetwork-user-memcached-1  Removed
+ Container socialnetwork-home-timeline-redis-1  Removed
+ Container socialnetwork-media-memcached-1  Removed
+ Container socialnetwork-user-timeline-redis-1  Removed
+ Container socialnetwork-media-service-1  Stopped
+ Container socialnetwork-media-service-1  Removing
+ Container socialnetwork-url-shorten-service-1  Stopped
+ Container socialnetwork-url-shorten-service-1  Removing
+ Container socialnetwork-media-service-1  Removed
+ Container socialnetwork-url-shorten-service-1  Removed
+ Container socialnetwork-media-mongodb-1  Stopping
+ Container socialnetwork-url-shorten-mongodb-1  Stopping
+ Container socialnetwork-home-timeline-service-1  Stopped
+ Container socialnetwork-home-timeline-service-1  Removing
+ Container socialnetwork-unique-id-service-1  Stopped
+ Container socialnetwork-unique-id-service-1  Removing
+ Container socialnetwork-home-timeline-service-1  Removed
+ Container socialnetwork-unique-id-service-1  Removed
+ Container socialnetwork-user-mention-service-1  Stopped
+ Container socialnetwork-user-mention-service-1  Removing
+ Container socialnetwork-social-graph-service-1  Stopped
+ Container socialnetwork-social-graph-service-1  Removing
+ Container socialnetwork-user-mention-service-1  Removed
+ Container socialnetwork-social-graph-service-1  Removed
+ Container socialnetwork-social-graph-mongodb-1  Stopping
+ Container socialnetwork-post-storage-service-1  Stopped
+ Container socialnetwork-post-storage-service-1  Removing
+ Container socialnetwork-post-storage-service-1  Removed
+ Container socialnetwork-post-storage-mongodb-1  Stopping
+ Container socialnetwork-text-service-1  Stopped
+ Container socialnetwork-text-service-1  Removing
+ Container socialnetwork-text-service-1  Removed
+ Container socialnetwork-compose-post-service-1  Stopped
+ Container socialnetwork-compose-post-service-1  Removing
+ Container socialnetwork-compose-post-service-1  Removed
+ Container socialnetwork-user-timeline-service-1  Stopped
+ Container socialnetwork-user-timeline-service-1  Removing
+ Container socialnetwork-user-service-1  Stopped
+ Container socialnetwork-user-service-1  Removing
+ Container socialnetwork-user-timeline-service-1  Removed
+ Container socialnetwork-user-timeline-mongodb-1  Stopping
+ Container socialnetwork-nginx-thrift-1  Stopped
+ Container socialnetwork-nginx-thrift-1  Removing
+ Container socialnetwork-user-service-1  Removed
+ Container socialnetwork-user-mongodb-1  Stopping
+ Container socialnetwork-nginx-thrift-1  Removed
+ Container socialnetwork-jaeger-agent-1  Stopping
+ Container socialnetwork-media-mongodb-1  Stopped
+ Container socialnetwork-media-mongodb-1  Removing
+ Container socialnetwork-url-shorten-mongodb-1  Stopped
+ Container socialnetwork-url-shorten-mongodb-1  Removing
+ Container socialnetwork-social-graph-mongodb-1  Stopped
+ Container socialnetwork-social-graph-mongodb-1  Removing
+ Container socialnetwork-media-mongodb-1  Removed
+ Container socialnetwork-url-shorten-mongodb-1  Removed
+ Container socialnetwork-social-graph-mongodb-1  Removed
+ Container socialnetwork-post-storage-mongodb-1  Stopped
+ Container socialnetwork-post-storage-mongodb-1  Removing
+ Container socialnetwork-post-storage-mongodb-1  Removed
+ Container socialnetwork-jaeger-agent-1  Stopped
+ Container socialnetwork-jaeger-agent-1  Removing
+ Container socialnetwork-user-timeline-mongodb-1  Stopped
+ Container socialnetwork-user-timeline-mongodb-1  Removing
+ Container socialnetwork-user-mongodb-1  Stopped
+ Container socialnetwork-user-mongodb-1  Removing
+ Container socialnetwork-jaeger-agent-1  Removed
+ Container socialnetwork-user-timeline-mongodb-1  Removed
+ Container socialnetwork-user-mongodb-1  Removed
+ Network socialnetwork_default  Removing
+ Network socialnetwork_default  Removed
+[2026-04-19 13:37:44] === TaoBench ===  SERVICE_CPUSET=2,4,6,8,10,12,14,16  BENCH_CPUSET=2
+[2026-04-19 13:37:46] tao general_low
+[2026-04-19 14:08:26] tao general_med
+[2026-04-19 14:39:03] tao general_high
+[2026-04-19 15:09:43] tao mpki
+[2026-04-19 15:09:43]   → run_tao_with_perf_offcpu.sh PERF_STAT_ENABLE=1 PERF_OFFCPU_ENABLE=0 PERF_CPUS=2 RUN_CPUSET=2 BENCH_INPUT_JSON={"clients_per_thread":200,"warmup_time":1200,"memsize":64,"test_time":600,"stats_interval":10,"timeout_buffer":35} TOTAL_S=1862 PERF_STAT_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/tao/mpki/perf_mpki.csv PERF_TS_FILE=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/tao/mpki/ts.txt BENCH_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/tao/mpki/bench.txt 
+[2026-04-19 15:40:45] tao uksplit
+[2026-04-19 15:40:45]   → run_tao_with_uksplit.sh CORES=2 RUN_CPUSET=2 BENCH_INPUT_JSON={"clients_per_thread":200,"warmup_time":1200,"memsize":64,"test_time":600,"stats_interval":10,"timeout_buffer":35} TOTAL_S=1862 PERF_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/tao/uksplit/perf_uksplit.csv PERF_TS_FILE=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/tao/uksplit/ts.txt BENCH_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/tao/uksplit/bench.txt 
+[2026-04-19 16:11:47] tao offcpu
+[2026-04-19 16:11:47]   → run_tao_with_perf_offcpu.sh PERF_STAT_ENABLE=0 PERF_OFFCPU_ENABLE=1 PERF_OFFCPU_SCOPE=system RUN_CPUSET=2,4,6,8,10,12,14,16 BENCH_INPUT_JSON={"clients_per_thread":200,"warmup_time":1200,"memsize":64,"test_time":600,"stats_interval":10,"timeout_buffer":35} TOTAL_S=1862 PERF_OFFCPU_DATA=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/tao/offcpu/perf_offcpu.data PERF_OFFCPU_REPORT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/tao/offcpu/perf_offcpu.txt BENCH_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/tao/offcpu/bench.txt 
+[2026-04-19 18:44:01] === MediaWiki ===  SERVICE_CPUSET=2,4,6,8,10,12,14,16  BENCH_CPUSET=2
+[2026-04-19 18:44:01] wiki general_low (-i {"client_threads":3})
+[2026-04-19 18:59:07] wiki general_med (-i {"client_threads":7})
+[2026-04-19 19:14:09] wiki general_high (-i {"client_threads":16})
+[2026-04-19 19:29:13] wiki mpki
+[2026-04-19 19:29:13]   → run_wiki_with_perf_offcpu.sh PERF_STAT_ENABLE=1 PERF_OFFCPU_ENABLE=0 TOTAL_S=690 PERF_CPUS=2 RUN_CPUSET=2 EXTRA_ARGS=-i {"client_threads":7} PERF_STAT_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/wiki/mpki/perf_mpki.csv PERF_TS_FILE=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/wiki/mpki/ts.txt BENCH_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/wiki/mpki/bench.txt 
+[2026-04-19 19:46:47] wiki uksplit
+[2026-04-19 19:46:47]   → run_wiki_with_uksplit.sh CORES=2 RUN_CPUSET=2 TOTAL_S=690 EXTRA_ARGS=-i {"client_threads":7} PERF_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/wiki/uksplit/perf_uksplit.csv 
+[2026-04-19 20:04:20] wiki offcpu
+[2026-04-19 20:04:20]   → run_wiki_with_perf_offcpu.sh PERF_STAT_ENABLE=0 PERF_OFFCPU_ENABLE=1 PERF_OFFCPU_SCOPE=system RUN_CPUSET=2,4,6,8,10,12,14,16 TOTAL_S=690 EXTRA_ARGS=-i {"client_threads":7} PERF_OFFCPU_DATA=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/wiki/offcpu/perf_offcpu.data PERF_OFFCPU_REPORT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/wiki/offcpu/perf_offcpu.txt BENCH_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/wiki/offcpu/bench.txt 
+[2026-04-19 21:50:46] === CloudSuite Web Serving ===  BENCH_CPUSET=2  (no CPU pinning)
+[2026-04-19 21:50:46] Removing any leftover webserving containers before prune
+Error response from daemon: No such container: web_server
+Error response from daemon: No such container: faban_client
+Error response from daemon: No such container: database_server
+Error response from daemon: No such container: memcache_server
+[2026-04-19 21:50:46] Docker aggressive prune before webserving (images + containers + volumes)
+Deleted Volumes:
+76bf919f146f893c8afa10d29cc526bf8503023918dbdc3404b8e588740cc17e
+64bd2b42bcb57eb060e578a6c0f80fcae6d9aeed4cded45cc6832af4b25b3512
+c207d863adb65bf93bfff4f4e2e06a775e174ddb6c8185e8cf3a02888f8bc237
+17842a7d8cf38eccb34d13f9261bcec6e8aa35a099f1cbcc98da72f375eba426
+d0c20aa18846d8eddb05823556a262d7bd36c8815366e0c1860297eaaf9d0230
+aa57bfefeecc39689b296dfb69b8f01deae4cb5614ac4def94cd7d650948d270
+b0d8a384b15ae04008fa9f84c318e5b1a21814ede41d48fb28b6e83ee026a9bb
+f89df2ce657ae5dc22edb5c30e65980ecbbb2c851051d7ca14e63ee441b96bac
+7d0d12901c0d3f5a0f0cf688a238451edc3518375a0ffa232b7b9bb3306e0856
+4dd151cae89958a6571d5620365c43dec7fadc668e67100ecf936e96997abaca
+afcbf7dc831fd82786a599be4b090fd7c180d9576d002c2133ce3b53cf15120c
+b0a46bda9ac57eafed7ea14421228147ade58394c520d842fde903e4d60154bd
+f317697c96d5d8b7b1ffda3c8c484c3f749e523735d8476b493b23ebf208d0c3
+71386623b3de160e08baa74d39815b894dc655836e63073bd6920e07bc1e722a
+118c822b6ccb40ff88f6d05e5bae7b1b920eeb34234ebefc958c0de9d5725ed5
+7f78e056d46480da75500ed9d41e29569ae8493f937ac388239858cd74b8f740
+a759f287e6eeb8d2ed0d84dfaa56093198e507c38fe5d65e5da6a49a63c15b79
+9aacfdd4d3f23dd94dcdead176ff4a07dbc5bfbf02973e9562289b2e00e09efb
+497568f31fd1425643608bdfc9489f1db32a39dd078d44d6b8ebf0cbc62ac176
+f0295645c65a2f85cdda428d3277498236f1c2d1c2dee4e3f0104b971a1c33b5
+350c1b8a353c261f4446ca21c18cdb59bd47df73f7ed9799c9b4131f4dbb78e6
+1b3a4267c3e59edb3886f402d2e6b06cceaf4dfb8107ae39a46a13b155dff872
+8dfd49f540da9884b54e61d71fd3ede45d29fc752cbd0bba207af459a7fefef3
+f69409cc416b1bb8309eb1c5e9a1302a245bd45fda69f5d5c99aa0039d562cf0
+dc98a546585d3dc2c4e0203bf008d1b2432de410945a497d782d7ce5edf04bb1
+de409718e25d7fcced1576eba80ac4bf39e9b9b17c875fa2d78cb599d6369339
+
+Deleted Images:
+untagged: yg397/media-frontend:xenial
+untagged: yg397/media-frontend@sha256:272049995f2929435b91da34f20fc16216a7f974d1b8f9afa0ccbb529f1a9840
+deleted: sha256:07c94a4ce3dfb36027bdf7c69b97150868f8e36b92691485552f00b6d3495c20
+deleted: sha256:813119123d10ef3575ec31cba6be942683becec439e45893c14659ce3a825e13
+deleted: sha256:f83de22d6a7a118fcfff31d4d711fcc160e8af088ed06561433fffa0d44688ab
+deleted: sha256:264cfced1dca90df1fe68f7359828dcdbaaeeee20786f3a267f1ea2fcd22a0ab
+deleted: sha256:96e0be96e6d737725720191b09b4e790b11b98883c0a5e1a275b325363bb8762
+deleted: sha256:2c7b4f74f62ff2f356dcf5401b4b1ca3e23e8e924eb54004bf2afafeb936648f
+deleted: sha256:6658ed832a8df1a3a473784bdf3c86ff5f92afa0dc2102eedb923dc4079dffd0
+deleted: sha256:e3e8d19c386b71e509c42be12c070b541038958209af850e97dfd068fc06a3a7
+deleted: sha256:479fa3c649ef40ba88c3ff090b963dca3189ad1b77d9d734f8cd4d9079ea3990
+deleted: sha256:bd78a203e965358e5e95b20c5fa4b3e3599d1cbc58d00522324e233e7cbf8554
+deleted: sha256:f5aad241af819c313bd6f5fbfeaae096f0fc977c0806fc9b1464d2260adacd22
+deleted: sha256:7c82a79e7c32df5cd4d9f9ec8da86396c06e6dcfa99d5e991c2e98b8e804e8d0
+deleted: sha256:8823818c474862932702f8a920abea43b2560ddceb910d145be9ba0eb149a643
+untagged: memcached:latest
+untagged: memcached@sha256:efcc20d68834babe25ee1036c5513d0d4fffd39aa761d4f4bc651ddaee1a90c3
+deleted: sha256:d2ebce0923097e2ebc228b419829228444709a8f2168920008cde8f0aacd5f50
+deleted: sha256:a151a9125d51ac7f896ab16b0b49653660fed84a4902c66385ab3279e0a35c02
+deleted: sha256:c6eb7156bce33e22d20818469c089966b18ab65664e53d56f7f2b82c344ad622
+deleted: sha256:44a9fd527140f2a5ad951553c71cfd9ce6196a517c69be693fbce26221bd9456
+deleted: sha256:1e81a710639c6ccc31edcf16a91b15a35a06724b067ed04c3678042665a93483
+deleted: sha256:98b6abe1d24a2c69e580f7f1187f8da56b7aa658349b4831061be5e4e7bd01c2
+deleted: sha256:1d46119d249f7719e1820e24a311aa7c453f166f714969cffe89504678eaa447
+untagged: redis:latest
+untagged: redis@sha256:f0957bcaa75fd58a9a1847c1f07caf370579196259d69ac07f2e27b5b389b021
+deleted: sha256:3bd8c109f88b7b1e08a2ff38f73bf82aff24185247513244d06a1eef26921ad7
+deleted: sha256:ae6a35cecb854b886d37f0e33748c25b085c4956aa30e854d6beccdbf0d4f510
+deleted: sha256:a6e4e328038ac7312bd25aeb82759f8e138188cb05613c6bb4ff95e959d9eaf6
+deleted: sha256:07458ba8d18d3718bcf2a64a9d1e4001af24e88fe949686e7d0be0748a31d1ed
+deleted: sha256:83a8c87e3f0af7721cddac44ae86a80a86e78dc37126162ea76fc779bbce825f
+deleted: sha256:e9162a81448ec38288f92a7999b5c38791ecb9d2febb6465c5b9d1aed33f4fc7
+deleted: sha256:87e5263e0c67f9831ca841d995245212f6bc10bf731d04e27c92ef6195a46c90
+deleted: sha256:aca83606673032726b42f8e1396ceb979c32bfb26b602732baf699053e46b33e
+untagged: hotel_reserv_attractions_single_node:latest
+deleted: sha256:2d240cf6aa5a38131a29154c53a9d28f3305279cf538d3b6f3190449a781de1d
+untagged: defreitas/dns-proxy-server:latest
+untagged: defreitas/dns-proxy-server@sha256:c4193ef76bc07f5eb12950dd168d3f3e4878f04f97f12cb39d5aa799b8d6082e
+deleted: sha256:547d7db839355b3f369bffb8d10c77ec224c199719059d5c8df4280361dfbd8a
+deleted: sha256:b46e8f3f6cac7db555ed229a005c097781b78f7ac30e5baebb1627b12fd675b5
+deleted: sha256:d49aa32740df50022cfd73d85cc13bfaf289845714c79886c0daaba3baa6f10f
+deleted: sha256:1287fbecdfcce6ee8cf2436e5b9e9d86a4648db2d91080377d499737f1b307f3
+untagged: yg397/openresty-thrift:xenial
+untagged: yg397/openresty-thrift@sha256:6c295fda3c2f6b941d85ebf16421bafac0dcf72450c96f53a2d031b29d8c81ef
+deleted: sha256:71414b07488e5c9bd7cd3bf0f30bbe8536a3d80f757ed586bd044d4500885a58
+deleted: sha256:0371b1bfd2eba5988b02e6d01a68268f53cc59b499e11c92a0cc46ebbdacdda3
+deleted: sha256:01860396879a2453dfa510645fc680ac5b828395e47fc699a6d03629e9dfba80
+deleted: sha256:5035131ae62633f40d86b7042be4a4fbec8ceb9bf2e86216a18b645f4b66d5e1
+deleted: sha256:ca9b9f0759c12f6bd7b0e71e2baab0d900c54df3e9c0c594a683edd5a721fde5
+deleted: sha256:654eba4e35bd1ff4f78cdd9fd492f4efca0ec3f04cc76645dca9bbd9397b8725
+deleted: sha256:4c3ab6e8c83d774e7aba6e0ccf3964ea86037202b691c8c056ae8a43be8b6729
+deleted: sha256:7ab1d5cc2f8290a5edd292d004b9e88b2d94d71a6ec0899c43e07bae227c7928
+deleted: sha256:7646a44544611975b2ce96ec9b822d84202c9bc1fdc7976f55fc156045fb96b4
+deleted: sha256:2870095ef3b969fa0cfdfd7245f68f24e8ab1dd27cb41d305be1d4318f51a7b5
+deleted: sha256:88506c02a5a247c7ab96e4732968fc171ef9a99c44cc2d31e717a81ac294a824
+deleted: sha256:b8d6781b2914e44c86b1f158105f220044db7a1e9daf4f55f366dcd888003513
+deleted: sha256:b317b787bb952652819917ee6a67b6c3ce01487798e8f0523608a5903a1420ff
+deleted: sha256:e7623e01200a173d013d81f141cf2210c13657cecb61bf0718409174da3d483c
+deleted: sha256:f577d0e0bf7011714547f1ea1e3536cad7d8575a4a6357fae65b7e8a42914889
+untagged: mongo:4.4.6
+untagged: mongo@sha256:6efa052039903e731e4a5550c68a13c4869ddc93742c716332883fd9c77eb79b
+deleted: sha256:61ea24dc52c6396df1a77f7e1a00c1019b4dd7873228f1916de40628677e8824
+deleted: sha256:d15f19a1c02bc207931e16bc7b1eea7e6fa8b3455b97baa9b644cdd0810eb0d9
+deleted: sha256:3eb55acaa76ab743fef1e51751ffadb309833bc14ba8f797a99f6cb8053a470d
+deleted: sha256:8a12f2aa23bd64f99b0c85fdf892559efec71cb8e3f9413cdd1ee9b7538d7620
+deleted: sha256:8af39b762ba05b5e27e50b2ea833b15222ca13dc4fcb49db1ef75c17f160ab2a
+deleted: sha256:681411fe07a6756775291433d433106ea249f4a7fe843fcbc764b1d314de0fce
+deleted: sha256:410101431e8ceb9d83396c898cd06a01956cc05e9fb850da6239aa367b432f1a
+deleted: sha256:1003a8d51d08121d9f5878d38e2017afc81e934cc435b02e6e8fcf755070ada9
+deleted: sha256:6268c0171db866453faff20b5ed263bb0355eb02dbc4aa7591f50280c484274c
+deleted: sha256:04e7cd90709321f7df0acc2128629778e6905b0be1c26110ae546283aadb3ab1
+deleted: sha256:878dab86cf0f5ad62033738e93d064580c63a6a2140badccddc8e7bddd45fd94
+untagged: hello-world:latest
+untagged: hello-world@sha256:6dc565aa630927052111f823c303948cf83670a3903ffa3849f1488ab517f891
+deleted: sha256:1b44b5a3e06a9aae883e7bf25e45c100be0bb81a0e01b32de604f3ac44711634
+deleted: sha256:53d204b3dc5ddbc129df4ce71996b8168711e211274c785de5e0d4eb68ec3851
+untagged: hotel_reserv_review_single_node:latest
+deleted: sha256:db7158a98c79da382a0353f117324a0151978e8f1b634d341f5b956a175368c2
+untagged: deathstarbench/social-network-microservices:latest
+untagged: deathstarbench/social-network-microservices@sha256:a845266e98ce15d204ee7b98d41a2a95820af525013ce70f14104f5b9b5e92b6
+deleted: sha256:f0c209ccea2026eed1f675c626f073f8a800d2e257928698cdac874405858e7d
+deleted: sha256:56049da576b203e7435d612df75ce243613578e774be027740d97691143ebae2
+deleted: sha256:1067f3a6614756c83e0d62f6938113dc44ec48eae7bebd4ae741b93dc9648efa
+deleted: sha256:bb8598d2bc5c1952f8839aa6cfb60d615d71d9927e7cc61ce682a8c04e441b0f
+deleted: sha256:e0101724dc1ab5e499ce2b66c154c13798fc288c50df0af149032d9d1c15f5aa
+deleted: sha256:0214f4b057d78b44fd12702828152f67c0ce115f9346acc63acdf997cab7e7c8
+deleted: sha256:1b9d0485372c5562fa614d5b35766f6c442539bcee9825a6e90d1158c3299a61
+deleted: sha256:3c0f34be6eb98057c607b9080237cce0be0b86f52d51ba620dc018a3d421baea
+deleted: sha256:be96a3f634de79f523f07c7e4e0216c28af45eb5776e7a6238a2392f71e01069
+untagged: mongo:5.0
+untagged: mongo@sha256:54bcd8da3ea5eec561b68c605046c55c6b304387dc4c2bf5b3a5f5064fbb7495
+deleted: sha256:beb911888cf2ce29dacbed625afe591a50d9d6bb05a1beff90412255ce50f02e
+deleted: sha256:538a826d49b69f735f06821fe0fc682b126e928fdedcf234625d0c013c48e9d5
+deleted: sha256:eef160166f6f66b6821689e3ee20174acea21525b970bd14cfae1963b8ea262d
+deleted: sha256:e46deb2fc4b3bdc486242bf2a3fb22e4e4091453816211b40cb23925a09ab43d
+deleted: sha256:19e90aa0ffeaab5dc39779d884871c5e34e516301e23e8dfc1742e101d7943f5
+deleted: sha256:c3f2b745848d606e5e65b245102f19b1e41fae8f1ccd5b5d4486a6bb8d298048
+deleted: sha256:550972ba84b0b396f00ff85dfad78c81994ddd179e2e0af30acb041e2d94de40
+deleted: sha256:4a894640ad92e3d4c4c4dd5d74ade54eb6c4d72ad4a89ed34fce5f9e95612ed2
+deleted: sha256:fffe76c64ef2dee2d80a8bb3ad13d65d596d04a45510b1956a976a69215dae92
+untagged: hashicorp/consul:latest
+untagged: hashicorp/consul@sha256:6126c30072690cb3173a450ff5bde120c3a01e11c9dccab83b1b2314d4c828bd
+deleted: sha256:a716e65af8e39163381b32541d1b10b1a22223ec75053600aa297b9a8170c14f
+deleted: sha256:0a43686ea20914a60dcb44b88177959cb0d7fe96b5fec37ee7a9d182db317a75
+deleted: sha256:f72dadcc1080fd708faa460303c0a289f100c7b357e8390fc0306c22d15da6ec
+deleted: sha256:e4f5edb3aa8597758c2dcdd0bcaf5450351a723d3148028dd3ee704337f6d685
+deleted: sha256:040afba3ad46fb413e22a8c2bb9f46ef3afa30955ae2051c32641fba30072c71
+deleted: sha256:3e824f9deea94d2afc362bf978946212832c4c436d99b7199d95a5d3bcdeaedf
+deleted: sha256:ae1c0075764db239cf2b1b7a8deab2d7132a728d2c60bbc9796e3f230d924a2d
+deleted: sha256:68c00c9107badcb239d56c1d8325fc8d42555f3a0a2892a7f79d366863cce94b
+deleted: sha256:c8edf05f2b096044f73d066ddb02203943bd48498506f2588d0323a6df8ec8ec
+untagged: deathstarbench/hotel-reservation:latest
+untagged: deathstarbench/hotel-reservation@sha256:488d8980c81eeae337d089185f2dd2643dec589809e102c2abf65a4d6e9bb436
+deleted: sha256:8fd81eadfba6225761c6346c6f4bd815d79b0fe5ce5da79e0807cb0ece6e4d6b
+deleted: sha256:cee99695b2e4b013ed7759ed4ddbe5b4ad6ddbe266c9aad93a819ace26b1158c
+deleted: sha256:e8f0ec1c7ce7cc2ca88aabd7c59bd0a10054e6ecc30e88da00b0b9efa55b316d
+deleted: sha256:ad83b55f4680dc0b36b5fd01864557fc2758d8ede209e0b881629211045cbc11
+deleted: sha256:39988d329d71a4ab58a66271ab316ef1eb05f72efd0c031f7872a565271de685
+deleted: sha256:9d2cfb2f17f22e0fab21eafe37905a9725121600e793b68976a6e8bcb17e9f19
+deleted: sha256:df7bd31d178730d72d1dc8ef46b657847af7cfd32d2dcf9229fa88aaa73939e0
+deleted: sha256:ba3841b53988d22492bda68d8da8e4f8c18feb138c136a4642f862fd06e3e113
+deleted: sha256:e859c1e4a21a76a7687fa7eb3570fe8eb164949410fac60aa1761af5944d4a8f
+deleted: sha256:0c0d7e3f62920cd35702b22b0ad3c9a29a5e16e1bb2b2a3dea37ed48cc28ed15
+deleted: sha256:d25daa56295fd73ec427b3b1f3913d7cabf0e05b4e8ec56e52b65731a39d9708
+deleted: sha256:3cefe117ac307bf66ef4e9b1e448f2f57ef292782c3eb97787b9448f8a249204
+deleted: sha256:80026062e5fa08e5199164268b29095914e35f79ca5330cdc46a37ca6f0fca2f
+deleted: sha256:b425c336a7b3a5409a42518cbb2a03dbe8447a00e957a3647b859d1927fcf9a7
+deleted: sha256:49d33250276611eb61bbba949a7fa3347b37801850ab53e45f6a50bda96d9de4
+deleted: sha256:5cff59a827422ee4fcd718a7562b4b520774cb677a3cb0fb80b102e1ec03fcd6
+deleted: sha256:71cf5ba159e324f4eafb2f78e6ddfbc7a2e13b29dd0a587dfa969811c853c4ac
+deleted: sha256:3a97c049545848105c8dfd57306959314072bdad91280b3d1e1179eab234a222
+deleted: sha256:8468a74e50b90b87dd6135a957c2ce4cdf1479a25bd09a7d8331bb3500362c70
+deleted: sha256:19e9966de433cb7d5a6ef7efe747bd145811912d86211599a9c6ceae0f36d1be
+deleted: sha256:5d64de483bf527bb00d0d2749f8b2b2b21c101e32e6a6be715b7f6c8eae5496b
+untagged: jaegertracing/all-in-one:latest
+untagged: jaegertracing/all-in-one@sha256:c87fc1d9b22766284168abb2ac57ac2160dfc26484e4f965ff2dcc6b849b263a
+deleted: sha256:3e0fe5990183701de280ae85311dd90fa5e44dde32d8e94b63f12422faa18982
+deleted: sha256:785733c56bcc1acbe817f848908454091c7b3aff96b7cd7acfad35c6c5bf4d1e
+deleted: sha256:63f11361c5e02bd99d599099f55a475bd9db412282481861f5ba0ed81ee66b07
+deleted: sha256:49c1cb19a119d87879a3a707461ea2f52f8bef7acd142690b5dde3a3ca16338d
+deleted: sha256:af833544e166baf222d2e4b9ae84d14e7491f6ab55b02e16d73ecc87597fd4ae
+deleted: sha256:418dccb7d85a63a6aa574439840f7a6fa6fd2321b3e2394568a317735e867d35
+untagged: yg397/media-microservices:latest
+untagged: yg397/media-microservices@sha256:deab297966f0b27475cb124b8afe0c7c653990c19254d538e3cfe7696836fddd
+deleted: sha256:ea97386bd97154e9e1884e7a009156e24ee78abe1f4014b5dc72cf50bc9c93d1
+deleted: sha256:5e1f425e15f0f787952e95e5a536de38a108c943bf5dbad0cdf3ab2575fcf105
+deleted: sha256:4aeeb96698ba14aa8f0f978791040b7e56e04a968b0098322198058317e9522d
+deleted: sha256:7e9552b27c43d692efebdab32017344f636fba279de67ba8f2bdd271c0dc6e0b
+deleted: sha256:fa1c67932526eb0c71c57ed7571418e25a56946c04c2529380bfa66c87a08deb
+deleted: sha256:59a6856f439d187f3ce3381d0a6b0816db99cc3d8468bcf8c9d1c39d2071dcff
+deleted: sha256:82997a16a0d57ac7d8b416c0d83f5841193b6a56a7844b486ab6324730867fe0
+deleted: sha256:5c6983f277f26021b5e38501fdf06fa29f7158a93641f3f10aedbdc9869121d0
+deleted: sha256:aa54c2bc12290df2851a94b8834cae75e4627219d2b423d4d3db8b0a497e79a2
+
+Deleted build cache objects:
+b4on1qkrs2q3ueuznkdnxplpz
+g04ysesb4v70uggnrf5a03txx
+w8721lwg7d6o44dsmfhk2evxy
+zjjjvluzszr1f7h447fy3vp9y
+ziezcizjg01qx8tv5wgnq4tt7
+ys9ng1je3i3de24de4hvinzfq
+8z4sx9blgmds0aqfhjpykuovc
+wognxmsb6w3x58qf0uy8nh72j
+195l69i3pqh2eswussu759k3l
+8fcpy9ios4ei3ipyvotf97v0x
+mbjk32wj7x74u62z2rgffoqx4
+sfwqq93d616sc11kp9wpomvcb
+kqqp5wivt94dhqds9372xyvbq
+eb1vktaj821f3jylxgfece829
+i2hljq085c4q0zkh92f1vw4lr
+t2zudgzt9pw7idn0swwk59wjs
+i4bo5qk249n80n6pwse1y0p6y
+3bmiql1jverprtgud8blxd5qz
+30klmjnz93n3mcwqm77x0cng9
+sbmgbrie8s3qdwzljltjusko8
+
+Total reclaimed space: 8.247GB
+[2026-04-19 21:51:11] webserving general_low (LOAD_SCALE=1)
+[2026-04-19 21:51:11]   → run_webserving_w_perf2.sh PERF_ENABLE=0 LOAD_SCALE=1 WARMUP_RAMP_UP_S=120 WARMUP_STEADY_S=180 WARMUP_RAMP_DOWN_S=10 MEASURE_RAMP_UP_S=120 MEASURE_STEADY_S=600 MEASURE_RAMP_DOWN_S=10 KILL_PORT_11211=1 PERF_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/webserving/general_low/perf.csv PERF_TS_FILE=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/webserving/general_low/ts.txt 
+[2026-04-19 23:54:31] webserving general_med (LOAD_SCALE=4)
+[2026-04-19 23:54:31]   → run_webserving_w_perf2.sh PERF_ENABLE=0 LOAD_SCALE=4 WARMUP_RAMP_UP_S=120 WARMUP_STEADY_S=180 WARMUP_RAMP_DOWN_S=10 MEASURE_RAMP_UP_S=120 MEASURE_STEADY_S=600 MEASURE_RAMP_DOWN_S=10 KILL_PORT_11211=1 PERF_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/webserving/general_med/perf.csv PERF_TS_FILE=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/webserving/general_med/ts.txt 
+[2026-04-20 01:57:26] webserving general_high (LOAD_SCALE=8)
+[2026-04-20 01:57:26]   → run_webserving_w_perf2.sh PERF_ENABLE=0 LOAD_SCALE=8 WARMUP_RAMP_UP_S=120 WARMUP_STEADY_S=180 WARMUP_RAMP_DOWN_S=10 MEASURE_RAMP_UP_S=120 MEASURE_STEADY_S=600 MEASURE_RAMP_DOWN_S=10 KILL_PORT_11211=1 PERF_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/webserving/general_high/perf.csv PERF_TS_FILE=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/webserving/general_high/ts.txt 
+[2026-04-20 04:00:16] webserving mpki
+[2026-04-20 04:00:16]   → run_webserving_w_perf2.sh PERF_ENABLE=1 LOAD_SCALE=4 WARMUP_RAMP_UP_S=120 WARMUP_STEADY_S=180 WARMUP_RAMP_DOWN_S=10 MEASURE_RAMP_UP_S=120 MEASURE_STEADY_S=600 MEASURE_RAMP_DOWN_S=10 KILL_PORT_11211=1 PERF_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/webserving/mpki/perf_mpki.csv PERF_TS_FILE=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/webserving/mpki/ts.txt 
+[2026-04-20 06:03:08] webserving uksplit
+[2026-04-20 06:03:08]   → run_webserving_uksplit.sh LOAD_SCALE=4 WARMUP_RAMP_UP_S=120 WARMUP_STEADY_S=180 WARMUP_RAMP_DOWN_S=10 MEASURE_RAMP_UP_S=120 MEASURE_STEADY_S=600 MEASURE_RAMP_DOWN_S=10 KILL_PORT_11211=1 PERF_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/webserving/uksplit/perf_uksplit.csv PERF_TS_FILE=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/webserving/uksplit/ts.txt 
+[2026-04-20 06:18:32] webserving offcpu
+[2026-04-20 06:18:32]   → run_webserving_offcpu.sh LOAD_SCALE=4 WARMUP_RAMP_UP_S=120 WARMUP_STEADY_S=180 WARMUP_RAMP_DOWN_S=10 MEASURE_RAMP_UP_S=120 MEASURE_STEADY_S=600 MEASURE_RAMP_DOWN_S=10 KILL_PORT_11211=1 OFFCPU_DATA=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/webserving/offcpu/perf_offcpu.data OFFCPU_TXT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/webserving/offcpu/perf_offcpu.txt 
+[2026-04-20 06:33:57] SKIP webserving
+[2026-04-20 06:33:57] === CloudSuite Data Caching ===  BENCH_CPUSET=2  (no CPU pinning)
+[2026-04-20 06:33:57] datacaching general_low (RPS=20000)
+[2026-04-20 06:33:57]   → run_cloudsuite_sim_logs.sh RPS_PER_CLIENT=20000 RUN_SECS=120 RUN_BASE_DIR=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_low KILL_PORT_11211=1 
+[2026-04-20 06:57:38] datacaching general_med (RPS=50000)
+[2026-04-20 06:57:38]   → run_cloudsuite_sim_logs.sh RPS_PER_CLIENT=50000 RUN_SECS=120 RUN_BASE_DIR=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_med KILL_PORT_11211=1 
+[2026-04-20 07:21:30] datacaching general_high (RPS=80000)
+[2026-04-20 07:21:30]   → run_cloudsuite_sim_logs.sh RPS_PER_CLIENT=80000 RUN_SECS=120 RUN_BASE_DIR=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_high KILL_PORT_11211=1 
+[2026-04-20 07:45:16] datacaching uksplit
+[2026-04-20 07:45:16]   → run_datacaching_uksplit.sh RPS_PER_CLIENT=50000 RUN_SECS=120 RUN_BASE_DIR=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/uksplit KILL_PORT_11211=1 
+[2026-04-20 08:08:42] datacaching offcpu
+[2026-04-20 08:08:42]   → run_datacaching_offcpu.sh RPS_PER_CLIENT=50000 RUN_SECS=120 RUN_BASE_DIR=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/offcpu KILL_PORT_11211=1 
+[2026-04-20 08:34:35] === CloudSuite Data Serving (Cassandra + YCSB) ===  BENCH_CPUSET=2  (no CPU pinning)
+[2026-04-20 08:34:35] dataserving general_low (TARGET_RPS=5000)
+[2026-04-20 08:34:35]   → run_dataserving_w_perf.sh TARGET_RPS=5000 RUN_SECS=60 RECORD_COUNT=10000000 PERF_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/dataserving/general_low/perf_mpki.csv PERF_TS_FILE=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/dataserving/general_low/ts.txt 
+[2026-04-20 08:35:36] dataserving general_med (TARGET_RPS=20000)
+[2026-04-20 08:35:36]   → run_dataserving_w_perf.sh TARGET_RPS=20000 RUN_SECS=60 RECORD_COUNT=10000000 PERF_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/dataserving/general_med/perf_mpki.csv PERF_TS_FILE=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/dataserving/general_med/ts.txt 
+[2026-04-20 08:35:40] dataserving general_high (TARGET_RPS=50000)
+[2026-04-20 08:35:40]   → run_dataserving_w_perf.sh TARGET_RPS=50000 RUN_SECS=60 RECORD_COUNT=10000000 PERF_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/dataserving/general_high/perf_mpki.csv PERF_TS_FILE=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/dataserving/general_high/ts.txt 
+[2026-04-20 08:35:44] dataserving uksplit
+[2026-04-20 08:35:44]   → run_dataserving_uksplit.sh TARGET_RPS=20000 RUN_SECS=60 RECORD_COUNT=10000000 PERF_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/dataserving/uksplit/perf_uksplit.csv PERF_TS_FILE=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/dataserving/uksplit/ts.txt 
+[2026-04-20 08:35:47] dataserving offcpu
+[2026-04-20 08:35:47]   → run_dataserving_offcpu.sh TARGET_RPS=20000 RUN_SECS=60 RECORD_COUNT=10000000 OFFCPU_DATA=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/dataserving/offcpu/perf_offcpu.data OFFCPU_TXT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/dataserving/offcpu/perf_offcpu.txt 
+[2026-04-20 08:35:51] SKIP dataserving
+[2026-04-20 08:35:51] ======================================================
+[2026-04-20 08:35:51] All benchmarks for ibrs_only_bin complete.
+[2026-04-20 08:35:51] ======================================================
+[2026-04-20 08:35:51] Rebooting to next kernel: retibrs_bin
+[2026-04-20 08:35:51]   grub-reboot: Advanced options for Ubuntu>Ubuntu, with Linux 6.13.8-retibrs_bin

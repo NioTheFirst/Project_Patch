@@ -1,0 +1,506 @@
+[2026-04-17 09:48:51] ======================================================
+[2026-04-17 09:48:51] Kernel: 6.13.8-vuln_bin  tag: UNKNOWN_6.13.8-vuln_bin
+[2026-04-17 09:48:51] Results: /proj/microbench25-PG0/ApplePie/homecopy/results/UNKNOWN_6.13.8-vuln_bin_20260417_094851
+[2026-04-17 09:48:51] TEST_MODE: 0
+[2026-04-17 09:48:51] ======================================================
+Linux node0.applepie-298064.microbench25-pg0.clemson.cloudlab.us 6.13.8-vuln_bin #1 SMP PREEMPT_DYNAMIC Mon Apr  6 11:07:27 EDT 2026 x86_64 x86_64 x86_64 GNU/Linux
+pti=off mds=off tsx_async_abort=off mmio_stale_data=off gather_data_sampling=off spec_store_bypass_disable=off l1tf=off itlb_multihit=off spectre_v2_user=off retbleed=off console=ttyS0,115200 spectre_v2=off nospectre_v1 BOOT_IMAGE=/boot/vmlinuz-6.13.8-vuln_bin root=UUID=571337a8-0ea6-44bd-9cfc-6cb9719427c1 ro console=ttyS0,115200 emulabcnet=3c:fd:fe:55:e9:e0
+[2026-04-17 09:48:51] Sourcing DCPerf setup.sh
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Hit:1 http://repos.emulab.net/emulab/ubuntu jammy InRelease
+Hit:2 http://repos.emulab.net/grub-backports/ubuntu jammy InRelease
+Get:3 https://download.docker.com/linux/ubuntu jammy InRelease [48.5 kB]
+Hit:4 http://us.archive.ubuntu.com/ubuntu jammy InRelease
+Get:5 http://us.archive.ubuntu.com/ubuntu jammy-updates InRelease [128 kB]
+Get:6 http://us.archive.ubuntu.com/ubuntu jammy-backports InRelease [127 kB]
+Get:7 http://us.archive.ubuntu.com/ubuntu jammy-security InRelease [129 kB]
+Get:8 https://download.docker.com/linux/ubuntu jammy/stable amd64 Packages [75.1 kB]
+Get:9 http://us.archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages [3,402 kB]
+Get:10 http://us.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 Packages [1,262 kB]
+Fetched 5,172 kB in 2s (3,086 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+237 packages can be upgraded. Run 'apt list --upgradable' to see them.
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Reading package lists...
+Building dependency tree...
+Reading state information...
+numactl is already the newest version (2.0.14-3ubuntu2).
+0 upgraded, 0 newly installed, 0 to remove and 237 not upgraded.
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Reading package lists...
+Building dependency tree...
+Reading state information...
+libgoogle-glog-dev is already the newest version (0.5.0+really0.4.0-2).
+0 upgraded, 0 newly installed, 0 to remove and 237 not upgraded.
+Requirement already satisfied: aiohttp in /usr/local/lib/python3.10/dist-packages (3.13.5)
+Requirement already satisfied: yarl<2.0,>=1.17.0 in /usr/local/lib/python3.10/dist-packages (from aiohttp) (1.23.0)
+Requirement already satisfied: async-timeout<6.0,>=4.0 in /usr/local/lib/python3.10/dist-packages (from aiohttp) (5.0.1)
+Requirement already satisfied: aiohappyeyeballs>=2.5.0 in /usr/local/lib/python3.10/dist-packages (from aiohttp) (2.6.1)
+Requirement already satisfied: attrs>=17.3.0 in /usr/local/lib/python3.10/dist-packages (from aiohttp) (26.1.0)
+Requirement already satisfied: propcache>=0.2.0 in /usr/local/lib/python3.10/dist-packages (from aiohttp) (0.4.1)
+Requirement already satisfied: frozenlist>=1.1.1 in /usr/local/lib/python3.10/dist-packages (from aiohttp) (1.8.0)
+Requirement already satisfied: multidict<7.0,>=4.5 in /usr/local/lib/python3.10/dist-packages (from aiohttp) (6.7.1)
+Requirement already satisfied: aiosignal>=1.4.0 in /usr/local/lib/python3.10/dist-packages (from aiohttp) (1.4.0)
+Requirement already satisfied: typing-extensions>=4.2 in /usr/local/lib/python3.10/dist-packages (from aiosignal>=1.4.0->aiohttp) (4.15.0)
+Requirement already satisfied: idna>=2.0 in /usr/local/lib/python3.10/dist-packages (from yarl<2.0,>=1.17.0->aiohttp) (3.11)
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+[2026-04-17 09:49:05] === Hotel Reservation ===
+[2026-04-17 09:49:05] docker compose up -d in hotelReservation
+time="2026-04-17T09:49:06-04:00" level=warning msg="/proj/microbench25-PG0/ApplePie/homecopy/DeathStarBench/hotelReservation/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+ Network hotelreservation_default  Creating
+ Network hotelreservation_default  Created
+ Container hotelreservation-mongodb-profile-1  Creating
+ Container hotelreservation-mongodb-user-1  Creating
+ Container hotelreservation-mongodb-review-1  Creating
+ Container hotelreservation-mongodb-recommendation-1  Creating
+ Container hotelreservation-mongodb-rate-1  Creating
+ Container hotelreservation-mongodb-reservation-1  Creating
+ Container hotelreservation-consul-1  Creating
+ Container hotel_reserv_review_mmc  Creating
+ Container hotelreservation-memcached-rate-1  Creating
+ Container hotelreservation-memcached-reserve-1  Creating
+ Container hotelreservation-memcached-profile-1  Creating
+ Container hotelreservation-jaeger-1  Creating
+ Container hotelreservation-mongodb-geo-1  Creating
+ Container hotelreservation-mongodb-attractions-1  Creating
+ Container hotelreservation-memcached-rate-1  Created
+ Container hotelreservation-memcached-profile-1  Created
+ Container hotelreservation-mongodb-rate-1  Created
+ Container hotelreservation-memcached-reserve-1  Created
+ Container hotel_reserv_review_mmc  Created
+ Container hotelreservation-mongodb-user-1  Created
+ Container hotelreservation-mongodb-profile-1  Created
+ Container hotelreservation-jaeger-1  Created
+ Container hotelreservation-mongodb-reservation-1  Created
+ Container hotelreservation-mongodb-geo-1  Created
+ Container hotelreservation-mongodb-review-1  Created
+ Container hotelreservation-mongodb-attractions-1  Created
+ Container hotelreservation-mongodb-recommendation-1  Created
+ Container hotelreservation-consul-1  Created
+ Container hotelreservation-profile-1  Creating
+ Container hotelreservation-reservation-1  Creating
+ Container hotel_reserv_attractions  Creating
+ Container hotelreservation-frontend-1  Creating
+ Container hotelreservation-geo-1  Creating
+ Container hotelreservation-recommendation-1  Creating
+ Container hotelreservation-user-1  Creating
+ Container hotelreservation-search-1  Creating
+ Container hotel_reserv_review  Creating
+ Container hotelreservation-rate-1  Creating
+ Container hotel_reserv_review  Created
+ Container hotelreservation-search-1  Created
+ Container hotel_reserv_attractions  Created
+ Container hotelreservation-frontend-1  Created
+ Container hotelreservation-recommendation-1  Created
+ Container hotelreservation-user-1  Created
+ Container hotelreservation-profile-1  Created
+ Container hotelreservation-reservation-1  Created
+ Container hotelreservation-geo-1  Created
+ Container hotelreservation-rate-1  Created
+ Container hotelreservation-memcached-reserve-1  Starting
+ Container hotelreservation-mongodb-profile-1  Starting
+ Container hotelreservation-mongodb-geo-1  Starting
+ Container hotelreservation-mongodb-rate-1  Starting
+ Container hotelreservation-memcached-rate-1  Starting
+ Container hotelreservation-memcached-profile-1  Starting
+ Container hotelreservation-mongodb-user-1  Starting
+ Container hotelreservation-mongodb-attractions-1  Starting
+ Container hotelreservation-mongodb-review-1  Starting
+ Container hotel_reserv_review_mmc  Starting
+ Container hotelreservation-mongodb-recommendation-1  Starting
+ Container hotelreservation-mongodb-reservation-1  Starting
+ Container hotelreservation-jaeger-1  Starting
+ Container hotelreservation-consul-1  Starting
+ Container hotelreservation-consul-1  Started
+ Container hotelreservation-jaeger-1  Started
+ Container hotelreservation-search-1  Starting
+ Container hotelreservation-frontend-1  Starting
+ Container hotelreservation-memcached-reserve-1  Started
+ Container hotelreservation-memcached-profile-1  Started
+ Container hotelreservation-memcached-rate-1  Started
+ Container hotel_reserv_review_mmc  Started
+ Container hotelreservation-mongodb-profile-1  Started
+ Container hotelreservation-profile-1  Starting
+ Container hotelreservation-mongodb-recommendation-1  Started
+ Container hotelreservation-recommendation-1  Starting
+ Container hotelreservation-mongodb-attractions-1  Started
+ Container hotel_reserv_attractions  Starting
+ Container hotelreservation-mongodb-review-1  Started
+ Container hotel_reserv_review  Starting
+ Container hotelreservation-mongodb-user-1  Started
+ Container hotelreservation-user-1  Starting
+ Container hotelreservation-mongodb-geo-1  Started
+ Container hotelreservation-geo-1  Starting
+ Container hotelreservation-mongodb-rate-1  Started
+ Container hotelreservation-rate-1  Starting
+ Container hotelreservation-mongodb-reservation-1  Started
+ Container hotelreservation-reservation-1  Starting
+ Container hotelreservation-search-1  Started
+ Container hotelreservation-recommendation-1  Started
+ Container hotelreservation-profile-1  Started
+ Container hotelreservation-frontend-1  Started
+ Container hotel_reserv_review  Started
+ Container hotel_reserv_attractions  Started
+ Container hotelreservation-geo-1  Started
+ Container hotelreservation-user-1  Started
+ Container hotelreservation-rate-1  Started
+ Container hotelreservation-reservation-1  Started
+[2026-04-17 09:49:50] hotel general_low (rate=100)
+[2026-04-17 09:49:50]   → run_hotel_wrk_w_perf.sh PERF_ENABLE=0 RATE=100 WARMUP_S=120 RUN_S=300 COOLDOWN_S=10 THREADS=4 CONNS=8 URL=http://127.0.0.1:5000 SCRIPT=./wrk2/scripts/hotel-reservation/mixed-workload_type_1.lua PERF_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/UNKNOWN_6.13.8-vuln_bin_20260417_094851/hotel/general_low/perf.csv PERF_TS_FILE=/proj/microbench25-PG0/ApplePie/homecopy/results/UNKNOWN_6.13.8-vuln_bin_20260417_094851/hotel/general_low/ts.txt 
+[2026-04-17 09:57:00] hotel general_med (rate=500)
+[2026-04-17 09:57:00]   → run_hotel_wrk_w_perf.sh PERF_ENABLE=0 RATE=500 WARMUP_S=120 RUN_S=300 COOLDOWN_S=10 THREADS=4 CONNS=8 URL=http://127.0.0.1:5000 SCRIPT=./wrk2/scripts/hotel-reservation/mixed-workload_type_1.lua PERF_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/UNKNOWN_6.13.8-vuln_bin_20260417_094851/hotel/general_med/perf.csv PERF_TS_FILE=/proj/microbench25-PG0/ApplePie/homecopy/results/UNKNOWN_6.13.8-vuln_bin_20260417_094851/hotel/general_med/ts.txt 
+[2026-04-17 10:04:10] hotel general_high (rate=2000)
+[2026-04-17 10:04:10]   → run_hotel_wrk_w_perf.sh PERF_ENABLE=0 RATE=2000 WARMUP_S=120 RUN_S=300 COOLDOWN_S=10 THREADS=4 CONNS=8 URL=http://127.0.0.1:5000 SCRIPT=./wrk2/scripts/hotel-reservation/mixed-workload_type_1.lua PERF_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/UNKNOWN_6.13.8-vuln_bin_20260417_094851/hotel/general_high/perf.csv PERF_TS_FILE=/proj/microbench25-PG0/ApplePie/homecopy/results/UNKNOWN_6.13.8-vuln_bin_20260417_094851/hotel/general_high/ts.txt 
+[2026-04-17 10:11:20] hotel mpki
+[2026-04-17 10:11:20]   → run_hotel_wrk_w_perf.sh PERF_ENABLE=1 RATE=500 WARMUP_S=120 RUN_S=300 COOLDOWN_S=10 THREADS=4 CONNS=8 URL=http://127.0.0.1:5000 SCRIPT=./wrk2/scripts/hotel-reservation/mixed-workload_type_1.lua PERF_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/UNKNOWN_6.13.8-vuln_bin_20260417_094851/hotel/mpki/perf_mpki.csv PERF_TS_FILE=/proj/microbench25-PG0/ApplePie/homecopy/results/UNKNOWN_6.13.8-vuln_bin_20260417_094851/hotel/mpki/ts.txt 
+[2026-04-17 10:23:36] hotel uksplit
+[2026-04-17 10:23:36]   → run_hotel_wrk_uksplit.sh RATE=500 WARMUP_S=120 RUN_S=300 COOLDOWN_S=10 THREADS=4 CONNS=8 URL=http://127.0.0.1:5000 SCRIPT=./wrk2/scripts/hotel-reservation/mixed-workload_type_1.lua PERF_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/UNKNOWN_6.13.8-vuln_bin_20260417_094851/hotel/uksplit/perf_uksplit.csv 
+[2026-04-17 10:30:51] hotel offcpu
+[2026-04-17 10:30:51]   [off-cpu] perf record for 300s → perf_offcpu.data
+[2026-04-17 10:53:14] docker compose down in hotelReservation
+time="2026-04-17T10:53:14-04:00" level=warning msg="/proj/microbench25-PG0/ApplePie/homecopy/DeathStarBench/hotelReservation/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+ Container hotelreservation-recommendation-1  Stopping
+ Container hotelreservation-reservation-1  Stopping
+ Container hotelreservation-jaeger-1  Stopping
+ Container hotel_reserv_review  Stopping
+ Container hotelreservation-geo-1  Stopping
+ Container hotelreservation-user-1  Stopping
+ Container hotelreservation-profile-1  Stopping
+ Container hotelreservation-rate-1  Stopping
+ Container hotelreservation-frontend-1  Stopping
+ Container hotel_reserv_attractions  Stopping
+ Container hotelreservation-search-1  Stopping
+ Container hotel_reserv_attractions  Stopped
+ Container hotel_reserv_attractions  Removing
+ Container hotel_reserv_attractions  Removed
+ Container hotelreservation-mongodb-attractions-1  Stopping
+ Container hotelreservation-rate-1  Stopped
+ Container hotelreservation-rate-1  Removing
+ Container hotel_reserv_review  Stopped
+ Container hotel_reserv_review  Removing
+ Container hotelreservation-search-1  Stopped
+ Container hotelreservation-search-1  Removing
+ Container hotelreservation-rate-1  Removed
+ Container hotelreservation-mongodb-rate-1  Stopping
+ Container hotelreservation-memcached-rate-1  Stopping
+ Container hotel_reserv_review  Removed
+ Container hotelreservation-mongodb-review-1  Stopping
+ Container hotel_reserv_review_mmc  Stopping
+ Container hotelreservation-search-1  Removed
+ Container hotelreservation-reservation-1  Stopped
+ Container hotelreservation-reservation-1  Removing
+ Container hotelreservation-reservation-1  Removed
+ Container hotelreservation-memcached-reserve-1  Stopping
+ Container hotelreservation-mongodb-reservation-1  Stopping
+ Container hotelreservation-geo-1  Stopped
+ Container hotelreservation-geo-1  Removing
+ Container hotelreservation-jaeger-1  Stopped
+ Container hotelreservation-jaeger-1  Removing
+ Container hotelreservation-geo-1  Removed
+ Container hotelreservation-jaeger-1  Removed
+ Container hotelreservation-mongodb-geo-1  Stopping
+ Container hotelreservation-recommendation-1  Stopped
+ Container hotelreservation-recommendation-1  Removing
+ Container hotelreservation-user-1  Stopped
+ Container hotelreservation-user-1  Removing
+ Container hotelreservation-profile-1  Stopped
+ Container hotelreservation-profile-1  Removing
+ Container hotelreservation-frontend-1  Stopped
+ Container hotelreservation-frontend-1  Removing
+ Container hotelreservation-user-1  Removed
+ Container hotelreservation-mongodb-user-1  Stopping
+ Container hotelreservation-recommendation-1  Removed
+ Container hotelreservation-mongodb-recommendation-1  Stopping
+ Container hotelreservation-profile-1  Removed
+ Container hotelreservation-frontend-1  Removed
+ Container hotelreservation-mongodb-profile-1  Stopping
+ Container hotelreservation-memcached-profile-1  Stopping
+ Container hotelreservation-consul-1  Stopping
+ Container hotelreservation-mongodb-attractions-1  Stopped
+ Container hotelreservation-mongodb-attractions-1  Removing
+ Container hotelreservation-mongodb-rate-1  Stopped
+ Container hotelreservation-mongodb-rate-1  Removing
+ Container hotel_reserv_review_mmc  Stopped
+ Container hotel_reserv_review_mmc  Removing
+ Container hotelreservation-mongodb-rate-1  Removed
+ Container hotelreservation-mongodb-attractions-1  Removed
+ Container hotel_reserv_review_mmc  Removed
+ Container hotelreservation-memcached-rate-1  Stopped
+ Container hotelreservation-memcached-rate-1  Removing
+ Container hotelreservation-mongodb-review-1  Stopped
+ Container hotelreservation-mongodb-review-1  Removing
+ Container hotelreservation-memcached-rate-1  Removed
+ Container hotelreservation-mongodb-review-1  Removed
+ Container hotelreservation-memcached-reserve-1  Stopped
+ Container hotelreservation-memcached-reserve-1  Removing
+ Container hotelreservation-mongodb-geo-1  Stopped
+ Container hotelreservation-mongodb-geo-1  Removing
+ Container hotelreservation-mongodb-reservation-1  Stopped
+ Container hotelreservation-mongodb-reservation-1  Removing
+ Container hotelreservation-memcached-reserve-1  Removed
+ Container hotelreservation-mongodb-geo-1  Removed
+ Container hotelreservation-mongodb-reservation-1  Removed
+ Container hotelreservation-consul-1  Stopped
+ Container hotelreservation-consul-1  Removing
+ Container hotelreservation-consul-1  Removed
+ Container hotelreservation-mongodb-user-1  Stopped
+ Container hotelreservation-mongodb-user-1  Removing
+ Container hotelreservation-memcached-profile-1  Stopped
+ Container hotelreservation-memcached-profile-1  Removing
+ Container hotelreservation-memcached-profile-1  Removed
+ Container hotelreservation-mongodb-user-1  Removed
+ Container hotelreservation-mongodb-profile-1  Stopped
+ Container hotelreservation-mongodb-profile-1  Removing
+ Container hotelreservation-mongodb-recommendation-1  Stopped
+ Container hotelreservation-mongodb-recommendation-1  Removing
+ Container hotelreservation-mongodb-profile-1  Removed
+ Container hotelreservation-mongodb-recommendation-1  Removed
+ Network hotelreservation_default  Removing
+ Network hotelreservation_default  Removed
+[2026-04-17 10:53:30] === Social Network ===
+[2026-04-17 10:53:30] docker compose up -d in socialNetwork
+time="2026-04-17T10:53:30-04:00" level=warning msg="/proj/microbench25-PG0/ApplePie/homecopy/DeathStarBench/socialNetwork/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+ Network socialnetwork_default  Creating
+ Network socialnetwork_default  Created
+ Container socialnetwork-user-timeline-redis-1  Creating
+ Container socialnetwork-user-memcached-1  Creating
+ Container socialnetwork-media-mongodb-1  Creating
+ Container socialnetwork-jaeger-agent-1  Creating
+ Container socialnetwork-post-storage-memcached-1  Creating
+ Container socialnetwork-url-shorten-memcached-1  Creating
+ Container socialnetwork-home-timeline-redis-1  Creating
+ Container socialnetwork-social-graph-mongodb-1  Creating
+ Container socialnetwork-user-mongodb-1  Creating
+ Container socialnetwork-post-storage-mongodb-1  Creating
+ Container socialnetwork-media-memcached-1  Creating
+ Container socialnetwork-user-timeline-mongodb-1  Creating
+ Container socialnetwork-url-shorten-mongodb-1  Creating
+ Container socialnetwork-social-graph-redis-1  Creating
+ Container socialnetwork-post-storage-memcached-1  Created
+ Container socialnetwork-user-memcached-1  Created
+ Container socialnetwork-media-memcached-1  Created
+ Container socialnetwork-url-shorten-memcached-1  Created
+ Container socialnetwork-jaeger-agent-1  Created
+ Container socialnetwork-social-graph-redis-1  Created
+ Container socialnetwork-user-timeline-redis-1  Created
+ Container socialnetwork-compose-post-service-1  Creating
+ Container socialnetwork-media-frontend-1  Creating
+ Container socialnetwork-user-mention-service-1  Creating
+ Container socialnetwork-home-timeline-service-1  Creating
+ Container socialnetwork-nginx-thrift-1  Creating
+ Container socialnetwork-unique-id-service-1  Creating
+ Container socialnetwork-home-timeline-redis-1  Created
+ Container socialnetwork-text-service-1  Creating
+ Container socialnetwork-user-timeline-mongodb-1  Created
+ Container socialnetwork-user-timeline-service-1  Creating
+ Container socialnetwork-post-storage-mongodb-1  Created
+ Container socialnetwork-social-graph-mongodb-1  Created
+ Container socialnetwork-url-shorten-mongodb-1  Created
+ Container socialnetwork-user-mongodb-1  Created
+ Container socialnetwork-post-storage-service-1  Creating
+ Container socialnetwork-social-graph-service-1  Creating
+ Container socialnetwork-url-shorten-service-1  Creating
+ Container socialnetwork-media-mongodb-1  Created
+ Container socialnetwork-user-service-1  Creating
+ Container socialnetwork-media-service-1  Creating
+ Container socialnetwork-user-mention-service-1  Created
+ Container socialnetwork-compose-post-service-1  Created
+ Container socialnetwork-url-shorten-service-1  Created
+ Container socialnetwork-post-storage-service-1  Created
+ Container socialnetwork-media-frontend-1  Created
+ Container socialnetwork-home-timeline-service-1  Created
+ Container socialnetwork-text-service-1  Created
+ Container socialnetwork-unique-id-service-1  Created
+ Container socialnetwork-social-graph-service-1  Created
+ Container socialnetwork-user-service-1  Created
+ Container socialnetwork-media-service-1  Created
+ Container socialnetwork-user-timeline-service-1  Created
+ Container socialnetwork-nginx-thrift-1  Created
+ Container socialnetwork-social-graph-redis-1  Starting
+ Container socialnetwork-url-shorten-mongodb-1  Starting
+ Container socialnetwork-social-graph-mongodb-1  Starting
+ Container socialnetwork-media-memcached-1  Starting
+ Container socialnetwork-user-mongodb-1  Starting
+ Container socialnetwork-post-storage-mongodb-1  Starting
+ Container socialnetwork-user-memcached-1  Starting
+ Container socialnetwork-post-storage-memcached-1  Starting
+ Container socialnetwork-jaeger-agent-1  Starting
+ Container socialnetwork-media-mongodb-1  Starting
+ Container socialnetwork-user-timeline-mongodb-1  Starting
+ Container socialnetwork-home-timeline-redis-1  Starting
+ Container socialnetwork-url-shorten-memcached-1  Starting
+ Container socialnetwork-user-timeline-redis-1  Starting
+ Container socialnetwork-url-shorten-memcached-1  Started
+ Container socialnetwork-social-graph-redis-1  Started
+ Container socialnetwork-media-memcached-1  Started
+ Container socialnetwork-media-mongodb-1  Started
+ Container socialnetwork-user-mongodb-1  Started
+ Container socialnetwork-home-timeline-redis-1  Started
+ Container socialnetwork-post-storage-memcached-1  Started
+ Container socialnetwork-user-timeline-redis-1  Started
+ Container socialnetwork-url-shorten-mongodb-1  Started
+ Container socialnetwork-social-graph-mongodb-1  Started
+ Container socialnetwork-jaeger-agent-1  Started
+ Container socialnetwork-home-timeline-service-1  Starting
+ Container socialnetwork-text-service-1  Starting
+ Container socialnetwork-media-frontend-1  Starting
+ Container socialnetwork-nginx-thrift-1  Starting
+ Container socialnetwork-unique-id-service-1  Starting
+ Container socialnetwork-media-service-1  Starting
+ Container socialnetwork-user-service-1  Starting
+ Container socialnetwork-compose-post-service-1  Starting
+ Container socialnetwork-social-graph-service-1  Starting
+ Container socialnetwork-url-shorten-service-1  Starting
+ Container socialnetwork-user-mention-service-1  Starting
+ Container socialnetwork-user-timeline-mongodb-1  Started
+ Container socialnetwork-user-timeline-service-1  Starting
+ Container socialnetwork-user-memcached-1  Started
+ Container socialnetwork-post-storage-mongodb-1  Started
+ Container socialnetwork-post-storage-service-1  Starting
+ Container socialnetwork-unique-id-service-1  Started
+ Container socialnetwork-text-service-1  Started
+ Container socialnetwork-url-shorten-service-1  Started
+ Container socialnetwork-user-service-1  Started
+ Container socialnetwork-nginx-thrift-1  Started
+ Container socialnetwork-compose-post-service-1  Started
+ Container socialnetwork-social-graph-service-1  Started
+ Container socialnetwork-media-service-1  Started
+ Container socialnetwork-home-timeline-service-1  Started
+ Container socialnetwork-user-mention-service-1  Started
+ Container socialnetwork-user-timeline-service-1  Started
+ Container socialnetwork-media-frontend-1  Started
+ Container socialnetwork-post-storage-service-1  Started
+[2026-04-17 10:54:05] social general_low (rate=50)
+[2026-04-17 10:54:05]   → run_sn_wrk_offcpu_and_stat.sh PERF_STAT_ENABLE=0 PERF_OFFCPU_ENABLE=0 RATE=50 WARMUP_S=120 RUN_S=300 COOLDOWN_S=10 THREADS=2 CONNS=32 URL=http://127.0.0.1:8080 SN_BASE_URL=http://127.0.0.1:8080 PERF_STAT_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/UNKNOWN_6.13.8-vuln_bin_20260417_094851/social/general_low/perf.csv 
+[2026-04-17 11:01:15] social general_med (rate=200)
+[2026-04-17 11:01:15]   → run_sn_wrk_offcpu_and_stat.sh PERF_STAT_ENABLE=0 PERF_OFFCPU_ENABLE=0 RATE=200 WARMUP_S=120 RUN_S=300 COOLDOWN_S=10 THREADS=2 CONNS=32 URL=http://127.0.0.1:8080 SN_BASE_URL=http://127.0.0.1:8080 PERF_STAT_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/UNKNOWN_6.13.8-vuln_bin_20260417_094851/social/general_med/perf.csv 
+[2026-04-17 11:08:25] social general_high (rate=600)
+[2026-04-17 11:08:25]   → run_sn_wrk_offcpu_and_stat.sh PERF_STAT_ENABLE=0 PERF_OFFCPU_ENABLE=0 RATE=600 WARMUP_S=120 RUN_S=300 COOLDOWN_S=10 THREADS=2 CONNS=32 URL=http://127.0.0.1:8080 SN_BASE_URL=http://127.0.0.1:8080 PERF_STAT_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/UNKNOWN_6.13.8-vuln_bin_20260417_094851/social/general_high/perf.csv 
+[2026-04-17 11:15:35] social mpki
+[2026-04-17 11:15:35]   → run_sn_wrk_offcpu_and_stat.sh PERF_STAT_ENABLE=1 PERF_OFFCPU_ENABLE=0 RATE=200 WARMUP_S=120 RUN_S=300 COOLDOWN_S=10 THREADS=2 CONNS=32 URL=http://127.0.0.1:8080 SN_BASE_URL=http://127.0.0.1:8080 PERF_STAT_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/UNKNOWN_6.13.8-vuln_bin_20260417_094851/social/mpki/perf_mpki.csv PERF_TS_FILE=/proj/microbench25-PG0/ApplePie/homecopy/results/UNKNOWN_6.13.8-vuln_bin_20260417_094851/social/mpki/ts.txt 
+[2026-04-17 11:22:47] social uksplit
+[2026-04-17 11:22:47]   → run_social_uksplit.sh RATE=200 WARMUP_S=120 RUN_S=300 COOLDOWN_S=10 THREADS=2 CONNS=32 SN_BASE_URL=http://127.0.0.1:8080 PERF_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/UNKNOWN_6.13.8-vuln_bin_20260417_094851/social/uksplit/perf_uksplit.csv 
+[2026-04-17 11:30:02] social offcpu
+[2026-04-17 11:30:02]   → run_sn_wrk_offcpu_and_stat.sh PERF_STAT_ENABLE=0 PERF_OFFCPU_ENABLE=1 PERF_OFFCPU_SCOPE=system RATE=200 WARMUP_S=120 RUN_S=300 COOLDOWN_S=10 THREADS=2 CONNS=32 URL=http://127.0.0.1:8080 SN_BASE_URL=http://127.0.0.1:8080 PERF_OFFCPU_DATA=/proj/microbench25-PG0/ApplePie/homecopy/results/UNKNOWN_6.13.8-vuln_bin_20260417_094851/social/offcpu/perf_offcpu.data PERF_OFFCPU_REPORT=/proj/microbench25-PG0/ApplePie/homecopy/results/UNKNOWN_6.13.8-vuln_bin_20260417_094851/social/offcpu/perf_offcpu.txt 
+[2026-04-17 11:42:25] docker compose down in socialNetwork
+time="2026-04-17T11:42:25-04:00" level=warning msg="/proj/microbench25-PG0/ApplePie/homecopy/DeathStarBench/socialNetwork/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+ Container socialnetwork-media-service-1  Stopping
+ Container socialnetwork-user-service-1  Stopping
+ Container socialnetwork-media-frontend-1  Stopping
+ Container socialnetwork-user-mention-service-1  Stopping
+ Container socialnetwork-user-timeline-service-1  Stopping
+ Container socialnetwork-user-timeline-redis-1  Stopping
+ Container socialnetwork-nginx-thrift-1  Stopping
+ Container socialnetwork-user-memcached-1  Stopping
+ Container socialnetwork-url-shorten-memcached-1  Stopping
+ Container socialnetwork-media-memcached-1  Stopping
+ Container socialnetwork-text-service-1  Stopping
+ Container socialnetwork-url-shorten-service-1  Stopping
+ Container socialnetwork-unique-id-service-1  Stopping
+ Container socialnetwork-home-timeline-redis-1  Stopping
+ Container socialnetwork-social-graph-redis-1  Stopping
+ Container socialnetwork-post-storage-memcached-1  Stopping
+ Container socialnetwork-post-storage-service-1  Stopping
+ Container socialnetwork-social-graph-service-1  Stopping
+ Container socialnetwork-home-timeline-service-1  Stopping
+ Container socialnetwork-compose-post-service-1  Stopping
+ Container socialnetwork-media-frontend-1  Stopped
+ Container socialnetwork-media-frontend-1  Removing
+ Container socialnetwork-user-timeline-redis-1  Stopped
+ Container socialnetwork-user-timeline-redis-1  Removing
+ Container socialnetwork-media-frontend-1  Removed
+ Container socialnetwork-user-timeline-redis-1  Removed
+ Container socialnetwork-nginx-thrift-1  Stopped
+ Container socialnetwork-nginx-thrift-1  Removing
+ Container socialnetwork-nginx-thrift-1  Removed
+ Container socialnetwork-home-timeline-redis-1  Stopped
+ Container socialnetwork-home-timeline-redis-1  Removing
+ Container socialnetwork-url-shorten-memcached-1  Stopped
+ Container socialnetwork-url-shorten-memcached-1  Removing
+ Container socialnetwork-social-graph-redis-1  Stopped
+ Container socialnetwork-social-graph-redis-1  Removing
+ Container socialnetwork-home-timeline-redis-1  Removed
+ Container socialnetwork-social-graph-redis-1  Removed
+ Container socialnetwork-url-shorten-memcached-1  Removed
+ Container socialnetwork-user-memcached-1  Stopped
+ Container socialnetwork-user-memcached-1  Removing
+ Container socialnetwork-media-memcached-1  Stopped
+ Container socialnetwork-media-memcached-1  Removing
+ Container socialnetwork-post-storage-memcached-1  Stopped
+ Container socialnetwork-post-storage-memcached-1  Removing
+ Container socialnetwork-user-memcached-1  Removed
+ Container socialnetwork-post-storage-memcached-1  Removed
+ Container socialnetwork-media-memcached-1  Removed
+ Container socialnetwork-user-timeline-service-1  Stopped
+ Container socialnetwork-user-timeline-service-1  Removing
+ Container socialnetwork-user-timeline-service-1  Removed
+ Container socialnetwork-user-timeline-mongodb-1  Stopping
+ Container socialnetwork-unique-id-service-1  Stopped
+ Container socialnetwork-unique-id-service-1  Removing
+ Container socialnetwork-media-service-1  Stopped
+ Container socialnetwork-media-service-1  Removing
+ Container socialnetwork-user-mention-service-1  Stopped
+ Container socialnetwork-user-mention-service-1  Removing
+ Container socialnetwork-unique-id-service-1  Removed
+ Container socialnetwork-media-service-1  Removed
+ Container socialnetwork-media-mongodb-1  Stopping
+ Container socialnetwork-user-mention-service-1  Removed
+ Container socialnetwork-post-storage-service-1  Stopped
+ Container socialnetwork-post-storage-service-1  Removing
+ Container socialnetwork-user-service-1  Stopped
+ Container socialnetwork-user-service-1  Removing
+ Container socialnetwork-text-service-1  Stopped
+ Container socialnetwork-text-service-1  Removing
+ Container socialnetwork-url-shorten-service-1  Stopped
+ Container socialnetwork-url-shorten-service-1  Removing
+ Container socialnetwork-post-storage-service-1  Removed
+ Container socialnetwork-post-storage-mongodb-1  Stopping
+ Container socialnetwork-user-service-1  Removed
+ Container socialnetwork-user-mongodb-1  Stopping
+ Container socialnetwork-text-service-1  Removed
+ Container socialnetwork-url-shorten-service-1  Removed
+ Container socialnetwork-url-shorten-mongodb-1  Stopping
+ Container socialnetwork-home-timeline-service-1  Stopped
+ Container socialnetwork-home-timeline-service-1  Removing
+ Container socialnetwork-home-timeline-service-1  Removed
+ Container socialnetwork-social-graph-service-1  Stopped
+ Container socialnetwork-social-graph-service-1  Removing
+ Container socialnetwork-compose-post-service-1  Stopped
+ Container socialnetwork-compose-post-service-1  Removing
+ Container socialnetwork-compose-post-service-1  Removed
+ Container socialnetwork-social-graph-service-1  Removed
+ Container socialnetwork-social-graph-mongodb-1  Stopping
+ Container socialnetwork-jaeger-agent-1  Stopping
+ Container socialnetwork-media-mongodb-1  Stopped
+ Container socialnetwork-media-mongodb-1  Removing
+ Container socialnetwork-user-timeline-mongodb-1  Stopped
+ Container socialnetwork-user-timeline-mongodb-1  Removing
+ Container socialnetwork-user-timeline-mongodb-1  Removed
+ Container socialnetwork-media-mongodb-1  Removed
+ Container socialnetwork-post-storage-mongodb-1  Stopped
+ Container socialnetwork-post-storage-mongodb-1  Removing
+ Container socialnetwork-url-shorten-mongodb-1  Stopped
+ Container socialnetwork-url-shorten-mongodb-1  Removing
+ Container socialnetwork-user-mongodb-1  Stopped
+ Container socialnetwork-user-mongodb-1  Removing
+ Container socialnetwork-jaeger-agent-1  Stopped
+ Container socialnetwork-jaeger-agent-1  Removing
+ Container socialnetwork-post-storage-mongodb-1  Removed
+ Container socialnetwork-url-shorten-mongodb-1  Removed
+ Container socialnetwork-user-mongodb-1  Removed
+ Container socialnetwork-jaeger-agent-1  Removed
+ Container socialnetwork-social-graph-mongodb-1  Stopped
+ Container socialnetwork-social-graph-mongodb-1  Removing
+ Container socialnetwork-social-graph-mongodb-1  Removed
+ Network socialnetwork_default  Removing
+ Network socialnetwork_default  Removed
+[2026-04-17 11:42:49] === TaoBench ===
+[2026-04-17 11:42:49] tao general_low

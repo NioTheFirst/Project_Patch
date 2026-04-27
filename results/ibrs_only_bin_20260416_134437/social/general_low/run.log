@@ -1,0 +1,152 @@
+================ experiment config ================
+URL=http://127.0.0.1:8080
+SN_BASE_URL=http://127.0.0.1:8080
+SCRIPT=./wrk2/scripts/social-network/mixed.lua
+THREADS=2
+CONNS=32
+RATE=50
+
+WARMUP_S=120
+RUN_S=300
+COOLDOWN_S=10
+WARMUP_SEED=1
+RUN_SEED=1
+
+PERF_STAT_ENABLE=0
+PERF_INTERVAL_MS=0
+PERF_CPUS=0-63
+PERF_STAT_OUT=/proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260416_134437/social/general_low/perf.csv
+
+PERF_OFFCPU_ENABLE=0
+PERF_OFFCPU_DATA=perf_offcpu_sn.data
+PERF_OFFCPU_REPORT=perf_offcpu_sn.txt
+PERF_OFFCPU_SCOPE=compose
+TARGET_PID=
+PERF_REPORT_ERR=perf_sn_report.err
+REPORT_HEADER_OUT=perf_offcpu_sn_header.txt
+
+PID_COLLECT_SCRIPT=./collect_sn_pids.sh
+PID_SNAPSHOT_CSV=sn_pids.csv
+PID_SNAPSHOT_TXT=sn_pids.txt
+PID_SNAPSHOT_PERF=sn_pids.perf.txt
+PID_VERIFY=1
+
+PROCSTAT_ENABLE=0
+PROCSTAT_CPU=2
+PROCSTAT_INTERVAL_MS=100
+PROCSTAT_OUT=procstat_sn.csv
+
+WRK_CPUS=2
+PIN_DOCKER_CPUSET=
+COMPOSE_PROJECT=socialnetwork
+===================================================
+[2026-04-16 15:01:29] PIN_DOCKER_CPUSET not set; leaving Docker container cpusets unchanged.
+[2026-04-16 15:01:29] == WARMUP: duration=120s seed=1 warmup=1 threads=2 conns=32 rate=50 wrk_cpus='2' -> wrk_WARMUP.txt ==
+[2026-04-16 15:03:29] == cooldown: 10s ==
+[2026-04-16 15:03:39] == RUN: duration=300s seed=1 warmup=0 threads=2 conns=32 rate=50 wrk_cpus='2' -> wrk_RUN.txt ==
+Running 5m test @ http://127.0.0.1:8080
+  2 threads and 32 connections
+
+  Thread calibration: mean lat.: 2.165ms, rate sampling interval: 10ms
+  Thread calibration: mean lat.: 1.990ms, rate sampling interval: 10ms
+
+-----------------------------------------------------------------------
+Test Results @ http://127.0.0.1:8080 
+  Thread Stats   Avg      Stdev     99%   +/- Stdev
+    Latency     1.92ms    2.61ms   8.26ms   89.43%
+    Req/Sec    26.07     52.39   222.00     77.93%
+  Latency Distribution (HdrHistogram - Recorded Latency)
+ 50.000%    1.08ms
+ 75.000%    1.68ms
+ 90.000%    5.41ms
+ 99.000%    8.26ms
+ 99.900%   30.88ms
+ 99.990%   31.31ms
+ 99.999%   35.65ms
+100.000%   35.65ms
+
+  Detailed Percentile spectrum:
+       Value   Percentile   TotalCount 1/(1-Percentile)
+
+       0.466     0.000000            1         1.00
+       0.845     0.100000         1445         1.11
+       0.909     0.200000         2911         1.25
+       0.957     0.300000         4358         1.43
+       1.004     0.400000         5798         1.67
+       1.084     0.500000         7224         2.00
+       1.235     0.550000         7942         2.22
+       1.412     0.600000         8667         2.50
+       1.539     0.650000         9384         2.86
+       1.616     0.700000        10113         3.33
+       1.681     0.750000        10840         4.00
+       1.713     0.775000        11200         4.44
+       1.749     0.800000        11555         5.00
+       1.800     0.825000        11911         5.71
+       1.895     0.850000        12271         6.67
+       2.165     0.875000        12633         8.00
+       2.883     0.887500        12812         8.89
+       5.415     0.900000        12993        10.00
+       5.983     0.912500        13175        11.43
+       6.235     0.925000        13355        13.33
+       6.431     0.937500        13535        16.00
+       6.531     0.943750        13627        17.78
+       6.623     0.950000        13715        20.00
+       6.711     0.956250        13811        22.86
+       6.819     0.962500        13895        26.67
+       6.967     0.968750        13987        32.00
+       7.035     0.971875        14030        35.56
+       7.163     0.975000        14077        40.00
+       7.231     0.978125        14122        45.71
+       7.375     0.981250        14167        53.33
+       7.535     0.984375        14213        64.00
+       7.663     0.985938        14233        71.11
+       7.815     0.987500        14256        80.00
+       8.035     0.989062        14279        91.43
+       8.383     0.990625        14301       106.67
+       8.959     0.992188        14324       128.00
+       9.223     0.992969        14335       142.22
+       9.767     0.993750        14346       160.00
+      14.239     0.994531        14358       182.86
+      17.631     0.995313        14369       213.33
+      30.751     0.996094        14387       256.00
+      30.751     0.996484        14387       284.44
+      30.767     0.996875        14391       320.00
+      30.799     0.997266        14403       365.71
+      30.799     0.997656        14403       426.67
+      30.815     0.998047        14411       512.00
+      30.815     0.998242        14411       568.89
+      30.831     0.998437        14414       640.00
+      30.847     0.998633        14418       731.43
+      30.879     0.998828        14422       853.33
+      30.879     0.999023        14422      1024.00
+      30.911     0.999121        14428      1137.78
+      30.911     0.999219        14428      1280.00
+      30.911     0.999316        14428      1462.86
+      30.911     0.999414        14428      1706.67
+      30.927     0.999512        14430      2048.00
+      30.927     0.999561        14430      2275.56
+      30.943     0.999609        14433      2560.00
+      30.943     0.999658        14433      2925.71
+      30.943     0.999707        14433      3413.33
+      30.943     0.999756        14433      4096.00
+      30.943     0.999780        14433      4551.11
+      31.023     0.999805        14434      5120.00
+      31.023     0.999829        14434      5851.43
+      31.023     0.999854        14434      6826.67
+      31.311     0.999878        14435      8192.00
+      31.311     0.999890        14435      9102.22
+      31.311     0.999902        14435     10240.00
+      31.311     0.999915        14435     11702.86
+      31.311     0.999927        14435     13653.33
+      35.647     0.999939        14436     16384.00
+      35.647     1.000000        14436          inf
+#[Mean    =        1.915, StdDeviation   =        2.614]
+#[Max     =       35.616, Total count    =        14436]
+#[Buckets =           27, SubBuckets     =         2048]
+-----------------------------------------------------------------------
+  14981 requests in 5.00m, 2.95MB read
+  Socket errors: connect 0, read 0, write 0, timeout 208
+Requests/sec:     49.93  
+Transfer/sec:     10.06KB
+[2026-04-16 15:08:39] Done.
+[2026-04-16 15:08:39] wrk measured output: wrk_RUN.txt

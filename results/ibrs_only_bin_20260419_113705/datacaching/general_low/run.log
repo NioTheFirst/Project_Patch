@@ -1,0 +1,77 @@
+[2026-04-20 06:33:57] Run directory: /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_low/datacaching_1776681237_7639303f
+[2026-04-20 06:33:57] Cleaning up any existing data-caching containers...
+[2026-04-20 06:33:57] Ensuring server config directory at /users/ApplePie/dc_servers...
+[2026-04-20 06:33:57] Creating docker_servers.txt with 127.0.0.1:11211...
+[2026-04-20 06:33:57] Starting data-caching server container dc-server on CPUs 0...
+Unable to find image 'cloudsuite/data-caching:server' locally
+server: Pulling from cloudsuite/data-caching
+6b851dcae6ca: Already exists
+307bacf6e878: Already exists
+f266726184c0: Pulling fs layer
+3afb07a412a3: Pulling fs layer
+abec6bac0abf: Pulling fs layer
+f266726184c0: Download complete
+3afb07a412a3: Verifying Checksum
+3afb07a412a3: Download complete
+abec6bac0abf: Verifying Checksum
+abec6bac0abf: Download complete
+f266726184c0: Pull complete
+3afb07a412a3: Pull complete
+abec6bac0abf: Pull complete
+Digest: sha256:d87d3de8aaf14dc8a0230655b0c0cf5dbb24d89b64ec5915cd0439c38574804f
+Status: Downloaded newer image for cloudsuite/data-caching:server
+b81f7894a1c724df37ec04f050ddb25e6f80434ddac83a16a033e127f0c9dc61
+[2026-04-20 06:34:02] Server started:
+dc-server         Up Less than a second   
+[2026-04-20 06:34:02] Starting client container dc-client1 on CPUs 1...
+Unable to find image 'cloudsuite/data-caching:client' locally
+client: Pulling from cloudsuite/data-caching
+6b851dcae6ca: Already exists
+307bacf6e878: Already exists
+d9d676621e58: Pulling fs layer
+70274b25be17: Pulling fs layer
+18e2df008160: Pulling fs layer
+4f4fb700ef54: Pulling fs layer
+4f4fb700ef54: Waiting
+d9d676621e58: Verifying Checksum
+d9d676621e58: Download complete
+18e2df008160: Verifying Checksum
+18e2df008160: Download complete
+4f4fb700ef54: Verifying Checksum
+4f4fb700ef54: Download complete
+d9d676621e58: Pull complete
+70274b25be17: Verifying Checksum
+70274b25be17: Download complete
+70274b25be17: Pull complete
+18e2df008160: Pull complete
+4f4fb700ef54: Pull complete
+Digest: sha256:72dbd71a20fee82e2e25eb71afd912cd3bf00aa521867b40cff71e0b5cfd494c
+Status: Downloaded newer image for cloudsuite/data-caching:client
+1738f86ba71e0ab1fb0877eb793280c89f213929be03e615dadce60d2b7f53ad
+[2026-04-20 06:34:10] Starting client container dc-client2 on CPUs 2...
+35605075138abb1b112a8711c5cf4539c67fd29bdfa820668ee0fa17f8c3bbb1
+[2026-04-20 06:34:11] Clients started:
+dc-client2        Up Less than a second
+dc-client1        Up 1 second
+[2026-04-20 06:34:11] Warming server via client1 (S&W mode)...
+[2026-04-20 06:34:11] Params: S=28, D=10240, w=8
+[2026-04-20 06:46:41] Warmup completed. Warmup log: /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_low/datacaching_1776681237_7639303f/warmup_client1.log
+[2026-04-20 06:46:41] Ensuring dataset + warmup in client2 (S&W mode)...
+[2026-04-20 06:55:28] Client2 warmup completed. Warmup log: /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_low/datacaching_1776681237_7639303f/warmup_client2.log
+[2026-04-20 06:55:28] CloudSuite Data Caching: PERF_START_TS 1776682528.171449459
+[2026-04-20 06:55:28] Starting perf for server on CPUs 0 → /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_low/datacaching_1776681237_7639303f/perf_cloudsuite_datacaching_server_cpus_0.csv
+[2026-04-20 06:55:28] Starting perf for client1 on CPUs 1 → /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_low/datacaching_1776681237_7639303f/perf_cloudsuite_datacaching_client1_cpus_1.csv
+[2026-04-20 06:55:28] Starting perf for client2 on CPUs 2 → /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_low/datacaching_1776681237_7639303f/perf_cloudsuite_datacaching_client2_cpus_2.csv
+[2026-04-20 06:55:28] Starting RPS workload on both clients for 120s...
+[2026-04-20 06:55:28] Params: S=28, g=0.8, c=200, w=8, r=20000 per client
+[2026-04-20 06:55:28] Waiting for client workloads to finish...
+[2026-04-20 06:57:28] Client workloads done.
+[2026-04-20 06:57:28] Client latency logs:
+[2026-04-20 06:57:28]   client1: /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_low/datacaching_1776681237_7639303f/client1_rps.log
+[2026-04-20 06:57:28]   client2: /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_low/datacaching_1776681237_7639303f/client2_rps.log
+[2026-04-20 06:57:28] Waiting for 3 perf instance(s) to finish...
+[2026-04-20 06:57:38] CloudSuite Data Caching: PERF_DONE_TS 1776682658.221250718
+[2026-04-20 06:57:38] Perf CSVs written under: /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_low/datacaching_1776681237_7639303f
+[2026-04-20 06:57:38] Saving server logs to /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_low/datacaching_1776681237_7639303f/server_latency.log (Memcached does not expose per-request latency; this is its stdout/stats).
+[2026-04-20 06:57:38] Run config saved to /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_low/datacaching_1776681237_7639303f/run_config.txt
+[2026-04-20 06:57:38] Done. Per-run artifacts are in: /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/datacaching/general_low/datacaching_1776681237_7639303f

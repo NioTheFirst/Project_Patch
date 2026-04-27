@@ -1,0 +1,169 @@
+[2026-04-20 18:42:56] Data Serving MPKI: SERVER_IP=130.127.133.235
+[2026-04-20 18:42:56] RECORD_COUNT=100000, TARGET_RPS=50000, RUN_SECS=30, OP_COUNT=1500000
+[2026-04-20 18:42:57] Starting Cassandra server...
+fb627104bd6e0ba089e869789f675c00fa3ae7bdf3e096784ee91263dd1da2d5
+[2026-04-20 18:42:59] Populating database (100000 records, 4 threads) — this takes a while...
+======================================================
+server IP: 130.127.133.235
+Fill the database with 100000 records
+Load generator threads count: 4
+======================================================
+======================================================
+Creating a usertable for the seed server
+======================================================
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+Connection error: ('Unable to connect to any servers', {'130.127.133.235:9042': ConnectionRefusedError(111, "Tried connecting to [('130.127.133.235', 9042)]. Last error: Connection refused")})
+Cannot connect to the seed server. Trying again...
+
+Warnings :
+Your replication factor 3 for keyspace ycsb is higher than the number of nodes 1
+
+======================================================
+Populate the database
+======================================================
+/usr/bin/java  -classpath /ycsb/conf:/ycsb/lib/HdrHistogram-2.1.4.jar:/ycsb/lib/core-0.17.0.jar:/ycsb/lib/htrace-core4-4.1.0-incubating.jar:/ycsb/lib/jackson-core-asl-1.9.4.jar:/ycsb/lib/jackson-mapper-asl-1.9.4.jar:/ycsb/cassandra-binding/lib/cassandra-binding-0.17.0.jar:/ycsb/cassandra-binding/lib/cassandra-driver-core-3.0.0.jar:/ycsb/cassandra-binding/lib/guava-16.0.1.jar:/ycsb/cassandra-binding/lib/metrics-core-3.1.2.jar:/ycsb/cassandra-binding/lib/netty-buffer-4.0.33.Final.jar:/ycsb/cassandra-binding/lib/netty-codec-4.0.33.Final.jar:/ycsb/cassandra-binding/lib/netty-common-4.0.33.Final.jar:/ycsb/cassandra-binding/lib/netty-handler-4.0.33.Final.jar:/ycsb/cassandra-binding/lib/netty-transport-4.0.33.Final.jar:/ycsb/cassandra-binding/lib/slf4j-api-1.7.25.jar site.ycsb.Client -load -db site.ycsb.db.CassandraCQLClient -p hosts=130.127.133.235 -P /ycsb/workloads/workloada -p recordcount=100000 -s -threads 4
+Command line: -load -db site.ycsb.db.CassandraCQLClient -p hosts=130.127.133.235 -P /ycsb/workloads/workloada -p recordcount=100000 -s -threads 4
+YCSB Client 0.17.0
+
+Loading workload...
+Starting test.
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+2026-04-20 22:44:19:213 0 sec: 0 operations; est completion in 0 second 
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by io.netty.util.internal.PlatformDependent0 (file:/ycsb/cassandra-binding/lib/netty-common-4.0.33.Final.jar) to field java.nio.Buffer.address
+WARNING: Please consider reporting this to the maintainers of io.netty.util.internal.PlatformDependent0
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+Apr 20, 2026 10:44:19 PM io.netty.util.internal.PlatformDependent <clinit>
+INFO: Your platform does not provide complete low-level API for accessing direct buffers reliably. Unless explicitly requested, heap buffer will always be preferred to avoid potential system unstability.
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+2026-04-20 22:44:29:189 10 sec: 86152 operations; 8613.48 current ops/sec; est completion in 2 second [INSERT: Count=86193, Max=525823, Min=144, Avg=429.05, 90=488, 99=1149, 99.9=4651, 99.99=17391] 
+2026-04-20 22:44:32:615 13 sec: 100000 operations; 4040.85 current ops/sec; [CLEANUP: Count=4, Max=2246655, Min=3, Avg=561416.25, 90=2246655, 99=2246655, 99.9=2246655, 99.99=2246655] [INSERT: Count=13807, Max=3515, Min=185, Avg=330.83, 90=390, 99=515, 99.9=1207, 99.99=2829] 
+[OVERALL], RunTime(ms), 13430
+[OVERALL], Throughput(ops/sec), 7446.016381236039
+[TOTAL_GCS_G1_Young_Generation], Count, 4
+[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 34
+[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 0.25316455696202533
+[TOTAL_GCS_G1_Old_Generation], Count, 0
+[TOTAL_GC_TIME_G1_Old_Generation], Time(ms), 0
+[TOTAL_GC_TIME_%_G1_Old_Generation], Time(%), 0.0
+[TOTAL_GCs], Count, 4
+[TOTAL_GC_TIME], Time(ms), 34
+[TOTAL_GC_TIME_%], Time(%), 0.25316455696202533
+[CLEANUP], Operations, 4
+[CLEANUP], AverageLatency(us), 561416.25
+[CLEANUP], MinLatency(us), 3
+[CLEANUP], MaxLatency(us), 2246655
+[CLEANUP], 95thPercentileLatency(us), 2246655
+[CLEANUP], 99thPercentileLatency(us), 2246655
+[INSERT], Operations, 100000
+[INSERT], AverageLatency(us), 415.48886
+[INSERT], MinLatency(us), 144
+[INSERT], MaxLatency(us), 525823
+[INSERT], 95thPercentileLatency(us), 576
+[INSERT], 99thPercentileLatency(us), 1089
+[INSERT], Return=OK, 100000
+======================================================
+Warm up is done.
+======================================================
+[2026-04-20 18:44:33] Population complete.
+[2026-04-20 18:44:33] PERF_START_TS 1776725073.432613243
+[2026-04-20 18:44:33] Running YCSB workload A: TARGET_RPS=50000, THREADS=8, OP_COUNT=1500000
+======================================================
+server IP: 130.127.133.235
+Database record count: 100000
+Target load: 50000 rps
+Loader threads count: 8
+Opeartion count: 1500000
+Make sure you have run the warmup.sh before loading the server, and use the same record count here.
+======================================================
+/usr/bin/java  -classpath /ycsb/conf:/ycsb/lib/HdrHistogram-2.1.4.jar:/ycsb/lib/core-0.17.0.jar:/ycsb/lib/htrace-core4-4.1.0-incubating.jar:/ycsb/lib/jackson-core-asl-1.9.4.jar:/ycsb/lib/jackson-mapper-asl-1.9.4.jar:/ycsb/cassandra-binding/lib/cassandra-binding-0.17.0.jar:/ycsb/cassandra-binding/lib/cassandra-driver-core-3.0.0.jar:/ycsb/cassandra-binding/lib/guava-16.0.1.jar:/ycsb/cassandra-binding/lib/metrics-core-3.1.2.jar:/ycsb/cassandra-binding/lib/netty-buffer-4.0.33.Final.jar:/ycsb/cassandra-binding/lib/netty-codec-4.0.33.Final.jar:/ycsb/cassandra-binding/lib/netty-common-4.0.33.Final.jar:/ycsb/cassandra-binding/lib/netty-handler-4.0.33.Final.jar:/ycsb/cassandra-binding/lib/netty-transport-4.0.33.Final.jar:/ycsb/cassandra-binding/lib/slf4j-api-1.7.25.jar site.ycsb.Client -t -db site.ycsb.db.CassandraCQLClient -p hosts=130.127.133.235 -P /ycsb/workloads/workloada -p recordcount=100000 -p operationcount=1500000 -threads 8 -target 50000 -s
+Command line: -t -db site.ycsb.db.CassandraCQLClient -p hosts=130.127.133.235 -P /ycsb/workloads/workloada -p recordcount=100000 -p operationcount=1500000 -threads 8 -target 50000 -s
+YCSB Client 0.17.0
+
+Loading workload...
+Starting test.
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+2026-04-20 22:44:34:790 0 sec: 0 operations; est completion in 0 second 
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by io.netty.util.internal.PlatformDependent0 (file:/ycsb/cassandra-binding/lib/netty-common-4.0.33.Final.jar) to field java.nio.Buffer.address
+WARNING: Please consider reporting this to the maintainers of io.netty.util.internal.PlatformDependent0
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+Apr 20, 2026 10:44:34 PM io.netty.util.internal.PlatformDependent <clinit>
+INFO: Your platform does not provide complete low-level API for accessing direct buffers reliably. Unless explicitly requested, heap buffer will always be preferred to avoid potential system unstability.
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+2026-04-20 22:44:44:767 10 sec: 463657 operations; 46361.06 current ops/sec; est completion in 23 seconds [READ: Count=232124, Max=38911, Min=67, Avg=165.38, 90=207, 99=406, 99.9=1264, 99.99=11303] [UPDATE: Count=231773, Max=39039, Min=62, Avg=156.12, 90=204, 99=336, 99.9=962, 99.99=8187] 
+2026-04-20 22:44:54:766 20 sec: 974261 operations; 51065.51 current ops/sec; est completion in 11 seconds [READ: Count=255548, Max=12111, Min=60, Avg=142.15, 90=183, 99=249, 99.9=380, 99.99=6311] [UPDATE: Count=254940, Max=12111, Min=53, Avg=136.52, 90=181, 99=245, 99.9=380, 99.99=6979] 
+2026-04-20 22:45:04:766 30 sec: 1474338 operations; 50007.7 current ops/sec; est completion in 1 second [READ: Count=249810, Max=12183, Min=60, Avg=143.34, 90=188, 99=264, 99.9=342, 99.99=4515] [UPDATE: Count=250198, Max=12183, Min=57, Avg=138.21, 90=185, 99=256, 99.9=337, 99.99=4447] 
+2026-04-20 22:45:07:510 32 sec: 1500000 operations; 9355.45 current ops/sec; [READ: Count=12775, Max=1945, Min=69, Avg=134.82, 90=172, 99=235, 99.9=408, 99.99=1860] [CLEANUP: Count=8, Max=2230271, Min=1, Avg=278661.88, 90=20, 99=2230271, 99.9=2230271, 99.99=2230271] [UPDATE: Count=12832, Max=1951, Min=63, Avg=131.14, 90=173, 99=232, 99.9=352, 99.99=1403] 
+[OVERALL], RunTime(ms), 32743
+[OVERALL], Throughput(ops/sec), 45811.318449744984
+[TOTAL_GCS_G1_Young_Generation], Count, 10
+[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 67
+[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 0.20462388907552762
+[TOTAL_GCS_G1_Old_Generation], Count, 0
+[TOTAL_GC_TIME_G1_Old_Generation], Time(ms), 0
+[TOTAL_GC_TIME_%_G1_Old_Generation], Time(%), 0.0
+[TOTAL_GCs], Count, 10
+[TOTAL_GC_TIME], Time(ms), 67
+[TOTAL_GC_TIME_%], Time(%), 0.20462388907552762
+[READ], Operations, 750257
+[READ], AverageLatency(us), 149.60682806025136
+[READ], MinLatency(us), 60
+[READ], MaxLatency(us), 38911
+[READ], 95thPercentileLatency(us), 217
+[READ], 99thPercentileLatency(us), 292
+[READ], Return=OK, 750257
+[CLEANUP], Operations, 8
+[CLEANUP], AverageLatency(us), 278661.875
+[CLEANUP], MinLatency(us), 1
+[CLEANUP], MaxLatency(us), 2230271
+[CLEANUP], 95thPercentileLatency(us), 2230271
+[CLEANUP], 99thPercentileLatency(us), 2230271
+[UPDATE], Operations, 749743
+[UPDATE], AverageLatency(us), 143.05178841282947
+[UPDATE], MinLatency(us), 53
+[UPDATE], MaxLatency(us), 39039
+[UPDATE], 95thPercentileLatency(us), 213
+[UPDATE], 99thPercentileLatency(us), 270
+[UPDATE], Return=OK, 749743
+[2026-04-20 18:45:18] PERF_DONE_TS 1776725118.482061706
+[2026-04-20 18:45:18] MPKI CSV: /proj/microbench25-PG0/ApplePie/homecopy/results/ibrs_only_bin_20260419_113705/dataserving/general_med/perf_mpki.csv

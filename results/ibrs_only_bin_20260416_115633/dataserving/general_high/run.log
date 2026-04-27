@@ -1,0 +1,8 @@
+[2026-04-16 12:03:52] Data Serving MPKI: SERVER_IP=130.127.133.235
+[2026-04-16 12:03:52] RECORD_COUNT=10000, TARGET_RPS=100, RUN_SECS=15, OP_COUNT=1500
+[2026-04-16 12:03:53] Starting Cassandra server...
+3f9bd8f152f7fb40204738622c235b2e16a60583a4977ec6d354647a61bcbb03
+[2026-04-16 12:03:54] Populating database (10000 records, 4 threads) — this takes a while...
+docker: Error response from daemon: failed to create task for container: failed to create shim task: OCI runtime create failed: runc create failed: unable to start container process: error during container init: exec: "warmup.sh": executable file not found in $PATH: unknown
+
+Run 'docker run --help' for more information

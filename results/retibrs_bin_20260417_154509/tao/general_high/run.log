@@ -1,0 +1,22 @@
+Will run 1 job(s)
+Running "tao_bench_standalone": Spawns multiple Tao benchmark servers depending on the CPU core count. After executing this job, please see the tail of benchpress.log for instructions on starting clients. Clients start on the same instance. MAKE SURE to start clients within 1 minute.
+Unrecognized user input parameter 'timeout_buffer' for role ''
+Job execution command: ['./packages/tao_bench/run_standalone.py', '--num-servers=0', '--memsize=64', '--fast-threads-ratio=0.75', '--slow-to-fast-ratio=3', '--warmup-time=1200', '--test-time=600', '--num-clients=2', '--clients-per-thread=380', '--bind-cpu=1', '--bind-mem=1', '--stats-interval=10', '--port-number-start=11211', '--disable-tls=0']
+Traceback (most recent call last):
+  File "/proj/microbench25-PG0/ApplePie/homecopy/DCPerf/./benchpress_cli.py", line 23, in <module>
+    invoke_main()  # pragma: no cover
+  File "/proj/microbench25-PG0/ApplePie/homecopy/DCPerf/./benchpress_cli.py", line 19, in invoke_main
+    main()
+  File "/proj/microbench25-PG0/ApplePie/homecopy/DCPerf/benchpress/cli/main.py", line 353, in main
+    args.command.run(args, bp.jobs)
+  File "/proj/microbench25-PG0/ApplePie/homecopy/DCPerf/benchpress/cli/commands/run.py", line 185, in run
+    metrics = job.run(args.role, role_in)
+  File "/proj/microbench25-PG0/ApplePie/homecopy/DCPerf/benchpress/lib/job.py", line 243, in run
+    process.wait(timeout=self.timeout)
+  File "/usr/lib/python3.10/subprocess.py", line 1209, in wait
+    return self._wait(timeout=timeout)
+  File "/usr/lib/python3.10/subprocess.py", line 1959, in _wait
+    (pid, sts) = self._try_wait(0)
+  File "/usr/lib/python3.10/subprocess.py", line 1917, in _try_wait
+    (pid, sts) = os.waitpid(self.pid, wait_flags)
+KeyboardInterrupt
